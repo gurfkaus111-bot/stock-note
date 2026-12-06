@@ -3,29 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>에이전트 작업실 · 나만의 증권</title>
+<title>분석실 · 나만의 증권</title>
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="agents.css?v=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css">
+<link rel="stylesheet" href="agents.css?v=2">
 </head>
 <body>
-<header class="ahead">
+<header class="bar">
   <a class="back" href="./">‹ 나만의 증권</a>
-  <h1>에이전트 작업실</h1>
-  <div class="ctrl"><select id="run-pick" aria-label="분석 고르기"></select><span id="mode" class="mode"></span><button id="replay" class="replay">▶ 다시보기</button></div>
+  <div class="title">◆ 단타 분석실 <small>PIXEL OFFICE</small></div>
+  <span class="chip" id="prog">진행 —</span>
+  <span id="mode" class="chip mode"></span>
+  <select id="run-pick" aria-label="분석 고르기"></select>
+  <button id="replay" class="btn">▶ 다시보기</button>
+  <span class="clock" id="clock">--:--:--</span>
 </header>
-<main class="office">
-  <section class="boss">
-    <div class="char big" id="boss-char">👔</div>
-    <div><div class="who">반장 <small>(지금 대화하는 Claude)</small></div><div class="bubble" id="boss-msg">…</div></div>
-    <div class="clock" id="clock"></div>
+<main class="layout">
+  <section class="room">
+    <div class="wall">
+      <div class="window"></div><div class="window"></div>
+      <div class="board-sign" id="sign">오늘의 분석</div>
+      <div class="window"></div><div class="window"></div>
+    </div>
+    <div class="floor">
+      <div class="pm-zone" id="pm"></div>
+      <div class="desks" id="desks"></div>
+      <div class="deco"><span class="plant"></span><span class="cooler"></span><span class="plant"></span></div>
+    </div>
   </section>
-  <section class="floor" id="floor"></section>
-  <section class="feed"><h2>작업 기록</h2><div id="feed"></div></section>
-  <section id="cards"></section>
-  <p class="foot">에이전트들이 토스 수급·시세·뉴스·공시를 나눠 읽고 정리한 실험 기록이에요. 추정 평단은 순매수로 거꾸로 계산한 대략 값이고, 투자 권유가 아니에요. 매매 판단은 직접 하세요.</p>
+  <aside class="console">
+    <div class="con-head">◆ 에이전트 대화창</div>
+    <div class="con-tabs" id="con-tabs"></div>
+    <div class="con-body" id="feed"></div>
+  </aside>
 </main>
-<script src="agents.js?v=1"></script>
+<div class="tape"><div class="tape-in" id="tape"></div></div>
+<section class="results">
+  <div id="summary"></div>
+  <div id="cards"></div>
+  <p class="foot">에이전트들이 토스 수급·시세·뉴스·공시를 나눠 읽고 정리한 실험 기록이에요. 추정 평단은 순매수로 거꾸로 계산한 대략 값이고, 투자 권유가 아니에요. 매매 판단은 직접 하세요.</p>
+</section>
+<script src="agents.js?v=2"></script>
 </body>
 </html>

@@ -1,5 +1,6 @@
-// 에이전트 작업실 — data/agents/<run>/ 의 진행 기록을 그림으로 (주문 기능 없음)
+// 단타 분석실 — data/agents/<run>/ 의 진행 기록을 픽셀 사무실로 그린다 (주문 기능 없음)
 const STEPS = ["자료", "뉴스", "공시", "수급", "평단", "가격대", "정리"];
+const SCREEN = { 대기: "💤", 자료: "📊", 뉴스: "📰", 공시: "📑", 수급: "💹", 평단: "🧮", 가격대: "📐", 정리: "✍️", 완료: "✅", 오류: "⚠️" };
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const won = v => v == null ? "—" : Math.round(v).toLocaleString("ko-KR") + "원";
@@ -8,52 +9,105 @@ const cls = v => v == null ? "" : v > 0 ? "up" : v < 0 ? "dn" : "";
 const hm = t => t ? t.slice(11, 19) : "";
 async function getJSON(p) { try { const r = await fetch(p + "?t=" + Date.now()); return r.ok ? r.json() : null; } catch { return null; } }
 
-const st = { run: null, runInfo: null, agents: {}, timer: null, replaying: false, lastStep: {} };
+// ── 픽셀 캐릭터 (12×13 칸) ─────────────────────────────
+const SPRITE = [
+  "...hhhhhh...",
+  "..hhhhhhhh..",
+  "..hssssssh..",
+  "..sesssses..",
+  "..ssssssss..",
+  "...ssmmss...",
+  "....ssss....",
+  "..cccttccc..",
+  ".ccccttcccc.",
+  ".ccccttcccc.",
+  "sccccttcccs.",
+  "s.cccccccc.s",
+  "..cccccccc..",
+];
+const LOOKS = [  // 머리, 옷, 넥타이
+  ["#3b2a20", "#3182f6", "#ffffff"], ["#c8702a", "#00a661", "#ffffff"], ["#1f1f24", "#ff8a00", "#fff3d6"],
+  ["#7a4b2a", "#8b5cf6", "#ffffff"], ["#e6c35c", "#e5487a", "#ffffff"], ["#2b2b2b", "#0bb5c9", "#ffffff"],
+  ["#5a3825", "#4e5968", "#ffd400"], ["#a33b2b", "#2f6b4f", "#ffffff"],
+];
+const NICK = ["하나", "두리", "세나", "네오", "다온", "여름", "일호", "팔봉"];
+function sprite([hair, shirt, tie]) {
+  const col = { h: hair, s: "#f6d2ad", e: "#2b2b2b", m: "#c0675a", c: shirt, t: tie };
+  let r = "";
+  SPRITE.forEach((row, y) => [...row].forEach((ch, x) => { if (col[ch]) r += `<rect x="${x}" y="${y}" width="1" height="1" fill="${col[ch]}"/>`; }));
+  return `<svg class="man" viewBox="0 0 12 13" shape-rendering="crispEdges">${r}</svg>`;
+}
+const BOSS_LOOK = ["#2b2b2b", "#3a4252", "#f04452"];
 
-function verdictClass(v) { return !v ? "" : v.includes("충족") ? "v-go" : v.includes("대기") ? "v-wait" : "v-no"; }
+const st = { run: null, data: null, timer: null, replaying: false, lastStep: {}, tab: "전체", seen: new Set() };
+const verdictClass = v => !v ? "" : v.includes("충족") ? "v-go" : v.includes("대기") ? "v-wait" : "v-no";
 
-function drawDesks(view) {
-  const { boss, agents } = view;
-  const lastBoss = boss[boss.length - 1];
-  $("boss-msg").textContent = lastBoss ? lastBoss.msg : "…";
-  $("boss-char").parentElement.classList.toggle("working", !view.finished);
-  $("floor").innerHTML = Object.values(agents).map(a => {
-    const last = a.log[a.log.length - 1] || { step: "대기", msg: "" };
-    const step = last.step, done = step === "완료", err = step === "오류";
-    const idx = STEPS.indexOf(step);
-    const state = done ? "done" : err ? "err" : step === "대기" ? "" : "working";
-    const steps = STEPS.map((s, i) => `<span class="${done ? "" : i === idx ? "on" : i < idx ? "past" : ""}">${s}</span>`).join("");
-    const v = done && a.card?.verdict;
-    return `<div class="desk ${state}" data-t="${esc(a.ticker)}">
-      ${v ? `<span class="verdict ${verdictClass(v)}">${esc(v)}</span>` : ""}
-      <div class="desk-top"><div class="char">${esc(a.agent.split(" ")[0])}</div><div><div class="nm">${esc(a.name)}</div><div class="ag">${esc(a.agent)} 에이전트 · ${esc(a.ticker)}</div></div></div>
-      <div class="bubble ${state === "working" ? "typing" : ""}">${done ? "✅ " : err ? "⚠️ " : ""}${esc(last.msg || "대기 중")}</div>
-      <div class="steps">${steps}</div></div>`;
+function deskHTML({ id, look, name, sub, log, verdict, pm }) {
+  const last = log[log.length - 1] || { step: "대기", msg: "대기 중" };
+  const step = last.step;
+  const state = step === "완료" ? "done" : step === "오류" ? "err" : step === "대기" ? "" : "typing";
+  return `<div class="agent ${pm ? "pm" : ""} ${state}" data-id="${esc(id)}">
+    <div class="bubble"><span class="stp">${esc(step)}</span><span class="msg">${esc(last.msg)}</span></div>
+    <div class="scene">${sprite(look)}<div class="tbl"></div><div class="leg l"></div><div class="leg r"></div>
+      <div class="kb"></div><div class="mon"><div class="scr">${SCREEN[step] || "💻"}</div></div><div class="lamp"></div></div>
+    <div class="plate">${esc(name)}<small>${esc(sub)}</small></div>
+    ${verdict ? `<span class="verdict ${verdictClass(verdict)}">${esc(verdict)}</span>` : ""}</div>`;
+}
+
+function draw(view) {
+  const agents = Object.values(view.agents);
+  // 반장
+  $("pm").innerHTML = deskHTML({ id: "boss", look: BOSS_LOOK, name: "반장 (PM)", sub: "지금 대화하는 Claude", log: view.boss, pm: true });
+  // 종목 담당
+  $("desks").innerHTML = agents.map((a, i) => {
+    const done = a.log.some(x => x.step === "완료");
+    return deskHTML({ id: a.ticker, look: LOOKS[i % LOOKS.length], name: `${a.name} 담당`, sub: `${NICK[i % NICK.length]} · ${a.ticker}`, log: a.log.length ? a.log : [{ step: "대기", msg: "출근 전" }], verdict: done && a.card?.verdict });
   }).join("");
-  // 단계가 바뀐 책상에 종이 떨어뜨리기
-  for (const a of Object.values(agents)) {
+  document.querySelectorAll(".agent[data-id]").forEach(e => e.onclick = () => document.getElementById("card-" + e.dataset.id)?.scrollIntoView({ behavior: "smooth" }));
+  // 단계가 바뀌면 서류가 떨어지는 효과
+  for (const a of [{ ticker: "boss", log: view.boss }, ...agents]) {
     const step = a.log[a.log.length - 1]?.step;
     if (st.lastStep[a.ticker] && st.lastStep[a.ticker] !== step) {
-      const d = document.querySelector(`.desk[data-t="${CSS.escape(a.ticker)}"]`);
+      const d = document.querySelector(`.agent[data-id="${CSS.escape(a.ticker)}"] .scene`);
       if (d) { const p = document.createElement("div"); p.className = "paper"; p.textContent = step === "완료" ? "⭐" : "📄"; d.appendChild(p); }
     }
     st.lastStep[a.ticker] = step;
   }
-  const all = [...boss.map(x => ({ ...x, who: "👔 반장" })), ...Object.values(agents).flatMap(a => a.log.map(x => ({ ...x, who: `${a.agent.split(" ")[0]} ${a.name}` })))]
-    .sort((a, b) => b.t.localeCompare(a.t));
-  $("feed").innerHTML = all.map(x => `<div>${hm(x.t)} <b>${esc(x.who)}</b> [${esc(x.step)}] ${esc(x.msg)}</div>`).join("");
-  const ts = all.map(x => x.t);
-  $("clock").textContent = ts.length ? hm(ts[0]) : "";
+  const doneN = agents.filter(a => a.log.some(x => x.step === "완료")).length;
+  $("prog").textContent = `진행 ${doneN}/${agents.length}`;
+  $("sign").textContent = `오늘의 분석 · ${agents.map(a => a.name).join(" · ")}`;
+  drawFeed(view);
+  drawCards(view);
 }
 
-function cardHTML(a) {
+const COLORS = ["#3182f6", "#00a661", "#ff8a00", "#8b5cf6", "#e5487a", "#0bb5c9", "#4e5968", "#2f6b4f"];
+function drawFeed(view) {
+  const agents = Object.values(view.agents);
+  const tabs = ["전체", ...agents.map(a => a.name)];
+  if (!tabs.includes(st.tab)) st.tab = "전체";
+  $("con-tabs").innerHTML = tabs.map(t => `<span class="${t === st.tab ? "on" : ""}">${esc(t)}</span>`).join("");
+  document.querySelectorAll("#con-tabs span").forEach(e => e.onclick = () => { st.tab = e.textContent; drawFeed(view); });
+  const rows = [...view.boss.map(x => ({ ...x, who: "반장", col: "#f04452", name: "전체" })),
+    ...agents.flatMap((a, i) => a.log.map(x => ({ ...x, who: `${NICK[i % NICK.length]}·${a.name}`, col: COLORS[i % COLORS.length], name: a.name })))]
+    .filter(x => st.tab === "전체" || x.name === st.tab).sort((a, b) => a.t.localeCompare(b.t));
+  const body = $("feed"), stick = body.scrollTop + body.clientHeight >= body.scrollHeight - 30;
+  body.innerHTML = rows.map(x => {
+    const k = x.t + x.who + x.msg, isNew = !st.seen.has(k);
+    st.seen.add(k);
+    return `<div class="msg-row ${isNew ? "new" : ""}"><span class="t">${hm(x.t)}</span><span class="who" style="background:${x.col}">${esc(x.who)}</span><span class="st">[${esc(x.step)}]</span>${esc(x.msg)}</div>`;
+  }).join("");
+  if (stick) body.scrollTop = body.scrollHeight;
+  const ts = rows.map(x => x.t);
+  if (ts.length) $("clock").textContent = hm(ts[ts.length - 1]);
+}
+
+function cardHTML(a, i) {
   const c = a.card;
-  if (!c) return "";
   const chk = (c.checklist || []).map(x => `<div class="chk"><span>${x.met === true ? "✅" : x.met === false ? "❌" : "❔"}</span><div>${esc(x.cond)}<div class="now">${esc(x.now || "")}</div></div></div>`).join("");
-  const lv = (arr) => (arr || []).map(x => `<div><span class="num">${won(x.price)}</span> ${esc(x.why)}</div>`).join("") || "—";
+  const lv = arr => (arr || []).map(x => `<div><span class="num">${won(x.price)}</span> ${esc(x.why)}</div>`).join("") || "—";
   const p = c.plan || {};
-  return `<div class="card"><h3>${esc(a.agent.split(" ")[0])} ${esc(a.name)} <span class="verdict ${verdictClass(c.verdict)}" style="font-size:12px;padding:3px 8px;border-radius:7px;background:#1e2840">${esc(c.verdict)}</span>
-      <span style="font-size:12px;color:var(--muted);font-weight:400">${esc(c.ref_date || "")} 종가 ${won(c.ref_price)} 기준</span></h3>
+  return `<div class="card" id="card-${esc(a.ticker)}"><h3>${sprite(LOOKS[i % LOOKS.length]).replace('class="man"', 'width="22" height="24"')} ${esc(a.name)} <span class="verdict ${verdictClass(c.verdict)}">${esc(c.verdict)}</span>
+      <span class="ref">${esc(NICK[i % NICK.length])} 작성 · ${esc(c.ref_date || "")} 종가 ${won(c.ref_price)} 기준</span></h3>
     <div class="hl">${esc(c.headline)}</div><div class="why">${esc(c.verdict_why || "")}</div>
     <div class="sec">주가를 움직이는 주체</div>
     <div class="why"><b style="color:var(--text)">${esc(c.main_player?.who)}</b> — ${esc(c.main_player?.why)}</div>
@@ -74,8 +128,9 @@ function cardHTML(a) {
     <div class="sec">위험</div><ul>${(c.risks || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
 }
 function drawCards(view) {
-  const done = Object.values(view.agents).filter(a => a.card && a.log.some(x => x.step === "완료"));
-  $("cards").innerHTML = (view.summary ? `<div class="card"><h3>👔 반장 정리</h3><div class="why" style="margin-top:6px">${esc(view.summary)}</div></div>` : "") + done.map(cardHTML).join("");
+  const agents = Object.values(view.agents);
+  $("summary").innerHTML = view.summary ? `<div class="card"><h3>${sprite(BOSS_LOOK).replace('class="man"', 'width="22" height="24"')} 반장 정리</h3><div class="why" style="margin-top:6px">${esc(view.summary)}</div></div>` : "";
+  $("cards").innerHTML = agents.map((a, i) => a.card && a.log.some(x => x.step === "완료") ? cardHTML(a, i) : "").join("");
 }
 
 async function loadRun(run) {
@@ -83,11 +138,9 @@ async function loadRun(run) {
   const info = await getJSON(base + "run.json");
   if (!info) return null;
   const agents = {};
-  await Promise.all(info.tickers.map(async t => { const a = await getJSON(base + t + ".json"); if (a) agents[t] = a; }));
+  for (const t of info.tickers) { const a = await getJSON(base + t + ".json"); if (a) agents[t] = a; }
   return { info, agents };
 }
-function fullView(d) { return { boss: d.info.boss.log, agents: d.agents, finished: !!d.info.finished, summary: d.info.summary }; }
-
 async function refresh() {
   if (st.replaying) return;
   const d = await loadRun(st.run);
@@ -95,44 +148,54 @@ async function refresh() {
   st.data = d;
   const live = !d.info.finished;
   $("mode").textContent = live ? "실시간" : "끝남";
-  $("mode").className = "mode " + (live ? "live" : "");
+  $("mode").className = "chip mode " + (live ? "live" : "");
   $("replay").style.display = live ? "none" : "";
-  const v = fullView(d);
-  drawDesks(v); drawCards(v);
+  draw({ boss: d.info.boss.log, agents: d.agents, summary: d.info.summary });
   clearTimeout(st.timer);
   if (live) st.timer = setTimeout(refresh, 2000);
 }
-
-// 다시보기: 기록을 시간 순서로 한 줄씩 다시 그린다
+// 다시보기: 기록을 시간 순서대로 한 줄씩 다시 그린다
 async function replay() {
   if (!st.data || st.replaying) return;
-  st.replaying = true; st.lastStep = {};
-  $("mode").textContent = "다시보기"; $("mode").className = "mode live";
+  st.replaying = true; st.lastStep = {}; st.seen = new Set();
+  $("mode").textContent = "다시보기"; $("mode").className = "chip mode live";
+  $("replay").style.display = "none";
+  window.scrollTo({ top: 0, behavior: "smooth" });
   const d = st.data;
   const events = [...d.info.boss.log.map(x => ({ ...x, who: "boss" })), ...Object.values(d.agents).flatMap(a => a.log.map(x => ({ ...x, who: a.ticker })))]
     .sort((a, b) => a.t.localeCompare(b.t));
-  const view = { boss: [], finished: false, summary: null, agents: Object.fromEntries(Object.values(d.agents).map(a => [a.ticker, { ...a, log: [] }])) };
+  const view = { boss: [], summary: null, agents: Object.fromEntries(Object.values(d.agents).map(a => [a.ticker, { ...a, log: [] }])) };
   for (const e of events) {
     if (e.who === "boss") view.boss.push(e); else view.agents[e.who].log.push(e);
-    drawDesks(view); drawCards(view);
-    await new Promise(r => setTimeout(r, 650));
+    if (e.who === "boss" && e.step === "완료") view.summary = d.info.summary;
+    draw(view);
+    await new Promise(r => setTimeout(r, 900));
   }
   st.replaying = false;
   refresh();
+}
+async function drawTape(tickers) {
+  const lt = await getJSON("../data/latest.json");
+  if (!lt) return;
+  const want = new Set([...(tickers || []), ...(lt.watchlist || [])]);
+  const items = lt.stocks.filter(s => want.has(s.ticker) && s.stats).map(s =>
+    `<span>${esc(s.name)} <b>${s.market === "US" ? "$" + s.stats.price.toFixed(2) : Math.round(s.stats.price).toLocaleString("ko-KR")}</b> <b class="${cls(s.stats.chg)}">${pct(s.stats.chg)}</b></span>`).join("");
+  $("tape").innerHTML = items + items;
 }
 
 (async function init() {
   const idx = await getJSON("../data/agents/index.json");
   const runs = (idx?.runs || []).slice().reverse();
   if (!runs.length) {
-    $("floor").innerHTML = `<div class="empty">아직 분석 기록이 없어요. 집 PC 클로드코드에 "비나텍, 대한광통신 단타 분석해줘"처럼 말하면 에이전트들이 여기서 일해요.</div>`;
-    $("replay").style.display = "none"; return;
+    $("desks").innerHTML = `<div class="empty">아직 분석 기록이 없어요. 집 PC 클로드코드에 "비나텍, 대한광통신 단타 분석해줘"처럼 말하면 담당 에이전트들이 여기 출근해서 일해요.</div>`;
+    $("replay").style.display = "none"; drawTape([]); return;
   }
   const want = new URLSearchParams(location.search).get("run");
   st.run = runs.find(r => r.run === want)?.run || runs[0].run;
   const label = r => `${r.run.slice(4, 6)}/${r.run.slice(6, 8)} ${r.run.slice(9, 11)}:${r.run.slice(11, 13)} · ${r.names.join(", ")}`;
   $("run-pick").innerHTML = runs.map(r => `<option value="${esc(r.run)}" ${r.run === st.run ? "selected" : ""}>${esc(label(r))}</option>`).join("");
-  $("run-pick").onchange = e => { st.run = e.target.value; st.lastStep = {}; refresh(); };
+  $("run-pick").onchange = e => { st.run = e.target.value; st.lastStep = {}; st.seen = new Set(); refresh(); };
   $("replay").onclick = replay;
+  drawTape(runs[0].tickers);
   await refresh();
 })();
