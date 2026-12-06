@@ -1,4 +1,4 @@
-// 내 주식 노트 — data/*.json 을 읽어 그리기만 한다 (주문 기능 없음)
+// 나만의 증권 — data/*.json 을 읽어 그리기만 한다 (주문 기능 없음)
 const SLOT_ORDER = [["us", "07:00 미국장"], ["mid", "10:30 한국장"], ["close", "18:00 마감"]];
 const state = {
   latest: null, index: null, briefs: {}, claude: {}, claudeDates: [], flows: null, score: null,
