@@ -46,13 +46,17 @@ def key_status():
 
 def _error_text(resp):
     try:
-        e = resp.json().get("error", {})
-        code, msg = e.get("code", ""), e.get("message", "")
-    except ValueError:
+        body = resp.json()
+        e = body.get("error", {})
+        if isinstance(e, dict):
+            code, msg = e.get("code", ""), e.get("message", "")
+        else:  # 토큰 발급 오류는 {"error": "invalid_client", "error_description": "..."} 모양
+            code, msg = str(e), str(body.get("error_description", ""))
+    except (ValueError, AttributeError):
         code, msg = "", resp.text[:200]
     if resp.status_code == 403 or code == "ip-not-allowed":
         return "이 컴퓨터의 IP가 토스에 등록되지 않았어요 (토스증권 웹 > 설정 > Open API > 허용 IP 관리)"
-    if resp.status_code == 401:
+    if resp.status_code == 401 or code in ("invalid_client", "unauthorized_client"):
         return "토스 키가 맞지 않거나 토큰이 만료됐어요"
     if resp.status_code == 429:
         return "토스 조회 한도를 넘었어요"
