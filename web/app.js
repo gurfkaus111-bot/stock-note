@@ -27,11 +27,8 @@ const COLORS = ["#3182f6", "#f04452", "#00a661", "#ff8a00", "#8b5cf6", "#0bb5c9"
 function logoHTML(stock, small) {
   const c = COLORS[[...stock.name].reduce((a, ch) => a + ch.charCodeAt(0), 0) % COLORS.length];
   const ini = `<div class="ini ${small ? "logo-s" : ""}" style="background:${c}">${esc(stock.name.slice(0, 1))}</div>`;
-  // 1순위 토스 로고(주소로만 불러옴, 저장소에 복사 안 함) → 2순위 회사 홈페이지 아이콘 → 3순위 글자 동그라미
-  const toss = `https://static.toss.im/png-icons/securities/icn-sec-fill-${encodeURIComponent(stock.ticker)}.png`;
-  const local = stock.logo ? `../${esc(stock.logo)}` : "";
-  return `<img class="logo ${small ? "logo-s" : ""}" src="${toss}" alt="" loading="lazy" data-l="${local}" data-f='${ini.replace(/'/g, "&#39;")}'
-    onerror="if(this.dataset.l){this.src=this.dataset.l;this.dataset.l=''}else{this.outerHTML=this.dataset.f}">`;
+  if (!stock.logo) return ini;
+  return `<img class="logo ${small ? "logo-s" : ""}" src="../${esc(stock.logo)}" alt="" onerror="this.outerHTML=this.dataset.f" data-f='${ini.replace(/'/g, "&#39;")}'>`;
 }
 function spark(vals, w = 90, h = 30) {
   const v = (vals || []).filter(x => x != null);
