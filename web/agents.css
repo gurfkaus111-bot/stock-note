@@ -167,7 +167,7 @@ select,.btn{font:inherit;font-size:13px;background:#fff;color:var(--text);border
 }
 .box .how{margin:6px 0 2px;font-size:13px;color:#5b6472}
 
-/* ── 편의성 (2026-12-07): 옆으로 밀림 막기, 바로가기, 휴대폰 정리 ── */
+/* ── 편의성 (2026-12-06): 옆으로 밀림 막기, 바로가기, 휴대폰 정리 ── */
 html,body{overflow-x:hidden;overflow-x:clip}
 body{touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
 #run-pick{max-width:100%;min-width:0;text-overflow:ellipsis}

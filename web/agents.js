@@ -131,14 +131,14 @@ const strength = v => {
   const word = v < -0.15 ? "반대로 움직임" : ["거의 무관", "약하게 같이", "꽤 같이", "강하게 같이"][n];
   return [`<span class="dots">${"●".repeat(n)}${"○".repeat(3 - n)}</span>`, word];
 };
-// 이 종목에서 과거 120일 동안 어떤 진입법이 통했나 (3일 안에 익절선·손절선 중 먼저 닿은 횟수)
+// 이 종목에서 과거 1년 동안 어떤 진입법이 통했나 (3일 안에 익절선·손절선 중 먼저 닿은 횟수)
 const SETUP_NAME = { "눌림반등_20일선": "20일선 눌림 반등", "눌림반등_20일선+주인공매수": "20일선 눌림 + 주인공 매수",
   "5일선지지": "5일선 지지", "돌파": "거래량 돌파", "돌파+주인공매수": "돌파 + 주인공 매수" };
 function setupsHTML(c) {
   const rows = (c.setups || []).filter(x => x.n);
   if (!rows.length) return "";
   const bar = (t) => { const [a, b] = String(t || "0/0").split("/").map(Number); return b ? a / b : 0; };
-  return `<div class="sec">어떤 진입법이 통했나 <small>과거 120일 · 3일 안에 익절선(+1.5×ATR)이 먼저 vs 손절선(−1×ATR)이 먼저</small></div>
+  return `<div class="sec">어떤 진입법이 통했나 <small>과거 1년 · 3일 안에 익절선(+1.5×ATR)이 먼저 vs 손절선(−1×ATR)이 먼저</small></div>
     <div class="setups">${rows.map(x => `<div class="su ${x.pick ? "pick" : ""} ${x.today ? "today" : ""}">
       <div class="sn2">${x.pick ? "⭐ " : ""}${esc(SETUP_NAME[x.name] || x.name)}${x.today ? ' <em>오늘 신호!</em>' : ""}</div>
       <div class="sbar"><span class="g" style="width:${bar(x.tgt) * 100}%"></span><span class="r" style="width:${bar(x.stop) * 100}%"></span></div>

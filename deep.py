@@ -8,7 +8,7 @@
   python deep.py 126340 010170      종목코드 여러 개
 
 모으는 것
-- 토스: 최근 120거래일 투자자별 순매수(기관을 연기금·사모·투신·금융투자·보험·은행·기타금융으로 나눔, 기타법인), 공매도 수량·금액·비율
+- 토스: 최근 250거래일(약 1년) 투자자별 순매수(기관을 연기금·사모·투신·금융투자·보험·은행·기타금융으로 나눔, 기타법인), 공매도 수량·금액·비율
 - 시세: FinanceDataReader 일봉
 - 뉴스: 구글 뉴스 (최근 7일)
 - 공시: DART (.env 에 DART_API_KEY 가 있을 때만)
@@ -16,7 +16,7 @@
 - 주체별 순매수 금액(억원) = 순매수 주식 수 × 그날 대표가격((고가+저가+종가)/3)
 - 주체별 '당일 수급 ↔ 당일 등락률' 상관계수, '다음 날 등락률' 상관계수
 - 2일 연속 순매수·큰 순매수 뒤 '3일 안에' 성적 (다음날 종가, 3일 내 최고·최저, 익절선·손절선 먼저 닿은 횟수)
-- 진입법 성적: 20일선 눌림 반등, 5일선 지지, 거래량 돌파 (+ 주인공 주체 매수) 를 이 종목 과거 120일에 적용
+- 진입법 성적: 20일선 눌림 반등, 5일선 지지, 거래량 돌파 (+ 주인공 주체 매수) 를 이 종목 과거 1년에 적용
 - 주체별 추정 평단가 (평균단가법: 사면 평단에 더하고, 팔면 평단으로 실현손익, 잔량이 0이 되면 새 사이클)
 """
 
@@ -48,6 +48,7 @@ WHO = {  # 화면 이름: 토스 항목
     "보험": ("institution", "insurance"), "은행": ("institution", "bank"),
     "기타금융": ("institution", "otherFinancialInstitution"), "기타법인": ("otherCorporation",),
 }
+DAYS = 250    # 수급 분석 기간 (거래일, 약 1년). 사용자가 2026-12-06 표본을 늘리려고 120 → 250으로 정함
 MAIN = ["사모", "연기금", "투신", "금융투자", "기관", "외국인", "개인", "기타법인"]   # 통계를 낼 주체
 
 
@@ -67,7 +68,7 @@ def _pages(path, code, days):
     return out[:days]
 
 
-def investor_rows(code, days=120):
+def investor_rows(code, days=DAYS):
     rows = []
     for r in _pages("/api/v1/stocks/{symbol}/investor-trading", code, days):
         row = {"date": r["date"]}
@@ -180,6 +181,8 @@ def fwd(df, mask, entry="close"):
         if i + HOLD >= len(df) or A[i] != A[i]:
             continue                                     # 아직 3일이 안 지난 최근 신호는 빼고 셈
         e = C[i] if entry == "close" else O[i + 1]
+        if not e > 0:
+            continue
         stop, tgt = e - K_STOP * A[i], e + K_TGT * A[i]
         days = range(i + 1, i + 1 + HOLD)
         d1.append(C[i + 1] / e - 1)
@@ -266,8 +269,10 @@ def deep(code):
     w = next((x for x in universe() if x["ticker"] == code), None)
     name = w["name"] if w else code
     out = {"ticker": code, "name": name, "made_at": now().isoformat(timespec="minutes"), "notes": []}
-    px = fdr.DataReader(code, (dt.date.today() - dt.timedelta(days=400)).isoformat())[["Open", "High", "Low", "Close", "Volume"]]
-    c = px["Close"]                                  # 이평선·ATR은 400일 시세로 미리 계산 (120일 안에서도 값이 있게)
+    px = fdr.DataReader(code, (dt.date.today() - dt.timedelta(days=DAYS * 2 + 60)).isoformat())[["Open", "High", "Low", "Close", "Volume"]]
+    halt = px["Open"] <= 0                            # 거래정지 날은 시가·고가·저가가 0 → 종가로 채움
+    px.loc[halt, ["Open", "High", "Low"]] = px.loc[halt, "Close"]
+    c = px["Close"]                                  # 이평선·ATR은 더 긴 시세로 미리 계산 (분석 첫날부터 값이 있게)
     px["ma5"], px["ma20"] = c.rolling(5).mean(), c.rolling(20).mean()
     px["hh20"] = c.shift(1).rolling(20).max()
     px["v20"] = px["Volume"].shift(1).rolling(20).mean()

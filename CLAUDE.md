@@ -70,7 +70,7 @@
 1. `git pull`. 종목 이름 → 코드는 `data/latest.json`이나 `sectors.py`에서 찾는다 (없으면 사용자에게 확인)
 2. 작업실 화면: 집 미리보기 서버가 꺼져 있으면 켜고(`python -m http.server 8502`, 백그라운드) http://localhost:8502/web/agents.html 를 알려 준다
 3. `agents.py start 코드…` → 분석 번호(RUN). `agents.py log RUN boss 자료 "…"`로 반장 진행도 남긴다
-4. `deep.py 코드…` (토스 기관별 120일·공매도·시세·뉴스·공시 → `data/deep/코드.json`). 실패한 종목은 이유를 알려 주고 뺀다
+4. `deep.py 코드…` (토스 기관별 1년(250거래일)·공매도·시세·뉴스·공시 → `data/deep/코드.json`). 실패한 종목은 이유를 알려 주고 뺀다
 5. 종목마다 에이전트를 **동시에** 띄운다 (Agent 도구, 한 메시지에 여러 개, general-purpose):
    프롬프트 = "`prompts/danta-analyst.md`를 읽고 그대로 해. RUN=…, CODE=…, 종목=…"
 6. 다 끝나면 카드들을 읽고 확인(숫자가 deep 파일과 맞는지) → `agents.py finish RUN "총평 한 줄 (40자 안팎, 종목별 내용은 화면이 카드에서 자동으로 번호 목록을 만든다)"`
