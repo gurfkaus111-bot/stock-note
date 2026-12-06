@@ -131,6 +131,20 @@ const strength = v => {
   const word = v < -0.15 ? "반대로 움직임" : ["거의 무관", "약하게 같이", "꽤 같이", "강하게 같이"][n];
   return [`<span class="dots">${"●".repeat(n)}${"○".repeat(3 - n)}</span>`, word];
 };
+// 이 종목에서 과거 120일 동안 어떤 진입법이 통했나 (3일 안에 익절선·손절선 중 먼저 닿은 횟수)
+const SETUP_NAME = { "눌림반등_20일선": "20일선 눌림 반등", "눌림반등_20일선+주인공매수": "20일선 눌림 + 주인공 매수",
+  "5일선지지": "5일선 지지", "돌파": "거래량 돌파", "돌파+주인공매수": "돌파 + 주인공 매수" };
+function setupsHTML(c) {
+  const rows = (c.setups || []).filter(x => x.n);
+  if (!rows.length) return "";
+  const bar = (t) => { const [a, b] = String(t || "0/0").split("/").map(Number); return b ? a / b : 0; };
+  return `<div class="sec">어떤 진입법이 통했나 <small>과거 120일 · 3일 안에 익절선(+1.5×ATR)이 먼저 vs 손절선(−1×ATR)이 먼저</small></div>
+    <div class="setups">${rows.map(x => `<div class="su ${x.pick ? "pick" : ""} ${x.today ? "today" : ""}">
+      <div class="sn2">${x.pick ? "⭐ " : ""}${esc(SETUP_NAME[x.name] || x.name)}${x.today ? ' <em>오늘 신호!</em>' : ""}</div>
+      <div class="sbar"><span class="g" style="width:${bar(x.tgt) * 100}%"></span><span class="r" style="width:${bar(x.stop) * 100}%"></span></div>
+      <div class="sv"><b class="up">익절 ${esc(x.tgt)}</b> · <b class="dn">손절 ${esc(x.stop)}</b> · 평균 <b class="${cls(x.avg)}">${pct(x.avg)}</b>${x.n < 5 ? ' · <span class="few">표본 적음</span>' : ""}</div>
+      ${x.note ? `<div class="snote">${esc(x.note)}</div>` : ""}</div>`).join("")}</div>`;
+}
 function cardHTML(a, i) {
   const c = a.card, p = c.plan || {};
   const chks = c.checklist || [], met = chks.filter(x => x.met === true).length;
@@ -144,6 +158,7 @@ function cardHTML(a, i) {
     <div class="glance"><div class="one">${esc(c.one_liner || c.headline)}</div>
       ${(c.key_points || []).length ? `<ul>${c.key_points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<div class="why">${esc(c.verdict_why || "")}</div>`}</div>
     ${ladderHTML(c) ? `<div class="sec">가격 사다리 <small>위에서부터 높은 가격 · 오른쪽은 지금 가격과의 거리</small></div>${ladderHTML(c)}` : ""}
+    ${setupsHTML(c)}
     <div class="sec">오늘 점검 <small>${met}/${chks.length} 충족</small></div>${chk || "—"}
     <div class="sec">누가 주가를 움직이나</div>
     <div class="mainp">주인공: <b>${esc(c.main_player?.who)}</b> <span>${esc(c.main_player?.why)}</span></div>

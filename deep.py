@@ -15,7 +15,8 @@
 계산하는 것 (비나텍 인수인계 문서의 방법을 그대로 씀)
 - 주체별 순매수 금액(억원) = 순매수 주식 수 × 그날 대표가격((고가+저가+종가)/3)
 - 주체별 '당일 수급 ↔ 당일 등락률' 상관계수, '다음 날 등락률' 상관계수
-- 2일 연속 순매수(하루 기준 금액 초과) 뒤 3거래일 수익률, 큰 순매수 다음 날 상승 비율
+- 2일 연속 순매수·큰 순매수 뒤 '3일 안에' 성적 (다음날 종가, 3일 내 최고·최저, 익절선·손절선 먼저 닿은 횟수)
+- 진입법 성적: 20일선 눌림 반등, 5일선 지지, 거래량 돌파 (+ 주인공 주체 매수) 를 이 종목 과거 120일에 적용
 - 주체별 추정 평단가 (평균단가법: 사면 평단에 더하고, 팔면 평단으로 실현손익, 잔량이 0이 되면 새 사이클)
 """
 
@@ -163,30 +164,63 @@ def avg_cost(df, who):
             "실현손익억": r1(realized / 1e8, 1)}
 
 
+# ── "3일 안에" 성적 세기 ─────────────────────────────────────
+# 신호 난 날(t)에 산다고 치고 t+1 ~ t+3 거래일 동안을 본다. 다음날 바로 팔 수도 있으니
+# '3일 뒤 하루'가 아니라 '3일 안에' 얼마나 올랐나·빠졌나, 익절선과 손절선 중 어디에 먼저 닿았나를 센다.
+# 익절선 = 진입가 + 1.5×ATR, 손절선 = 진입가 − 1×ATR (ATR = 최근 14일 하루 평균 움직임 폭).
+# 같은 날 둘 다 닿으면 손절로 친다 (보수적으로). 3일 안에 아무 데도 안 닿으면 3일째 종가에 판다.
+HOLD, K_STOP, K_TGT = 3, 1.0, 1.5
+
+
+def fwd(df, mask, entry="close"):
+    """entry='close': 신호날 종가(≈애프터마켓)에 삼 / 'open': 다음날 시가(≈프리마켓·시초가)에 삼"""
+    H, L, C, O, A = (df[k].to_numpy() for k in ("High", "Low", "Close", "Open", "atr"))
+    d1, hi, lo, res, rule, gaps = [], [], [], [], [], []
+    for i in np.flatnonzero(mask.fillna(False).to_numpy()):
+        if i + HOLD >= len(df) or A[i] != A[i]:
+            continue                                     # 아직 3일이 안 지난 최근 신호는 빼고 셈
+        e = C[i] if entry == "close" else O[i + 1]
+        stop, tgt = e - K_STOP * A[i], e + K_TGT * A[i]
+        days = range(i + 1, i + 1 + HOLD)
+        d1.append(C[i + 1] / e - 1)
+        hi.append(max(H[j] for j in days) / e - 1)
+        lo.append(min(L[j] for j in days) / e - 1)
+        gaps.append(O[i + 1] / C[i] - 1)
+        out = None
+        for j in days:
+            if L[j] <= stop:
+                out = ("손절", stop / e - 1); break
+            if H[j] >= tgt:
+                out = ("익절", tgt / e - 1); break
+        out = out or ("시간", C[i + HOLD] / e - 1)
+        res.append(out[0]); rule.append(out[1])
+    n = len(res)
+    if not n:
+        return {"횟수": 0}
+    m = lambda xs: r1(np.mean(xs) * 100, 1)
+    return {"횟수": n, "다음날종가평균%": m(d1), "다음날상승": f"{sum(x > 0 for x in d1)}/{n}",
+            "3일내최고평균%": m(hi), "3일내최저평균%": m(lo),
+            "익절먼저": f"{res.count('익절')}/{n}", "손절먼저": f"{res.count('손절')}/{n}",
+            "규칙수익평균%": m(rule), "다음날시가갭평균%": m(gaps)}
+
+
+def both(df, mask):
+    """애프터(종가) 진입 성적 + 다음날 시가 진입의 핵심 두 숫자"""
+    a, o = fwd(df, mask), fwd(df, mask, "open")
+    if a["횟수"]:
+        a["시가진입"] = {"익절먼저": o.get("익절먼저"), "규칙수익평균%": o.get("규칙수익평균%")}
+    m = mask.fillna(False)
+    a["오늘신호"] = bool(m.iloc[-1])
+    a["최근신호일"] = m[m].index[-1].strftime("%Y-%m-%d") if m.any() else None
+    return a
+
+
 def signal_stats(df, who, thr, big):
     a, ret, nxt = df[who + "억"], df["chg"], df["chg"].shift(-1)
-    c3 = df["Close"].shift(-3) / df["Close"] - 1
     out = {"당일상관": r1(a.corr(ret), 2), "다음날상관": r1(a.corr(nxt), 2)}
-    o1 = df["Open"].shift(-1)                       # 신호 다음날 시가 (프리마켓·시초가에 사는 경우)
-    gap = (o1 / df["Close"] - 1) * 100              # 다음날 시가가 신호날 종가보다 몇 % 높게 시작했나
-    o3 = (df["Close"].shift(-3) / o1 - 1) * 100     # 다음날 시가에 사서 신호 3거래일 뒤 종가까지
-
-    def buy_at(cond):                               # 매수 신호 뒤 두 가지 진입 방법 비교
-        g, r = gap[cond].dropna(), o3[cond].dropna()
-        return {"다음날시가갭평균%": r1(g.mean(), 1) if len(g) else None,
-                "갭상승": f"{int((g > 0).sum())}/{len(g)}",
-                "시가매수3일후평균%": r1(r.mean(), 1) if len(r) else None,
-                "시가매수상승": f"{int((r > 0).sum())}/{len(r)}"}
-
-    for name, cond in (("2일연속매수", (a > thr) & (a.shift(1) > thr)), ("2일연속매도", (a < -thr) & (a.shift(1) < -thr))):
-        hit = c3[cond].dropna() * 100
-        out[name] = {"횟수": int(len(hit)), "3일후평균%": r1(hit.mean(), 1) if len(hit) else None,
-                     "상승": f"{int((hit > 0).sum())}/{len(hit)}"}
-        if name == "2일연속매수":
-            out[name].update(buy_at(cond))
-    nb = nxt[a > big].dropna()
-    out["큰매수다음날"] = {"기준억": big, "횟수": int(len(nb)), "다음날상승": f"{int((nb > 0).sum())}/{len(nb)}",
-                       **buy_at(a > big)}
+    out["2일연속매수"] = both(df, (a > thr) & (a.shift(1) > thr))
+    out["2일연속매도"] = both(df, (a < -thr) & (a.shift(1) < -thr))
+    out["큰매수"] = {"기준억": big, **both(df, a > big)}
     s, n = 0, 0                          # 지금 몇 일 연속인지 (+ 매수 / − 매도)
     for v in a.iloc[::-1]:
         if v == 0 or v != v or (s and np.sign(v) != s):
@@ -194,6 +228,25 @@ def signal_stats(df, who, thr, big):
         s, n = np.sign(v), n + 1
     out["지금연속"] = int(n * s)
     return out
+
+
+def setups(df, best):
+    """가격으로 정한 진입법들 — 이 종목에서 과거에 어떤 게 통했나"""
+    c, h, l, o, v = df["Close"], df["High"], df["Low"], df["Open"], df["Volume"]
+    up20 = df["ma20"] > df["ma20"].shift(5)                   # 20일선이 오르는 중 (큰 흐름 위)
+    confirm = (c > h.shift(1)) & (c > o)                       # 어제 고가 위 양봉 마감 = 반등 확인
+    pull20 = up20 & (l.rolling(3).min() <= df["ma20"] * 1.02) & (c > df["ma20"]) & confirm
+    pull5 = (df["ma5"] > df["ma20"]) & up20 & (l <= df["ma5"] * 1.01) & (c > df["ma5"]) & (c > o)
+    brk = (c > df["hh20"]) & (v >= 1.5 * df["v20"])
+    flow = df[best + "억"] > 0
+    return {
+        "눌림반등_20일선": {"설명": "20일선이 오르는 중, 최근 3일 안에 20일선 근처(+2%)까지 눌렸다가 어제 고가 위 양봉으로 마감",
+                       **both(df, pull20)},
+        "눌림반등_20일선+주인공매수": {"설명": f"위 조건 + 그날 {best}(같이 움직이는 정도가 가장 큰 주체) 순매수", **both(df, pull20 & flow)},
+        "5일선지지": {"설명": "5일선이 20일선 위(강한 흐름), 5일선 근처까지 밀렸다가 5일선 위 양봉 마감", **both(df, pull5)},
+        "돌파": {"설명": "20일 최고 종가를 넘어 마감 + 거래량이 20일 평균의 1.5배 이상", **both(df, brk)},
+        "돌파+주인공매수": {"설명": f"돌파 + 그날 {best} 순매수", **both(df, brk & flow)},
+    }
 
 
 def levels(df):
@@ -214,6 +267,12 @@ def deep(code):
     name = w["name"] if w else code
     out = {"ticker": code, "name": name, "made_at": now().isoformat(timespec="minutes"), "notes": []}
     px = fdr.DataReader(code, (dt.date.today() - dt.timedelta(days=400)).isoformat())[["Open", "High", "Low", "Close", "Volume"]]
+    c = px["Close"]                                  # 이평선·ATR은 400일 시세로 미리 계산 (120일 안에서도 값이 있게)
+    px["ma5"], px["ma20"] = c.rolling(5).mean(), c.rolling(20).mean()
+    px["hh20"] = c.shift(1).rolling(20).max()
+    px["v20"] = px["Volume"].shift(1).rolling(20).mean()
+    tr = pd.concat([px["High"] - px["Low"], (px["High"] - c.shift(1)).abs(), (px["Low"] - c.shift(1)).abs()], axis=1).max(axis=1)
+    px["atr"] = tr.rolling(14).mean()
     px.index = px.index.strftime("%Y-%m-%d")
     inv = pd.DataFrame(investor_rows(code)).set_index("date").sort_index()
     df = px.join(inv, how="inner")
@@ -232,13 +291,19 @@ def deep(code):
         "기준금액억": {"연속매수": thr, "큰매수": big, "설명": "최근 60일 평균 거래대금의 1%·2% (최소 3억·5억)"},
         "평균거래대금억": r1(avg_val, 0),
         "통계": {k: signal_stats(df, k, thr, big) for k in MAIN},
+        "ATR": {"원": int(last["atr"]), "%": r1(last["atr"] / last["Close"] * 100, 1),
+                "설명": "최근 14일 하루 평균 움직임 폭. 성적 셀 때 익절선 +1.5×ATR, 손절선 −1×ATR, 최대 3거래일 보유"},
+        "진입법성적": None,
         "추정평단": {k: avg_cost(df, k) for k in ("사모", "연기금", "투신", "금융투자", "외국인", "기관")},
         "가격대": levels(df),
         "최근20일": [{"date": d.strftime("%Y-%m-%d"), "종가": int(r["Close"]), "등락%": r1(r["chg"], 2),
                     "거래대금억": r1(r["value억"], 0), **{k: r1(r[k + "억"], 1) for k in MAIN}}
                    for d, r in df.iloc[-20:].iterrows()],
-        "계산법": "금액 = 순매수 주식 수 × 그날 (고가+저가+종가)/3. 3일후평균%·상승 = 신호날 종가(애프터마켓 매수와 비슷)에 사서 3거래일 뒤 종가, 시가매수 = 다음날 시가(프리마켓·시초가)에 사서 같은 날 종가까지. 순매수 기준이라 실제 매수·매도 총량과 펀드별 평단은 알 수 없음. 표본이 적으면 통계는 참고만.",
+        "계산법": "금액 = 순매수 주식 수 × 그날 (고가+저가+종가)/3. 성적은 '3일 안에' 기준: 신호날 종가(≈애프터마켓)에 사서 다음 3거래일 동안 최고·최저, 익절선(+1.5×ATR)과 손절선(−1×ATR) 중 먼저 닿은 쪽(같은 날 둘 다면 손절), 안 닿으면 3일째 종가. 시가진입 = 다음날 시가(≈프리마켓·시초가)에 산 경우. 순매수 기준이라 실제 매수·매도 총량과 펀드별 평단은 알 수 없음. 표본이 적으면 통계는 참고만.",
     })
+    best = max(MAIN, key=lambda k: out["통계"][k]["당일상관"] if out["통계"][k]["당일상관"] == out["통계"][k]["당일상관"] else -9)
+    out["주인공후보"] = best
+    out["진입법성적"] = setups(df, best)
     try:
         sh = short_rows(code)
         out["공매도최근10일"] = sh[:10]

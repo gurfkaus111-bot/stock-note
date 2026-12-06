@@ -202,3 +202,14 @@ body{touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-t
   .jump{position:sticky;top:0;z-index:5;background:#f2f4f6e6;backdrop-filter:blur(6px);padding:8px 8px;border-bottom:1px solid var(--line)}
   .room,.console,#summary,.card{scroll-margin-top:62px}
 }
+/* 진입법 성적 */
+.setups{display:grid;gap:6px}
+.su{background:#f9fafb;border-radius:10px;padding:8px 10px;font-size:13px;border:2px solid transparent}
+.su.pick{background:#fffaf2;border-color:#ffd59e}
+.su.today{border-color:var(--up)}
+.su .sn2{font-weight:800;font-size:13.5px}
+.su .sn2 em{font-style:normal;color:#fff;background:var(--up);border-radius:5px;padding:1px 6px;font-size:11.5px;margin-left:4px}
+.sbar{display:flex;height:7px;border-radius:4px;background:#e9edf2;overflow:hidden;margin:6px 0 4px}
+.sbar .g{background:var(--up)} .sbar .r{background:var(--dn);margin-left:auto}
+.su .sv{color:var(--sub);font-size:12.5px} .su .few{color:var(--amber);font-weight:700}
+.su .snote{font-size:12.5px;color:var(--sub);margin-top:3px}
