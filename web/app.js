@@ -4,7 +4,10 @@ const state = {
   latest: null, index: null, briefs: {}, claude: {}, claudeDates: [], flows: null, score: null,
   date: null, slot: null, open: null, allNews: false,
   mkt: localStorage.getItem("mkt") || "전체", filter: "전체", sort: localStorage.getItem("sort") || "기본",
+  tab: localStorage.getItem("tab") || "관심",
 };
+const bigWon = v => v == null ? "—" : v >= 1e12 ? `${(v / 1e12).toLocaleString("ko-KR", { maximumFractionDigits: v >= 1e14 ? 0 : 1 })}조` : `${Math.round(v / 1e8).toLocaleString("ko-KR")}억`;
+const firstSentence = t => (t || "").split(/(?<=\.)\s/)[0];
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const $ = id => document.getElementById(id);
@@ -162,12 +165,35 @@ function drawList() {
   const [evDate, ev] = latestEval();
   $("eval-meta").textContent = ev ? `평가 ${ev.written_at?.replace("T", " ").slice(5) || evDate} · 사서 2~3일 안에 정리하는 단기 추세 관점` : `아직 Claude 평가가 없어요 · 집 PC 클로드코드에 "오늘 평가 업데이트해줘"라고 하면 채워요`;
 
-  let stocks = (state.latest?.stocks || []).filter(s => state.mkt === "전체" || (state.mkt === "국내") === (s.market === "KR"));
+  // 섹터 탭: 관심 + 섹터들. 섹터 안은 시가총액 큰 순
+  const byT = Object.fromEntries((state.latest?.stocks || []).map(s => [s.ticker, s]));
+  const secs = state.latest?.sectors || [];
+  const tabs = [["관심", state.latest?.watchlist || (state.latest?.stocks || []).map(s => s.ticker)], ...secs.map(x => [x.name, x.tickers])];
+  if (!tabs.find(t => t[0] === state.tab)) state.tab = "관심";
+  const avgChg = ts => {   // 섹터 평균 등락률 (시총 가중)
+    let w = 0, v = 0;
+    for (const t of ts) { const s = byT[t]; if (s?.stats?.chg != null && s.marcap) { w += s.marcap; v += s.marcap * s.stats.chg; } }
+    return w ? v / w : null;
+  };
+  $("sector-tabs").innerHTML = tabs.map(([k, ts]) => {
+    const a = k === "관심" ? null : avgChg(ts);
+    return `<span class="stab ${k === state.tab ? "on" : ""}" data-k="${esc(k)}">${esc(k)}${a == null ? "" : ` <small class="${cls(a)}">${pct(a, 1)}</small>`}</span>`;
+  }).join("");
+  document.querySelectorAll("#sector-tabs .stab").forEach(e => e.onclick = () => {
+    state.tab = e.dataset.k; state.open = null; state.filter = "전체"; localStorage.setItem("tab", state.tab); drawList();
+    const top = $("sec-list").getBoundingClientRect().top;
+    if (top < 0) $("sec-list").scrollIntoView({ block: "start" });   // 목록이 짧아져 화면이 아래로 밀려나지 않게
+  });
+  document.querySelector("#sector-tabs .stab.on")?.scrollIntoView({ block: "nearest", inline: "center" });
+  const tabTickers = tabs.find(t => t[0] === state.tab)[1];
+  let stocks = tabTickers.map(t => byT[t]).filter(Boolean);
+  if (state.tab !== "관심") stocks.sort((a, b) => (b.marcap || 0) - (a.marcap || 0));
+  stocks = stocks.filter(s => state.mkt === "전체" || (state.mkt === "국내") === (s.market === "KR"));
   const nWatch = stocks.filter(isWatch).length, nBox = stocks.filter(hasBox).length;
   const filters = [["전체", stocks.length], ["수급 확인", nWatch], ["박스권", nBox]];
   if (!filters.find(f => f[0] === state.filter)) state.filter = "전체";
   $("filters").innerHTML = filters.map(([k, n]) => `<span class="fchip ${k === state.filter ? "on" : ""} ${k === "수급 확인" && n ? "hl" : ""}" data-k="${k}">${k} <b>${n}</b></span>`).join("") +
-    `<select id="sort" aria-label="정렬">${["기본", "많이 오른 순", "많이 내린 순", "평가순"].map(k => `<option ${k === state.sort ? "selected" : ""}>${k}</option>`).join("")}</select>`;
+    `<select id="sort" aria-label="정렬">${[state.tab === "관심" ? "기본" : "시총순", "많이 오른 순", "많이 내린 순", "평가순"].map(k => `<option ${k === state.sort ? "selected" : ""}>${k}</option>`).join("")}</select>`;
   document.querySelectorAll("#filters .fchip").forEach(e => e.onclick = () => { state.filter = e.dataset.k; drawList(); });
   $("sort").onchange = e => { state.sort = e.target.value; localStorage.setItem("sort", state.sort); drawList(); };
 
@@ -182,13 +208,13 @@ function drawList() {
   $("list").innerHTML = stocks.map(s => {
     const e = ev?.evals?.[s.ticker];
     const st = s.stats;
-    const one = e?.summary || s.news?.[0]?.title || "";
+    const one = e?.summary || (state.tab === "관심" ? s.news?.[0]?.title : "") || `시총 ${bigWon(s.marcap)} · ${firstSentence(s.about)}` || "";
     let h = `<div class="row ${state.open === s.ticker ? "open" : ""} ${isWatch(s) ? "watch" : ""}" data-t="${esc(s.ticker)}">
       ${logoHTML(s)}
       <div style="min-width:0"><div class="nm">${esc(s.name)} ${tagsHTML(s)}</div><div class="one">${esc(one)}</div></div>
       <div class="r hide-m">${spark(st?.spark)}</div>
       <div class="pb"><div class="price">${price(st, s.market)}</div><div class="chg ${cls(st?.chg)}">${pct(st?.chg)}</div></div>
-      <div>${e ? `<div class="pill p-${esc(e.rating)}">${esc(e.rating)}</div>` : `<div class="c p-none">평가 전</div>`}</div></div>`;
+      <div>${e ? `<div class="pill p-${esc(e.rating)}">${esc(e.rating)}</div>` : state.tab === "관심" ? `<div class="c p-none">평가 전</div>` : ""}</div></div>`;
     if (state.open === s.ticker) h += detailHTML(s, e, evDate);
     return h;
   }).join("") || `<div class="empty" style="margin-top:8px">조건에 맞는 종목이 없어요.</div>`;
@@ -202,7 +228,15 @@ function drawList() {
 function detailHTML(s, e, evDate) {
   const st = s.stats;
   let h = `<div class="detail">`;
-  if (s.market === "KR") h += `<a class="toss" href="${tossURL(s.ticker)}" target="_blank" rel="noopener">토스증권에서 차트 보기 ›</a>`;
+  // 회사 소개 + 섹터 안 시총 순위
+  const ranks = (state.latest?.sectors || []).filter(x => x.tickers.includes(s.ticker)).map(x => {
+    const order = x.tickers.map(t => state.latest.stocks.find(y => y.ticker === t)).filter(Boolean).sort((a, b) => (b.marcap || 0) - (a.marcap || 0));
+    return `${x.name} 시총 ${order.findIndex(y => y.ticker === s.ticker) + 1}위/${order.length}`;
+  });
+  h += `<div class="box about"><h3>${esc(s.name)} <span class="sub" style="margin:0;font-weight:400">${s.market === "US" ? "미국" : "한국"} · 시총 ${bigWon(s.marcap)}${s.market === "US" ? " (원화 환산)" : ""}</span></h3>
+    ${s.about ? `<p>${esc(s.about)}</p>` : `<p class="sub" style="margin:0">설명이 아직 없어요.</p>`}
+    ${ranks.length ? `<div class="chips" style="margin-top:8px">${ranks.map(r => `<span class="chip">${esc(r)}</span>`).join("")}</div>` : ""}
+    ${s.market === "KR" ? `<a class="toss" href="${tossURL(s.ticker)}" target="_blank" rel="noopener">토스증권에서 차트 보기 ›</a>` : ""}</div>`;
   // Claude 평가
   if (e) {
     const stale = st?.date && e.ref_date && st.date > e.ref_date;
@@ -211,7 +245,7 @@ function detailHTML(s, e, evDate) {
       <ul>${(e.reasons || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul>
       <div class="cond"><div><b>들어가려면 확인할 것</b>${esc(e.entry || "—")}</div><div><b>이렇게 되면 생각을 바꿈</b>${esc(e.invalid || "—")}</div></div>
       ${e.news_summary ? `<div class="sub" style="margin:10px 0 0">뉴스 요약: ${esc(e.news_summary)}</div>` : ""}</div>`;
-  } else {
+  } else if ((state.latest?.watchlist || []).includes(s.ticker)) {
     h += `<div class="box"><h3>Claude 평가</h3><div class="sub" style="margin:0">아직 평가 전이에요.</div></div>`;
   }
   h += flowHTML(s);

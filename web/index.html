@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="나만의 증권">
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header class="top">
@@ -20,7 +20,7 @@
     <div class="updated" id="updated"></div>
   </div>
   <nav class="jump">
-    <a href="#sec-brief">브리핑</a><a href="#sec-list">관심종목</a><a href="#sec-guide">읽는 법</a><a href="#sec-score">성적</a>
+    <a href="#sec-brief">브리핑</a><a href="#sec-list">종목</a><a href="#sec-guide">읽는 법</a><a href="#sec-score">성적</a>
   </nav>
 </header>
 <main class="wrap">
@@ -35,9 +35,10 @@
     </section>
     <section class="card" id="sec-list">
       <div class="card-head">
-        <h2>관심종목 · Claude 단기 평가</h2>
+        <h2>종목 · 섹터별</h2>
         <div class="seg" id="mkt-seg"></div>
       </div>
+      <div class="stabs" id="sector-tabs"></div>
       <div class="sub" id="eval-meta"></div>
       <div class="filters" id="filters"></div>
       <div class="list-head"><span></span><span>종목</span><span class="r hide-m">30일</span><span class="r">현재가</span><span class="c">평가</span></div>
@@ -64,6 +65,6 @@
   </aside>
 </main>
 <footer class="foot">Claude 평가는 단기(2~3일) 추세 관점의 실험 기록이에요. 투자 권유가 아니며, 매매 판단은 직접 하세요. 주문 기능은 없어요.</footer>
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

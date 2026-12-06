@@ -29,7 +29,9 @@
 - 수급(집 PC): `$env:PYTHONIOENCODING='utf-8'; .\.venv\Scripts\python.exe flows.py`
 - 로컬로 확인만: `collect.py` (관심종목 + 지금 시간대), `collect.py us|mid|close` (시간대만), `collect.py all close`
 - 화면: GitHub Pages 주소의 `/web/`. 집에서 미리보기는 `.\.venv\Scripts\python.exe -m http.server 8502` → http://localhost:8502/web/
-- 관심종목 바꾸기: `watchlist.py` (고친 뒤 commit·push 해야 클라우드에 반영)
+- 관심종목 바꾸기: `watchlist.py` / 섹터·종목 설명 바꾸기: `sectors.py` (고친 뒤 commit·push 해야 클라우드에 반영)
+  - 섹터 종목 설명(`ABOUT`)은 사업 내용만, 주가 전망은 쓰지 않는다. 시총 순위는 화면이 자동 계산
+- Claude 평가는 관심종목(`watchlist.py`)만 한다. 섹터 종목은 사용자가 따로 말할 때만
 
 ## "수급 업데이트해줘"
 1. `git pull`

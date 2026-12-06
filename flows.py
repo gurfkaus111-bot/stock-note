@@ -5,16 +5,16 @@
 토스 Open API는 등록한 IP(집 PC)에서만 열려서 클라우드(GitHub)에서는 못 받는다.
 그래서 이 파일만 따로 돌려 data/flows.json 에 쓴다. 클라우드는 이 파일을 건드리지 않는다.
 
-  python flows.py        관심종목 중 국내 종목의 외국인·기관·개인 매매, 보유율, 공매도
+  python flows.py        관심종목·섹터 종목 중 국내 종목의 외국인·기관·개인 매매, 보유율, 공매도
 """
 
 import sys
+import time
 
 import numpy as np
 
 import toss
-from collect import DATA, now, r1, save
-from watchlist import WATCHLIST
+from collect import DATA, load, now, r1, save, universe
 
 
 def _streak(vals):
@@ -49,11 +49,11 @@ def flow_signals(code):
             word = "순매수" if (today or 0) > 0 else "순매도"
             if abs(info["streak"]) >= 3:
                 out["signals"].append({"who": who, "dir": "up" if info["streak"] > 0 else "dn", "kind": "streak",
-                                       "strong": abs(info["streak"]) >= 5,
+                                       "strong": abs(info["streak"]) >= 7,
                                        "text": f"{who} {abs(info['streak'])}일 연속 {'순매수' if info['streak'] > 0 else '순매도'}"})
             if info["ratio"] and info["ratio"] >= 2.5:
                 out["signals"].append({"who": who, "dir": "up" if today > 0 else "dn", "kind": "spike",
-                                       "strong": True,
+                                       "strong": info["ratio"] >= 4,
                                        "text": f"{who} 오늘 {word}, 평소의 {info['ratio']:.1f}배"})
         f, g, p = out["외국인"]["today"], out["기관"]["today"], out["개인"]["today"]
         if f and g and f > 0 and g > 0:
@@ -68,7 +68,7 @@ def flow_signals(code):
             out["보유율"] = {"now": r1(hold[0]), "chg20": r1(hold[0] - hold[-1])}
             if abs(hold[0] - hold[-1]) >= 0.3:
                 out["signals"].append({"who": "외국인", "dir": "up" if hold[0] > hold[-1] else "dn", "kind": "hold",
-                                       "strong": abs(hold[0] - hold[-1]) >= 1.0,
+                                       "strong": abs(hold[0] - hold[-1]) >= 2.5,
                                        "text": f"외국인 보유율 {len(hold)}일간 {hold[0] - hold[-1]:+.2f}%p"})
     except toss.TossError as e:
         out["notes"].append(f"투자자별 매매 못 받음: {e}")
@@ -94,19 +94,34 @@ def main():
     if not ok:
         print(f"토스 키가 없어서 수급을 받지 않았어요: {msg}")
         return 1
-    stocks = {}
-    for w in WATCHLIST:
-        if w["market"] == "KR":
-            stocks[w["ticker"]] = flow_signals(w["ticker"])
-            got = "받음" if "days" in stocks[w["ticker"]] else "못 받음 " + " / ".join(stocks[w["ticker"]]["notes"])
-            print(f"  {w['name']}: {got}")
-    good = sum("days" in f for f in stocks.values())
+    old = (load(DATA / "flows.json", {}) or {}).get("stocks", {})
+    stocks, failed = {}, []
+    for w in universe():
+        if w["market"] != "KR":
+            continue
+        f = flow_signals(w["ticker"])
+        if "days" not in f and any("한도" in n for n in f["notes"]):   # 조회 한도면 잠깐 쉬고 한 번 더
+            time.sleep(3)
+            f = flow_signals(w["ticker"])
+        if "days" in f:
+            stocks[w["ticker"]] = f
+        else:
+            failed.append(f"{w['name']}({' / '.join(f['notes'])})")
+            if w["ticker"] in old:              # 못 받으면 예전 자료를 그대로 두고 '예전 자료' 표시
+                stocks[w["ticker"]] = {**old[w["ticker"]], "stale": True}
+        time.sleep(0.15)
+    good = len(stocks) - sum(1 for f in stocks.values() if f.get("stale"))
     if not good:
         print("한 종목도 못 받아서 data/flows.json 은 그대로 두었어요 (가짜 값 안 넣음).")
+        for x in failed[:5]:
+            print("  ", x)
         return 1
     save(DATA / "flows.json", {"collected_at": now().isoformat(timespec="minutes"),
                                "source": "토스증권 Open API (조회 전용)", "stocks": stocks})
-    print(f"수급 {good}/{len(stocks)}종목 저장 → data/flows.json")
+    print(f"수급 {good}종목 새로 받음, 못 받음 {len(failed)}종목 → data/flows.json")
+    for x in failed[:10]:
+        print("  못 받음:", x)
+    print("수급 확인 종목:", [w["name"] for w in universe() if stocks.get(w["ticker"], {}).get("watch")])
     return 0
 
 

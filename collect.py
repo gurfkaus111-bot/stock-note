@@ -35,6 +35,7 @@ import numpy as np
 import pandas as pd
 import requests
 
+from sectors import ABOUT, SECTORS, US_DOMAINS
 from watchlist import WATCHLIST
 
 ROOT = Path(__file__).resolve().parent
@@ -172,26 +173,61 @@ def logo(key, domain):
         return f"data/logos/{key}.png"
     if not domain:
         return None
-    try:
-        r = requests.get(f"https://www.google.com/s2/favicons?domain={domain}&sz=64", timeout=10)
-    except requests.RequestException:
-        return None
-    if r.status_code != 200 or not r.headers.get("content-type", "").startswith("image"):
-        return None  # 아이콘이 없으면 화면에서 글자 동그라미로
-    p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_bytes(r.content)
-    return f"data/logos/{key}.png"
+    # 구글 아이콘 → 없으면 덕덕고 아이콘. 둘 다 없으면 화면에서 글자 동그라미로
+    bare = domain.removeprefix("www.")
+    for url in (f"https://www.google.com/s2/favicons?domain={bare}&sz=64",
+                f"https://www.google.com/s2/favicons?domain=www.{bare}&sz=64",
+                f"https://icons.duckduckgo.com/ip3/{bare}.ico"):
+        try:
+            r = requests.get(url, timeout=10)
+        except requests.RequestException:
+            continue
+        if r.status_code == 200 and r.headers.get("content-type", "").startswith("image") and len(r.content) > 100:
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_bytes(r.content)
+            return f"data/logos/{key}.png"
+    return None
 
 
 def _domain(url):
     if not isinstance(url, str) or not url.strip():
         return ""
-    u = url.strip()
-    u = u if "://" in u else "http://" + u
-    return urllib.parse.urlparse(u).netloc.removeprefix("www.")
+    u = re.sub(r"^https?:/*", "", url.strip(), flags=re.I)   # 'https:/abc.com' 같은 잘못된 주소도 처리
+    return urllib.parse.urlparse("http://" + u).netloc.removeprefix("www.")
 
 
-# ── 관심종목 전체 ─────────────────────────────────────────
+# ── 관심종목 + 섹터 종목 전체 ─────────────────────────────
+def universe():
+    """관심종목과 섹터 종목을 합친 목록 (코드가 같으면 하나만)."""
+    out = {w["ticker"]: dict(w) for w in WATCHLIST}
+    for _, stocks in SECTORS:
+        for name, code, market in stocks:
+            out.setdefault(code, {"name": name, "ticker": code, "market": market, "domain": US_DOMAINS.get(code, "")})
+    return list(out.values())
+
+
+def market_caps(notes):
+    """시가총액(원). 한국=한국거래소, 미국=나스닥 공개 자료(달러) × 환율."""
+    caps, usdkrw = {}, None
+    try:
+        k = fdr.StockListing("KRX")
+        caps.update({c: float(m) for c, m in zip(k["Code"], k["Marcap"]) if m == m})
+    except Exception as e:
+        notes.append(f"한국 시가총액 못 받음: {type(e).__name__}")
+    try:
+        usdkrw = float(fdr.DataReader("USD/KRW", (dt.date.today() - dt.timedelta(days=10)).isoformat())["Close"].dropna().iloc[-1])
+        r = requests.get("https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=10000&download=true",
+                         headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+        for x in r.json()["data"]["rows"]:
+            try:
+                caps.setdefault(x["symbol"], float(x["marketCap"]) * usdkrw)
+            except (TypeError, ValueError):
+                pass
+    except Exception as e:
+        notes.append(f"미국 시가총액 못 받음: {type(e).__name__}")
+    return caps, usdkrw
+
+
 def collect_watchlist():
     notes = []
     homepages = {}
@@ -200,9 +236,13 @@ def collect_watchlist():
         homepages = dict(zip(desc["Code"], desc["HomePage"].map(_domain)))
     except Exception as e:
         notes.append(f"회사 홈페이지 목록 못 받음: {type(e).__name__}")
+    caps, usdkrw = market_caps(notes)
+
     def one(w):
         item = {k: w[k] for k in ("name", "ticker", "market")}
         item["notes"] = []
+        item["about"] = ABOUT.get(w["ticker"], "")
+        item["marcap"] = caps.get(w["ticker"])
         try:
             item["stats"] = stock_stats(daily(w["ticker"]))
         except Exception as e:
@@ -214,12 +254,18 @@ def collect_watchlist():
         except Exception as e:
             item["news"] = []
             item["notes"].append(f"뉴스 못 받음: {type(e).__name__}")
-        item["logo"] = logo(w["ticker"], w["domain"] or homepages.get(w["ticker"], ""))
+        item["logo"] = logo(w["ticker"], w.get("domain") or homepages.get(w["ticker"], ""))
         return item
 
     with ThreadPoolExecutor(max_workers=6) as pool:
-        stocks = list(pool.map(one, WATCHLIST))
-    return stocks, notes
+        stocks = list(pool.map(one, universe()))
+    no_news = sum(1 for s in stocks if not s["news"])
+    if no_news > len(stocks) // 2:
+        notes.append(f"{no_news}개 종목은 최근 뉴스가 비어 있어요 (구글 뉴스가 막았을 수 있어요)")
+    extra = {"watchlist": [w["ticker"] for w in WATCHLIST],
+             "sectors": [{"name": n, "tickers": [c for _, c, _ in st]} for n, st in SECTORS],
+             "usdkrw": r1(usdkrw)}
+    return stocks, notes, extra
 
 
 def indices(symbols):
@@ -378,10 +424,11 @@ def main(argv):
         print("사용법: python collect.py [us|mid|close]   또는   python collect.py all [us|mid|close]")
         return 1
     if full:
-        stocks, notes = collect_watchlist()
+        stocks, notes, extra = collect_watchlist()
         save(DATA / "latest.json", {"collected_at": now().isoformat(timespec="minutes"),
-                                     "stocks": stocks, "notes": notes})
-        print(f"관심종목 {len(stocks)}개 저장 · 안내 {notes}")
+                                     "stocks": stocks, "notes": notes, **extra})
+        print(f"종목 {len(stocks)}개 저장 · 시세 {sum(1 for s in stocks if s['stats'])} · "
+              f"뉴스 있는 종목 {sum(1 for s in stocks if s['news'])} · 안내 {notes}")
     s = slot or current_slot()
     rec = collect_slot(s)
     print(f"{rec['label']} 자료 저장 · 뉴스 {len(rec['headlines'])}건 · 안내 {rec['notes']}")
