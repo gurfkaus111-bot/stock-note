@@ -249,7 +249,7 @@ function chartSVG(s) {
   const c = state.charts?.stocks?.[s.ticker];
   if (!c) return "";
   const W = 600, H = 170, P = 4;
-  const series = [["c", "#191f28", 2], ["m60", "#00a661", 1.4], ["m20", "#f04452", 1.6], ["m5", "#ff8a00", 1.4]];
+  const series = [["c", "#191f28", 2], ["m60", "#ff8a00", 1.4], ["m20", "#f04452", 1.6], ["m5", "#00a661", 1.4]];
   const vals = series.flatMap(([k]) => c[k]).filter(v => v != null);
   const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1, n = c.c.length;
   const xy = (v, i) => `${(i / (n - 1) * W).toFixed(1)},${(P + (hi - v) / span * (H - 2 * P)).toFixed(1)}`;
@@ -275,7 +275,7 @@ function maHTML(s) {
     <div class="mawhy">${esc(m.why)}</div>
     <div class="mean">${esc(info.mean)}</div>
     <div class="machart" id="mac">${chartSVG(s) || `<div class="sub" style="margin:0">그림 불러오는 중…</div>`}</div>
-    <div class="malegend"><span><i style="background:#191f28"></i>주가</span><span><i style="background:#ff8a00"></i>5일선</span><span><i style="background:#f04452"></i>20일선</span><span><i style="background:#00a661"></i>60일선</span><span>최근 60거래일</span></div>
+    <div class="malegend"><span><i style="background:#191f28"></i>주가</span><span><i style="background:#00a661"></i>5일선</span><span><i style="background:#f04452"></i>20일선</span><span><i style="background:#ff8a00"></i>60일선</span><span>최근 60거래일</span></div>
     <div class="kv" style="margin-top:10px">${[5, 20, 60, 120].map(cell).join("")}</div></div>`;
 }
 
