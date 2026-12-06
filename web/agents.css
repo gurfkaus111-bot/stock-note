@@ -213,3 +213,4 @@ body{touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-t
 .sbar .g{background:var(--up)} .sbar .r{background:var(--dn);margin-left:auto}
 .su .sv{color:var(--sub);font-size:12.5px} .su .few{color:var(--amber);font-weight:700}
 .su .snote{font-size:12.5px;color:var(--sub);margin-top:3px}
+.legend{margin:4px 0 6px;font-size:13px}.legend summary{cursor:pointer;color:var(--muted);font-size:12.5px}.legend ul{margin:6px 0 0;padding-left:18px;line-height:1.7;color:var(--sub)}.legend b{margin-right:6px}

@@ -183,6 +183,11 @@ function drawCards(view) {
   if (done.length) {
     s = `<div class="card sum"><h3>${sprite(BOSS_LOOK).replace('class="man"', 'width="22" height="24"')} 반장 정리 <span class="ref">누르면 그 종목 카드로</span></h3>
       ${view.summary ? `<div class="total">${esc(view.summary)}</div>` : ""}
+      <details class="legend"><summary>판정 뜻</summary><ul>
+        <li><b class="v-go">진입 조건 충족</b> 오늘 신호가 켜짐 → 장 마감 뒤(애프터)나 다음날 시가가 자리</li>
+        <li><b class="v-wait">대기</b> 이 종목에 통한 진입법이 있고, 정해 둔 조건이 오기를 기다림</li>
+        <li><b class="v-no">관망</b> 통한 진입법이 없거나 큰손이 계속 팔아서, 계획 없이 흐름만 지켜봄</li>
+        <li><b class="v-no">계획 폐기</b> 메모에 정한 손절선·박스가 깨짐</li></ul></details>
       <div class="srows">${done.map(([a, i]) => {
         const c = a.card, ch = c.checklist || [];
         return `<a class="srow" href="#card-${esc(a.ticker)}"><span class="sn">${i + 1}. ${esc(a.name)}</span><span class="verdict ${verdictClass(c.verdict)}">${esc(c.verdict)}</span>
