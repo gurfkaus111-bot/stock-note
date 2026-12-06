@@ -166,3 +166,39 @@ select,.btn{font:inherit;font-size:13px;background:#fff;color:var(--text);border
   .lrow .ll{grid-column:1/-1;grid-row:2}
 }
 .box .how{margin:6px 0 2px;font-size:13px;color:#5b6472}
+
+/* ── 편의성 (2026-12-07): 옆으로 밀림 막기, 바로가기, 휴대폰 정리 ── */
+html,body{overflow-x:hidden;overflow-x:clip}
+body{touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+#run-pick{max-width:100%;min-width:0;text-overflow:ellipsis}
+.jump{display:flex;gap:6px;width:100%}
+.jump a{flex:1;text-align:center;font-size:13px;font-weight:700;padding:7px 4px;border-radius:8px;background:#f2f4f6;color:var(--sub);text-decoration:none;border:1px solid var(--line)}
+.jump a.on{background:var(--text);color:#fff;border-color:var(--text)}
+.room,.console,#summary,.card{scroll-margin-top:120px}
+.con-body{overscroll-behavior:contain}
+.con-more{border:0;border-top:1px solid var(--line);background:#fff;color:#c25e00;font:inherit;font-size:13px;font-weight:700;padding:10px;cursor:pointer;border-radius:0 0 12px 12px}
+.card-tools{display:flex;justify-content:flex-end;margin-top:10px}
+.btn2{font:inherit;font-size:13px;font-weight:700;padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--sub);cursor:pointer}
+.to-top{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;background:var(--text);color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:15px;box-shadow:0 4px 12px #0003;opacity:0;pointer-events:none;transition:opacity .2s;z-index:6}
+.to-top.show{opacity:.85;pointer-events:auto}
+.agent .tap{font-size:10.5px;color:var(--muted);margin-top:3px}
+@media (min-width:981px){.jump{display:none}}
+@media (max-width:600px){
+  .bar{gap:6px}.title{flex-basis:auto}.title small{display:none}
+  #run-pick{flex:1 1 100%;order:5;font-size:13px}
+  .jump{order:6}
+  .room,.console,#summary,.card{scroll-margin-top:150px}
+  /* 휴대폰: 대화창은 안쪽 스크롤 대신 최근 몇 줄만 → 손가락이 걸리지 않게 */
+  .console{max-height:none}
+  .con-body{overflow:visible}
+  .console:not(.all) .msg-row.old{display:none}
+  .bubble{height:auto;min-height:48px}
+  .board-sign{min-width:0;max-width:62%}
+}
+/* 휴대폰: 머리줄은 같이 올라가고, 바로가기 줄만 위에 붙어 있게 (화면을 덜 가림) */
+.jump{max-width:1240px;margin:0 auto;padding:8px 16px 0}
+@media (max-width:980px){
+  .bar{position:static}
+  .jump{position:sticky;top:0;z-index:5;background:#f2f4f6e6;backdrop-filter:blur(6px);padding:8px 8px;border-bottom:1px solid var(--line)}
+  .room,.console,#summary,.card{scroll-margin-top:62px}
+}

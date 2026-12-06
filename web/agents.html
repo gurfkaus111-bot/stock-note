@@ -2,13 +2,13 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>분석실 · 나만의 증권</title>
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css">
-<link rel="stylesheet" href="agents.css?v=4">
+<link rel="stylesheet" href="agents.css?v=5">
 </head>
 <body>
 <header class="bar">
@@ -20,8 +20,11 @@
   <button id="replay" class="btn">▶ 다시보기</button>
   <span class="clock" id="clock">--:--:--</span>
 </header>
+  <nav class="jump" aria-label="바로가기">
+    <a href="#top-room" data-go="room">🏢 사무실</a><a href="#top-chat" data-go="chat">💬 대화</a><a href="#summary" data-go="res">📋 결과</a>
+  </nav>
 <main class="layout">
-  <section class="room">
+  <section class="room" id="top-room">
     <div class="wall">
       <div class="window"></div><div class="window"></div>
       <div class="board-sign" id="sign">오늘의 분석</div>
@@ -33,18 +36,21 @@
       <div class="deco"><span class="plant"></span><span class="cooler"></span><span class="plant"></span></div>
     </div>
   </section>
-  <aside class="console">
+  <aside class="console" id="top-chat">
     <div class="con-head">◆ 에이전트 대화창</div>
     <div class="con-tabs" id="con-tabs"></div>
     <div class="con-body" id="feed"></div>
+    <button class="con-more" id="con-more" hidden>대화 전체 보기 ▾</button>
   </aside>
 </main>
 <div class="tape"><div class="tape-in" id="tape"></div></div>
 <section class="results">
   <div id="summary"></div>
+  <div class="card-tools" id="card-tools" hidden><button class="btn2" id="open-all">자세히 모두 펼치기</button></div>
   <div id="cards"></div>
   <p class="foot">에이전트들이 토스 수급·시세·뉴스·공시를 나눠 읽고 정리한 실험 기록이에요. 추정 평단은 순매수로 거꾸로 계산한 대략 값이고, 투자 권유가 아니에요. 매매 판단은 직접 하세요.</p>
 </section>
-<script src="agents.js?v=6"></script>
+<a class="to-top" id="to-top" href="#" aria-label="맨 위로">▲</a>
+<script src="agents.js?v=7"></script>
 </body>
 </html>

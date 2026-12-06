@@ -53,10 +53,11 @@ function deskHTML({ id, look, name, sub, log, verdict, pm }) {
     <div class="scene">${sprite(look)}<div class="tbl"></div><div class="leg l"></div><div class="leg r"></div>
       <div class="kb"></div><div class="mon"><div class="scr">${SCREEN[step] || "💻"}</div></div><div class="lamp"></div></div>
     <div class="plate">${esc(name)}<small>${esc(sub)}</small></div>
-    ${verdict ? `<span class="verdict ${verdictClass(verdict)}">${esc(verdict)}</span>` : ""}</div>`;
+    ${verdict ? `<span class="verdict ${verdictClass(verdict)}">${esc(verdict)}</span><span class="tap">눌러서 결과 보기 ›</span>` : ""}</div>`;
 }
 
 function draw(view) {
+  st.view = view;
   const agents = listOf(view);
   // 반장
   $("pm").innerHTML = deskHTML({ id: "boss", look: BOSS_LOOK, name: "반장 (PM)", sub: "지금 대화하는 Claude", log: view.boss, pm: true });
@@ -93,12 +94,16 @@ function drawFeed(view) {
     ...agents.flatMap((a, i) => a.log.map(x => ({ ...x, who: `${NICK[i % NICK.length]}·${a.name}`, col: COLORS[i % COLORS.length], name: a.name })))]
     .filter(x => st.tab === "전체" || x.name === st.tab).sort((a, b) => a.t.localeCompare(b.t));
   const body = $("feed"), stick = body.scrollTop + body.clientHeight >= body.scrollHeight - 30;
-  body.innerHTML = rows.map(x => {
+  const RECENT = 6;
+  body.innerHTML = rows.map((x, i) => {
     const k = x.t + x.who + x.msg, isNew = !st.seen.has(k);
     st.seen.add(k);
-    return `<div class="msg-row ${isNew ? "new" : ""}"><span class="t">${hm(x.t)}</span><span class="who" style="background:${x.col}">${esc(x.who)}</span><span class="st">[${esc(x.step)}]</span>${esc(x.msg)}</div>`;
+    return `<div class="msg-row ${isNew ? "new" : ""} ${i < rows.length - RECENT ? "old" : ""}"><span class="t">${hm(x.t)}</span><span class="who" style="background:${x.col}">${esc(x.who)}</span><span class="st">[${esc(x.step)}]</span>${esc(x.msg)}</div>`;
   }).join("");
   if (stick) body.scrollTop = body.scrollHeight;
+  const more = $("con-more"), all = $("top-chat").classList.contains("all");
+  more.hidden = rows.length <= RECENT || !matchMedia("(max-width:600px)").matches;
+  more.textContent = all ? "최근 대화만 보기 ▴" : `대화 전체 보기 (${rows.length}줄) ▾`;
   const ts = rows.map(x => x.t);
   if (ts.length) $("clock").textContent = hm(ts[ts.length - 1]);
 }
@@ -169,8 +174,18 @@ function drawCards(view) {
           <span class="so">${esc(c.one_liner || c.headline)}</span><span class="sm">${won(c.ref_price)} · 점검 ${ch.filter(x => x.met === true).length}/${ch.length}</span></a>`;
       }).join("")}</div></div>`;
   }
+  const html = done.map(([a, i]) => cardHTML(a, i)).join("");
+  if (s + html === st.cardsHTML) return;          // 바뀐 게 없으면 그대로 (펼친 칸·스크롤 유지)
+  const opened = new Set([...document.querySelectorAll("#cards details[open]")].map(d => d.dataset.k));
+  st.cardsHTML = s + html;
   $("summary").innerHTML = s;
-  $("cards").innerHTML = done.map(([a, i]) => cardHTML(a, i)).join("");
+  $("cards").innerHTML = html;
+  document.querySelectorAll("#cards .card").forEach(card => card.querySelectorAll("details").forEach((d, j) => {
+    d.dataset.k = card.id + ":" + j;
+    if (opened.has(d.dataset.k) || st.openAll) d.open = true;
+  }));
+  $("card-tools").hidden = !done.length;
+  $("open-all").textContent = st.openAll ? "자세히 모두 접기" : "자세히 모두 펼치기";
 }
 
 async function loadRun(run) {
@@ -200,7 +215,7 @@ async function replay() {
   st.replaying = true; st.lastStep = {}; st.seen = new Set();
   $("mode").textContent = "다시보기"; $("mode").className = "chip mode live";
   $("replay").style.display = "none";
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  $("top-room").scrollIntoView({ behavior: "smooth" });
   const d = st.data;
   const events = [...d.info.boss.log.map(x => ({ ...x, who: "boss" })), ...Object.values(d.agents).flatMap(a => a.log.map(x => ({ ...x, who: a.ticker })))]
     .sort((a, b) => a.t.localeCompare(b.t));
@@ -228,14 +243,44 @@ async function drawTape(tickers) {
   const runs = (idx?.runs || []).slice().reverse();
   if (!runs.length) {
     $("desks").innerHTML = `<div class="empty">아직 분석 기록이 없어요. 집 PC 클로드코드에 "비나텍, 대한광통신 단타 분석해줘"처럼 말하면 담당 에이전트들이 여기 출근해서 일해요.</div>`;
-    $("replay").style.display = "none"; drawTape([]); return;
+    $("replay").style.display = "none"; drawTape([]); setupUI(); return;
   }
   const want = new URLSearchParams(location.search).get("run");
   st.run = runs.find(r => r.run === want)?.run || runs[0].run;
-  const label = r => `${r.run.slice(4, 6)}/${r.run.slice(6, 8)} ${r.run.slice(9, 11)}:${r.run.slice(11, 13)} · ${r.names.join(", ")}`;
+  const label = r => `${r.run.slice(4, 6)}/${r.run.slice(6, 8)} ${r.run.slice(9, 11)}:${r.run.slice(11, 13)} · ${r.names.length > 2 ? `${r.names[0]} 외 ${r.names.length - 1}종목` : r.names.join(", ")}`;
   $("run-pick").innerHTML = runs.map(r => `<option value="${esc(r.run)}" ${r.run === st.run ? "selected" : ""}>${esc(label(r))}</option>`).join("");
-  $("run-pick").onchange = e => { st.run = e.target.value; st.lastStep = {}; st.seen = new Set(); refresh(); };
+  $("run-pick").onchange = e => {
+    st.run = e.target.value; st.lastStep = {}; st.seen = new Set(); st.cardsHTML = null;
+    history.replaceState(null, "", "?run=" + st.run);   // 새로고침해도 같은 분석
+    refresh();
+  };
+  setupUI();
   $("replay").onclick = replay;
   drawTape(runs[0].tickers);
   await refresh();
 })();
+
+// ── 편의 기능: 바로가기, 맨 위로, 대화 전체 보기, 자세히 모두 펼치기 ──
+function setupUI() {
+  document.querySelectorAll(".jump a").forEach(a => a.onclick = e => {
+    e.preventDefault();
+    const t = document.querySelector(a.getAttribute("href"));
+    (t && t.innerHTML.trim() ? t : $("cards"))?.scrollIntoView({ behavior: "smooth" });
+  });
+  $("to-top").onclick = e => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+  $("con-more").onclick = () => { $("top-chat").classList.toggle("all"); if (st.data) drawFeed(st.view); };
+  $("open-all").onclick = () => {
+    st.openAll = !st.openAll;
+    document.querySelectorAll("#cards details").forEach(d => d.open = st.openAll);
+    $("open-all").textContent = st.openAll ? "자세히 모두 접기" : "자세히 모두 펼치기";
+  };
+  const marks = [["room", $("top-room")], ["chat", $("top-chat")], ["res", document.querySelector(".results")]];
+  const onScroll = () => {
+    $("to-top").classList.toggle("show", scrollY > 500);
+    let cur = "room";
+    for (const [k, el] of marks) if (el.getBoundingClientRect().top < 160) cur = k;
+    document.querySelectorAll(".jump a").forEach(a => a.classList.toggle("on", a.dataset.go === cur));
+  };
+  addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+}
