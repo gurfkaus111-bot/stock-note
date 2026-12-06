@@ -1,0 +1,65 @@
+# 내 주식 노트 — 클로드코드 작업 안내
+
+사용자는 파이썬 초보이고 한국어로 쉽게 설명해야 한다. 이 프로젝트는 **API 요금 없이** 돈다:
+자료는 GitHub Actions가 `collect.py`로 무료로 모으고, 토스 수급은 집 PC에서 `flows.py`로 받고,
+요약·평가는 클로드코드(구독)가 직접 읽고 써서 `data/claude/날짜.json`에 넣는다. 화면은 GitHub Pages.
+
+## 규칙 (사용자가 정한 것)
+- 설치·실행·시스템 변경(작업 스케줄러 등) 전에 무엇을 왜 하는지 말하고 허락받기
+- 주문 기능은 만들지 않기 (토스 API는 조회 전용 `toss.py`의 GET 주소만)
+- API 키·비밀번호를 채팅으로 요구하지 않기. `.env` 값은 읽거나 출력하지 않기 (이름만 확인)
+- `.env`, `.toss_token.json`은 절대 GitHub에 올리지 않기 (공개 저장소)
+- 데이터를 못 받으면 가짜 값을 넣지 말고 알려주기
+- 평가는 투자 권유가 아닌 실험 기록. 사용자가 판단한다
+
+## 누가 어떤 파일을 쓰나 (충돌 방지 — 꼭 지키기)
+| 파일 | 쓰는 곳 |
+|---|---|
+| `data/latest.json`, `data/briefs/`, `data/score.json`, `data/index.json`, `data/logos/` | GitHub Actions만 |
+| `data/flows.json` (토스 수급) | 집 PC만 (`flows.py`, 토스에 등록한 IP라서) |
+| `data/claude/날짜.json` (요약·평가) | 집 PC 클로드코드만 |
+
+집 PC에서는 **항상 먼저 `git pull`**, 끝나면 `data/claude/`·`data/flows.json`만 `git add` → commit → push.
+집 PC에서 `collect.py`를 돌렸다면 그 결과는 올리지 말고 `git checkout -- data/latest.json data/briefs data/score.json data/index.json`로 되돌린다.
+(git이 PATH에 없으면 `C:\Program Files\Git\cmd\git.exe`, gh는 `C:\Program Files\GitHub CLI\gh.exe`)
+
+## 실행
+- 클라우드 자동 수집: `.github/workflows/collect.yml` — 한국 07:00 월~토, 10:30·18:00 월~금 (몇 분~수십 분 늦을 수 있음)
+  - 지금 바로 한 번: `gh workflow run collect -f slot=close` (us/mid/close) → 1~3분 뒤 `git pull`
+- 수급(집 PC): `$env:PYTHONIOENCODING='utf-8'; .\.venv\Scripts\python.exe flows.py`
+- 로컬로 확인만: `collect.py` (관심종목 + 지금 시간대), `collect.py us|mid|close` (시간대만), `collect.py all close`
+- 화면: GitHub Pages 주소의 `/web/`. 집에서 미리보기는 `.\.venv\Scripts\python.exe -m http.server 8502` → http://localhost:8502/web/
+- 관심종목 바꾸기: `watchlist.py` (고친 뒤 commit·push 해야 클라우드에 반영)
+
+## "수급 업데이트해줘"
+1. `git pull`
+2. `flows.py` 실행. 실패(키 없음·IP 미등록 등)면 이유를 알려주고 끝 (flows.json은 그대로 둠)
+3. `git add data/flows.json` → commit "수급 날짜" → push
+
+## "브리핑 정리해줘" / "OO 정리해줘"
+1. `git pull` 후 `data/briefs/오늘.json`의 `slots.<slot>` (뉴스 제목, 지수, 주도 업종·종목, 핫종목)을 읽는다
+   - 그 시간대 자료가 아직 없으면 `gh workflow run collect -f slot=<slot>`로 클라우드에 모으게 하고 끝나면 다시 pull
+2. `data/claude/오늘.json`의 `briefs.<slot>`에 쓴다 (파일이 있으면 다른 내용은 그대로 두고 이 칸만 갱신):
+   `{"headline": "한 줄 제목", "points": ["3~5개, 각 1문장"], "written_at": "YYYY-MM-DDTHH:MM"}`
+   - 자료에 있는 숫자·뉴스만 쓴다. 뉴스 제목만으로 확실하지 않은 건 "~라는 보도" 식으로 쓴다
+3. `git add data/claude` → commit → push
+
+## "오늘 평가 업데이트해줘"
+1. `git pull` (최신 시세·뉴스), 집 PC면 수급도 갱신 (위 "수급 업데이트" 1~2)
+2. `data/latest.json`의 각 종목 `stats`, `news`와 `data/flows.json`의 `stocks[ticker]`를 읽는다 (필요하면 뉴스 원문 링크를 열어 확인)
+3. 기준: **단기 추세매매 — 사서 2~3거래일 안에 수익 내고 파는 관점**
+   - 추천: 추세·거래량·수급·재료가 같은 방향으로 받쳐 주고, 손절 기준이 가까운 경우
+   - 보류: 신호가 섞였거나 확인이 더 필요한 경우 (급락 직후 반등 확인 전 등)
+   - 비추천: 단기 추세가 꺾였거나 악재·매도 수급이 이어지는 경우
+   - 자료가 부족하면(시세 없음 등) 평가하지 않고 빼거나 보류 + 이유
+4. `data/claude/오늘.json`의 `evals`에 종목별로 쓴다 (키는 ticker):
+   ```
+   "009150": {"name": "삼성전기", "rating": "추천|보류|비추천",
+              "summary": "목록에 보일 한 줄 (25자 안팎)",
+              "reasons": ["근거 2~4개, 숫자는 자료에 있는 것만"],
+              "entry": "들어가려면 확인할 것 (가격·조건)", "invalid": "이렇게 되면 생각을 바꿈",
+              "news_summary": "최근 뉴스 한두 줄", "ref_date": "stats.date 그대로", "ref_price": stats.price}
+   ```
+   파일 맨 위에 `"date": "오늘", "written_at": "..."`. `ref_date`는 채점 기준(그날 종가 → 3거래일 뒤 종가)이라 꼭 `stats.date`를 쓴다.
+5. `git add data/claude data/flows.json` → commit → push. 채점(`score.json`)은 다음 클라우드 수집 때 자동 갱신된다
+6. 사용자에게 결과를 짧게 알려준다 (추천·비추천 종목과 이유 한 줄씩, 투자 권유 아님)

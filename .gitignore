@@ -1,0 +1,10 @@
+# 비밀 (절대 올리지 않음)
+.env
+.env.*
+.toss_token.json
+# 이 PC 전용
+.venv/
+__pycache__/
+*.tmp
+data/logs/
+.claude/

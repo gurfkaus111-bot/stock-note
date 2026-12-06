@@ -1,0 +1,69 @@
+# 무료 자료 모으기 (AI·주문 없음). GitHub 시계는 UTC라서 한국 시간보다 9시간 느리다.
+#   22:00 UTC 일~금 = 한국 07:00 월~토 (미국장)
+#   01:30 UTC 월~금 = 한국 10:30 월~금 (한국장 중간)
+#   09:00 UTC 월~금 = 한국 18:00 월~금 (한국장 마감)
+# GitHub 사정으로 몇 분~수십 분 늦게 돌 수 있다.
+name: collect
+
+on:
+  schedule:
+    - cron: "0 22 * * 0-5"
+    - cron: "30 1 * * 1-5"
+    - cron: "0 9 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "시간대 (us / mid / close)"
+        required: true
+        default: close
+        type: choice
+        options: [us, mid, close]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 시간대 정하기
+        run: |
+          case "${{ github.event.schedule }}" in
+            "0 22 * * 0-5") SLOT=us ;;
+            "30 1 * * 1-5") SLOT=mid ;;
+            "0 9 * * 1-5")  SLOT=close ;;
+            *)              SLOT="${{ inputs.slot }}" ;;
+          esac
+          echo "SLOT=$SLOT" >> "$GITHUB_ENV"
+
+      - name: 자료 모으기
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python collect.py all "$SLOT"
+
+      - name: 올리기
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "바뀐 자료 없음"; exit 0; fi
+          git commit -m "자료 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') $SLOT"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1

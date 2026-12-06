@@ -1,0 +1,354 @@
+# -*- coding: utf-8 -*-
+"""
+자료 모으기 (무료, AI 없음, 주문 기능 없음).
+
+  python collect.py            관심종목(시세·뉴스) + 지금 시간대 브리핑 + 채점
+  python collect.py us         07:00 미국장 브리핑 자료만 다시
+  python collect.py mid        10:30 한국장 중간 자료만 다시
+  python collect.py close      18:00 한국장 마감 자료만 다시
+  python collect.py all us     관심종목 + 정해 준 시간대 (GitHub 자동 실행용)
+
+결과 (web 화면이 읽음):
+  data/latest.json             관심종목 시세·차트 요약·뉴스
+  data/briefs/날짜.json         시간대별 뉴스 제목, 지수, 주도 업종·종목, 핫종목
+  data/score.json              Claude 평가 채점 (평가 후 3거래일)
+  data/logos/                  회사 마크
+GitHub Actions(클라우드)가 정해진 시간에 이 파일을 돌린다.
+토스 수급은 집 PC에서만 받을 수 있어서 flows.py가 따로 data/flows.json 에 쓴다.
+Claude 평가·요약은 클로드코드가 data/claude/날짜.json 에 쓴다 (CLAUDE.md 참고).
+클라우드와 집 PC가 같은 파일을 고치지 않게 나눠 두었다 (올릴 때 충돌 방지).
+못 받은 자료는 가짜 값 없이 notes에 이유를 남긴다.
+"""
+
+import datetime as dt
+import email.utils
+import json
+import re
+import sys
+import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+import feedparser
+import FinanceDataReader as fdr
+import numpy as np
+import pandas as pd
+import requests
+
+from watchlist import WATCHLIST
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
+KST = dt.timezone(dt.timedelta(hours=9))
+SLOTS = {"us": "07:00 미국장", "mid": "10:30 한국장", "close": "18:00 한국장 마감"}
+
+
+def now():
+    return dt.datetime.now(KST)
+
+
+def save(path, obj):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1, default=float), encoding="utf-8")
+    tmp.replace(path)
+
+
+def load(path, default=None):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def r1(x, n=2):
+    return None if x is None or (isinstance(x, float) and np.isnan(x)) else round(float(x), n)
+
+
+# ── 시세·차트 요약 ─────────────────────────────────────────
+def daily(ticker, days=260):
+    df = fdr.DataReader(ticker, (dt.date.today() - dt.timedelta(days=days)).isoformat())
+    if df is None or df.empty:
+        raise ValueError("시세가 비어 있어요")
+    return df[["Open", "High", "Low", "Close", "Volume"]].dropna()
+
+
+def rsi(c, n=14):
+    d = c.diff()
+    up, dn = d.clip(lower=0).ewm(alpha=1 / n).mean(), (-d.clip(upper=0)).ewm(alpha=1 / n).mean()
+    return 100 - 100 / (1 + up / dn)
+
+
+def stock_stats(df):
+    c, v = df["Close"], df["Volume"]
+    last = df.iloc[-1]
+
+    def ret(n):
+        return (c.iloc[-1] / c.iloc[-1 - n] - 1) * 100 if len(c) > n else None
+
+    ma = {n: c.rolling(n).mean().iloc[-1] for n in (5, 20, 60)}
+    vol_base = v.iloc[-21:-1].mean() if len(v) > 21 else None
+    return {
+        "date": df.index[-1].strftime("%Y-%m-%d"), "price": r1(last["Close"], 4),
+        "chg": r1(ret(1)), "chg5": r1(ret(5)), "chg20": r1(ret(20)),
+        "open": r1(last["Open"], 4), "high": r1(last["High"], 4), "low": r1(last["Low"], 4),
+        "ma5": r1(ma[5], 4), "ma20": r1(ma[20], 4), "ma60": r1(ma[60], 4),
+        "vol_ratio": r1(v.iloc[-1] / vol_base) if vol_base else None,
+        "rsi": r1(rsi(c).iloc[-1], 1),
+        "high20": r1(df["High"].iloc[-20:].max(), 4), "low20": r1(df["Low"].iloc[-20:].min(), 4),
+        "spark": [r1(x, 4) for x in c.iloc[-30:]],
+    }
+
+
+# ── 뉴스 (구글 뉴스 RSS, 무료) ─────────────────────────────
+def news(query, hours=72, limit=8):
+    url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(query)
+           + "&hl=ko&gl=KR&ceid=KR:ko")
+    feed = feedparser.parse(url)
+    cutoff = now() - dt.timedelta(hours=hours)
+    items, seen = [], set()
+    for e in feed.entries:
+        try:
+            when = email.utils.parsedate_to_datetime(e.published).astimezone(KST)
+        except (TypeError, ValueError, AttributeError):
+            continue
+        if when < cutoff:
+            continue
+        src = (e.get("source") or {}).get("title", "")
+        title = re.sub(r"\s+-\s+" + re.escape(src) + r"$", "", e.title) if src else e.title
+        key = re.sub(r"\W", "", title)[:30]
+        if key in seen:
+            continue
+        seen.add(key)
+        items.append({"title": title, "source": src, "link": e.link, "time": when.isoformat(timespec="minutes")})
+    items.sort(key=lambda x: x["time"], reverse=True)
+    return items[:limit]
+
+
+# ── 회사 마크 ─────────────────────────────────────────────
+def logo(key, domain):
+    p = DATA / "logos" / f"{key}.png"
+    if p.exists():
+        return f"data/logos/{key}.png"
+    if not domain:
+        return None
+    try:
+        r = requests.get(f"https://www.google.com/s2/favicons?domain={domain}&sz=64", timeout=10)
+    except requests.RequestException:
+        return None
+    if r.status_code != 200 or not r.headers.get("content-type", "").startswith("image"):
+        return None  # 아이콘이 없으면 화면에서 글자 동그라미로
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_bytes(r.content)
+    return f"data/logos/{key}.png"
+
+
+def _domain(url):
+    if not isinstance(url, str) or not url.strip():
+        return ""
+    u = url.strip()
+    u = u if "://" in u else "http://" + u
+    return urllib.parse.urlparse(u).netloc.removeprefix("www.")
+
+
+# ── 관심종목 전체 ─────────────────────────────────────────
+def collect_watchlist():
+    notes = []
+    homepages = {}
+    try:
+        desc = fdr.StockListing("KRX-DESC")
+        homepages = dict(zip(desc["Code"], desc["HomePage"].map(_domain)))
+    except Exception as e:
+        notes.append(f"회사 홈페이지 목록 못 받음: {type(e).__name__}")
+    def one(w):
+        item = {k: w[k] for k in ("name", "ticker", "market")}
+        item["notes"] = []
+        try:
+            item["stats"] = stock_stats(daily(w["ticker"]))
+        except Exception as e:
+            item["stats"] = None
+            item["notes"].append(f"시세 못 받음: {type(e).__name__}")
+        q = w.get("query") or (f'"{w["name"]}"' if w["market"] == "KR" else f'{w["name"]} 주가')
+        try:
+            item["news"] = news(q)
+        except Exception as e:
+            item["news"] = []
+            item["notes"].append(f"뉴스 못 받음: {type(e).__name__}")
+        item["logo"] = logo(w["ticker"], w["domain"] or homepages.get(w["ticker"], ""))
+        return item
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        stocks = list(pool.map(one, WATCHLIST))
+    return stocks, notes
+
+
+def indices(symbols):
+    out = []
+    for sym, name in symbols:
+        try:
+            df = fdr.DataReader(sym, (dt.date.today() - dt.timedelta(days=20)).isoformat())
+            c = df["Close"].dropna()
+            out.append({"name": name, "value": r1(c.iloc[-1]), "chg": r1((c.iloc[-1] / c.iloc[-2] - 1) * 100),
+                        "date": c.index[-1].strftime("%Y-%m-%d")})
+        except Exception as e:
+            out.append({"name": name, "value": None, "chg": None, "note": f"못 받음 ({type(e).__name__})"})
+    return out
+
+
+US_IDX = [("IXIC", "나스닥"), ("US500", "S&P 500"), ("DJI", "다우존스"), ("USD/KRW", "달러 환율")]
+KR_IDX = [("KS11", "코스피"), ("KQ11", "코스닥"), ("USD/KRW", "달러 환율")]
+
+
+# ── 시간대 브리핑 ─────────────────────────────────────────
+def kr_leaders():
+    """한국장 주도 업종·종목, 핫종목(장대양봉 + 거래대금 쏠림). 한국거래소 현재 시세 기준."""
+    snap = fdr.StockListing("KRX")
+    desc = fdr.StockListing("KRX-DESC")[["Code", "Industry"]]
+    s = snap.merge(desc, on="Code", how="left")
+    s = s[s["Market"].isin(["KOSPI", "KOSDAQ", "KOSDAQ GLOBAL"])]
+    s = s[s["Code"].str.endswith("0") & ~s["Name"].str.contains("스팩")].copy()
+    s["amt"] = s["Amount"] / 1e8   # 억원
+    liquid = s[s["amt"] >= 50]
+
+    g = liquid.groupby("Industry").apply(
+        lambda x: pd.Series({"chg": np.average(x["ChagesRatio"], weights=x["amt"]), "amt": x["amt"].sum(),
+                             "n": len(x), "top": x.sort_values("amt", ascending=False)["Name"].head(3).tolist()}),
+        include_groups=False)
+    g = g[(g["n"] >= 3) & (g["amt"] >= 1500)]
+    strong = g.sort_values("chg", ascending=False).head(5)
+    weak = g.sort_values("chg").head(3)
+
+    def sec_rows(df):
+        return [{"name": k, "chg": r1(r["chg"]), "amt": int(r["amt"]), "top": r["top"]} for k, r in df.iterrows()]
+
+    leaders = s[s["ChagesRatio"] > 0].sort_values("amt", ascending=False).head(10)
+    rng = (s["High"] - s["Low"]).replace(0, np.nan)
+    s["pos"] = (s["Close"] - s["Low"]) / rng
+    s["body"] = (s["Close"] / s["Open"] - 1) * 100
+    hot = s[(s["ChagesRatio"] >= 5) & (s["amt"] >= 300) & (s["pos"] >= 0.7) & (s["body"] >= 4)]
+    hot = hot.sort_values("amt", ascending=False).head(8)
+
+    def st_rows(df):
+        return [{"name": r["Name"], "code": r["Code"], "chg": r1(r["ChagesRatio"]), "amt": int(r["amt"]),
+                 "industry": r["Industry"] if isinstance(r["Industry"], str) else ""} for _, r in df.iterrows()]
+
+    return {"strong_sectors": sec_rows(strong), "weak_sectors": sec_rows(weak),
+            "leaders": st_rows(leaders), "hot": st_rows(hot),
+            "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"}
+
+
+QUERIES = {"us": ["뉴욕증시 마감", "미국 증시", "나스닥 반도체"],
+           "mid": ["코스피 오전", "특징주 오전", "외국인 순매수"],
+           "close": ["코스피 마감", "특징주", "외국인 기관 순매수 마감"]}
+
+
+def collect_slot(slot):
+    rec = {"slot": slot, "label": SLOTS[slot], "collected_at": now().isoformat(timespec="minutes"), "notes": []}
+    rec["indices"] = indices(US_IDX if slot == "us" else KR_IDX)
+    heads, seen = [], set()
+    for q in QUERIES[slot]:
+        try:
+            for n in news(q, hours=18, limit=10):
+                k = re.sub(r"\W", "", n["title"])[:30]
+                if k not in seen:
+                    seen.add(k)
+                    heads.append(n)
+        except Exception as e:
+            rec["notes"].append(f"뉴스 '{q}' 못 받음: {type(e).__name__}")
+    rec["headlines"] = sorted(heads, key=lambda x: x["time"], reverse=True)[:15]
+    if slot in ("mid", "close"):
+        try:
+            rec.update(kr_leaders())
+        except Exception as e:
+            rec["notes"].append(f"주도 업종·종목 못 받음: {type(e).__name__}: {e}")
+    p = DATA / "briefs" / f"{now():%Y-%m-%d}.json"
+    day = load(p, {"date": f"{now():%Y-%m-%d}", "slots": {}})
+    day["slots"][slot] = rec
+    save(p, day)
+    return rec
+
+
+def current_slot(t=None):
+    t = t or now()
+    hm = t.hour * 100 + t.minute
+    if hm < 1000:
+        return "us"
+    if hm < 1600:
+        return "mid"
+    return "close"
+
+
+# ── Claude 평가 채점 ──────────────────────────────────────
+def score_evals():
+    """클로드코드가 쓴 평가를 3거래일 뒤 종가로 채점. 추천은 오르면, 비추천은 내리면 적중. 보류는 기록만."""
+    rows, cache = [], {}
+    for p in sorted((DATA / "claude").glob("*.json")):
+        rec = load(p, {})
+        for code, ev in (rec.get("evals") or {}).items():
+            if ev.get("rating") not in ("추천", "비추천", "보류"):
+                continue
+            ref_date = ev.get("ref_date")
+            if not ref_date:
+                continue
+            if code not in cache:
+                try:
+                    cache[code] = daily(code, days=120)
+                except Exception:
+                    cache[code] = None
+            df = cache[code]
+            row = {"date": rec.get("date"), "ticker": code, "name": ev.get("name", code), "rating": ev["rating"],
+                   "ref_date": ref_date, "status": "대기", "ret3": None, "max3": None, "hit": None}
+            if df is not None:
+                idx = df.index.strftime("%Y-%m-%d")
+                pos = np.where(idx == ref_date)[0]
+                if len(pos):
+                    i = pos[0]
+                    after = df.iloc[i + 1:i + 4]
+                    base = df["Close"].iloc[i]
+                    if len(after):
+                        row["max3"] = r1((after["High"].max() / base - 1) * 100)
+                    if len(after) >= 3:
+                        row["ret3"] = r1((after["Close"].iloc[2] / base - 1) * 100)
+                        row["status"] = "끝"
+                        if ev["rating"] != "보류":
+                            row["hit"] = row["ret3"] > 0 if ev["rating"] == "추천" else row["ret3"] < 0
+            rows.append(row)
+    done = [r for r in rows if r["hit"] is not None]
+    summary = {k: {"n": len(v), "hit": sum(r["hit"] for r in v)}
+               for k, v in (("추천", [r for r in done if r["rating"] == "추천"]),
+                            ("비추천", [r for r in done if r["rating"] == "비추천"]))}
+    save(DATA / "score.json", {"updated": now().isoformat(timespec="minutes"), "summary": summary,
+                               "rows": rows[-200:],
+                               "rule": "평가 직전 종가 → 3거래일 뒤 종가. 추천은 +면 적중, 비추천은 −면 적중. 보류는 채점 안 함."})
+
+
+def write_index():
+    def dates(sub):
+        return sorted(p.stem for p in (DATA / sub).glob("*.json")) if (DATA / sub).exists() else []
+    save(DATA / "index.json", {"briefs": dates("briefs"), "claude": dates("claude")})
+
+
+def main(argv):
+    args = argv[1:]
+    full = not args or args[0] == "all"          # all = 관심종목까지 (GitHub 자동 실행이 씀)
+    if args and args[0] == "all":
+        args = args[1:]
+    slot = args[0] if args else None
+    if slot and slot not in SLOTS:
+        print("사용법: python collect.py [us|mid|close]   또는   python collect.py all [us|mid|close]")
+        return 1
+    if full:
+        stocks, notes = collect_watchlist()
+        save(DATA / "latest.json", {"collected_at": now().isoformat(timespec="minutes"),
+                                     "stocks": stocks, "notes": notes})
+        print(f"관심종목 {len(stocks)}개 저장 · 안내 {notes}")
+    s = slot or current_slot()
+    rec = collect_slot(s)
+    print(f"{rec['label']} 자료 저장 · 뉴스 {len(rec['headlines'])}건 · 안내 {rec['notes']}")
+    score_evals()
+    write_index()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

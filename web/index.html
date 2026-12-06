@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내 주식 노트</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div class="brand">내 주식 노트</div>
+    <div class="strip" id="strip"></div>
+    <div class="updated" id="updated"></div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="col-main">
+    <section class="card">
+      <div class="card-head">
+        <h2>시간대별 주요 뉴스</h2>
+        <select id="date-pick" aria-label="날짜 고르기"></select>
+      </div>
+      <div class="tabs" id="slot-tabs"></div>
+      <div id="brief"></div>
+    </section>
+    <section class="card">
+      <div class="card-head">
+        <h2>관심종목 · Claude 단기 평가</h2>
+        <div class="seg" id="mkt-seg"></div>
+      </div>
+      <div class="sub" id="eval-meta"></div>
+      <div class="list-head"><span></span><span>종목</span><span class="r hide-m">30일</span><span class="r">현재가</span><span class="r">등락률</span><span class="c">평가</span></div>
+      <div id="list"></div>
+    </section>
+  </div>
+  <aside class="col-side">
+    <section class="card">
+      <h2>Claude 평가 성적</h2>
+      <div id="score"></div>
+    </section>
+    <section class="card">
+      <h2>안내</h2>
+      <div id="notes" class="notes"></div>
+    </section>
+  </aside>
+</main>
+<footer class="foot">Claude 평가는 단기(2~3일) 추세 관점의 실험 기록이에요. 투자 권유가 아니며, 매매 판단은 직접 하세요. 주문 기능은 없어요.</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-06",
+ "slots": {
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-06T19:36+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5241.55,
+     "chg": -5.01,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "코스닥",
+     "value": 711.39,
+     "chg": -5.92,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1322.7,
+     "chg": 0.48,
+     "date": "2026-12-06"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[특징주] 동국제약(086450), 의약품 받치고 화장품 끌고…성장 가속",
+     "source": "인천일보",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kMVpWVldiTnhjVGhrV3JGVEhSdjZWUDlfdkxGSkxqcjAtbU9YcFcwd2c4V1JwUzFlNXYzSUxHYkVacVRyblFadFgtME9maFhfNlBNYkVmV1ljZGFuRGxLb0hiOTNEeDdYUGxMVmtDbl8?oc=5",
+     "time": "2026-12-06T17:32+09:00"
+    },
+    {
+     "title": "[특징주] 에스피지(058610), 감속기 샘플 공급 경쟁력…양산·수주 관건",
+     "source": "인천일보",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NS2VseFl2MEVyQ1p0bXBPUEdENGQwRk1PdVpiNkdycDc3WXZqajRIMkJVUTVEaVFIMWRHemFjQTZzSFFMalIwbHdOazhJT2I5WWtVNVEycUlPSW1FUnFfRjZ3cWtvRVRMdFJrbkZWVWo?oc=5",
+     "time": "2026-12-06T17:32+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "소프트웨어 개발 및 공급업",
+     "chg": 8.71,
+     "amt": 23181,
+     "top": [
+      "엑스게이트",
+      "지니언스",
+      "안랩"
+     ]
+    },
+    {
+     "name": "항공기,우주선 및 부품 제조업",
+     "chg": 1.63,
+     "amt": 4922,
+     "top": [
+      "하나에어로",
+      "한화에어로스페이스",
+      "한국항공우주"
+     ]
+    },
+    {
+     "name": "전기 통신업",
+     "chg": -0.63,
+     "amt": 2377,
+     "top": [
+      "SK텔레콤",
+      "KT",
+      "LG유플러스"
+     ]
+    },
+    {
+     "name": "건축기술, 엔지니어링 및 관련 기술 서비스업",
+     "chg": -0.73,
+     "amt": 2637,
+     "top": [
+      "삼성E&A",
+      "한전기술",
+      "세미파이브"
+     ]
+    },
+    {
+     "name": "보험업",
+     "chg": -1.81,
+     "amt": 2084,
+     "top": [
+      "삼성생명",
+      "DB손해보험",
+      "삼성화재"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "전자부품 제조업",
+     "chg": -8.97,
+     "amt": 28743,
+     "top": [
+      "삼성전기",
+      "심텍",
+      "두산"
+     ]
+    },
+    {
+     "name": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
+     "chg": -8.8,
+     "amt": 9684,
+     "top": [
+      "HD현대일렉트릭",
+      "효성중공업",
+      "LS ELECTRIC"
+     ]
+    },
+    {
+     "name": "절연선 및 케이블 제조업",
+     "chg": -8.75,
+     "amt": 3597,
+     "top": [
+      "대한전선",
+      "대한광통신",
+      "대원전선"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "엑스게이트",
+     "code": "356680",
+     "chg": 22.63,
+     "amt": 5933,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 9.79,
+     "amt": 3580,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 2.37,
+     "amt": 2526,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "하나에어로",
+     "code": "271160",
+     "chg": 7.56,
+     "amt": 2488,
+     "industry": "항공기,우주선 및 부품 제조업"
+    },
+    {
+     "name": "삼성E&A",
+     "code": "028050",
+     "chg": 0.76,
+     "amt": 2055,
+     "industry": "건축기술, 엔지니어링 및 관련 기술 서비스업"
+    },
+    {
+     "name": "드림시큐리티",
+     "code": "203650",
+     "chg": 4.05,
+     "amt": 1921,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 22.03,
+     "amt": 1269,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "하나금융지주",
+     "code": "086790",
+     "chg": 1.72,
+     "amt": 1175,
+     "industry": "기타 금융업"
+    },
+    {
+     "name": "동양고속",
+     "code": "084670",
+     "chg": 9.53,
+     "amt": 1056,
+     "industry": "육상 여객 운송업"
+    },
+    {
+     "name": "아톤",
+     "code": "158430",
+     "chg": 0.14,
+     "amt": 1056,
+     "industry": "소프트웨어 개발 및 공급업"
+    }
+   ],
+   "hot": [
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 22.03,
+     "amt": 1269,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "한국정보인증",
+     "code": "053300",
+     "chg": 29.94,
+     "amt": 922,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "한국전자인증",
+     "code": "041460",
+     "chg": 9.14,
+     "amt": 315,
+     "industry": "소프트웨어 개발 및 공급업"
+    }
+   ],
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-06T18:10+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24186.78,
+     "chg": -2.37,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7297.07,
+     "chg": -1.47,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "다우존스",
+     "value": 50760.79,
+     "chg": -0.77,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1322.7,
+     "chg": 0.48,
+     "date": "2026-12-06"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "내일부터 23시간 열리는 美증시…서학개미 낮에도 정규장 거래",
+     "source": "동아일보",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoOFJpYzdTVzhLU2pnRUc2SkhtQ2dfcDlKdlNsUHFBVmFmZjg2TFEyNWQxRlBwYWI4NzdNREJXd1VlcWl6a1FvcC1UUTZ5dGtCdlVlREhNNVhreWlFSlRLUVdxbGh1czRpRGZBbHE3eG9XT0lBYmfSAWZBVV95cUxNT3VhUWw2a0dMdlVwYXMxVm9sVUExR2NsZVNLMVgzaTNUYWZibWRmR3Fva0dZQnFkcXc1QTVZbGJwNEdSNkMwbHV6NnlRUjM0cTdEOXJ0TVRGNjNZYUYyN29zRndRbGc?oc=5",
+     "time": "2026-12-06T17:36+09:00"
+    },
+    {
+     "title": "비트코인 폭락, 글로벌 증시 거품 붕괴의 전조인가…가상자산發 전염 위험 경계",
+     "source": "ESG경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sN0NFNTVDakJIbnlUZWk3SzJESldOUXNaSk5OdTNNQTRQZFJpdnJBczJXUHZ5ZXUwTlZidjRLejhmU05DMGRDRVJKZTNCMUoyZDNoNnpQTWVDM200eGRKa3lzeERiXzFBckhBTw?oc=5",
+     "time": "2026-12-06T17:28+09:00"
+    },
+    {
+     "title": "[주간증시전망]반등한 코스피, 연말 ‘산타랠리’ 이어갈까",
+     "source": "남도일보",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WeEZDSEpRUVh0bDVMUTYtSmlwMjF3ZHo1U09yRmt0MnlUT1N6UnhkOTNKU205RzJVN1pxUTAwZmtOWnFOY3NWenhUV20wZnZIOEpKTW1UUkpKWXRrVUJFZmREZFZnejZZcWtJQ9IBcEFVX3lxTE1qb1RueGJQanJMLU5rYTRlZzcxWHZjMEUxVDdGNVBSTFQ5Z2p1c0V0Y0FUdE5IWlNSRUJfTERzM1VuR1JzVnY4YXEzRTgyVlBNQVdhbFlhV1diRjkwR0xodU9sLWo4R1BmbzhSS0lpbDQ?oc=5",
+     "time": "2026-12-06T17:16+09:00"
+    },
+    {
+     "title": "[12월7일자] 비즈니스포스트 아침의 주요기사",
+     "source": "비즈니스포스트",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FSUNkbnhLeDJUazB5OUZfckYwYTFnNDB5SEhnRnUxcWFlbjUyQ0lHeHd1bXVDb1VET1F2T2RuY2haeWwtRXNpdzRsekZ3aXJ4ampiaktzMFdycFU0MVdUWmc0MTYyZWQxZWpjaXhicEYydms?oc=5",
+     "time": "2026-12-06T16:34+09:00"
+    },
+    {
+     "title": "미국 주식 사실상 24시간 거래…코스피 이탈 우려",
+     "source": "스페셜경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XSWFCNnpFRzRjNWk0c3cyUnBhWHNwek1IWTgyeFpBN1l0Vmo3eUhaTkdPTDlaRHRFbjhDUDQ3WHdKS2hNdkUwSmE1M0VNZXM5Y0kwZ093OVkwMWtubF9FdWJhYWNoSFFpcDlWUg?oc=5",
+     "time": "2026-12-06T15:51+09:00"
+    },
+    {
+     "title": "서학개미, 낮에도 美주식거래 가능해진다…내일부터 日23시간 열어",
+     "source": "동아일보",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aSHcyZ056eG5Wclg0OXdxdUtmLXVBdmRmVFNmZUJpS2JiUE0ybW9qT0FONWEwa2VCWXpHWFJCYm9fRTg5UVJ3dWpjanRGQ2JFZ1hfLWRWQW9OQWNaNmhnVUt3SnVQZ05aT1N5OFp4VkF4ZmRxM3c?oc=5",
+     "time": "2026-12-06T14:56+09:00"
+    },
+    {
+     "title": "“결국은 미국”…국장 급락에 美주식·채권 33조 쓸어담은 개미들",
+     "source": "중앙일보",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5M2hucWlvNGVsdW4zUGl0UXhENzNad09yenV3c2ttUm9MR2d2Zk9hd1BXaHAzenNJNkNBYWZ4Q1dqQzF1RTJPSDNQVk5Ddkd0Q0NEMEVn?oc=5",
+     "time": "2026-12-06T14:47+09:00"
+    },
+    {
+     "title": "[서학개미 레이더] 외국인 반도체 3.6조 싹쓸이…코스피 주간 6.63%↑",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEdHUtQnZhRHVEYTlvUWlLS1kxaFRUUGNDNnpuZTNZbUtqanZSMms2dDFMRWlmRkVYZ3FhaFJYdFpzejN5MFllc2tn?oc=5",
+     "time": "2026-12-06T14:47+09:00"
+    },
+    {
+     "title": "나스닥 23시간 거래 시대 개막…서학개미 접근성 높아진다",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGYnBMRnRtaTVXZ2lWSHNsalF4M1ZrSi15ZXZ3UXJzUTZWOHhwZ01FeWpmLVRPb2tQWDlqSjU0aV9LVlVpZGpUWFVZMWwxU0VYbHQwSEVSelV3d9IBWEFVX3lxTE93MS1WR3B0WTJiNXdFVFhMeV90akpsSkU1QnN3YUI0NjE4cXIyNTRHSTQ3MGdwQlZxcmhjUEhUX1RYeTFwME95SWtDTlVVN0RnN1IxaFJLZjE?oc=5",
+     "time": "2026-12-06T14:44+09:00"
+    },
+    {
+     "title": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수",
+     "source": "한겨레",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQnUwengtQVBJYlc2Sk1MME5HVEdBR2c2TUw4dGt5N2NjZmNacWVIaDRuNkxjTzF6S20tai1zd2tqTFRrY1h3NE8tZnZyR3R0YzA4VUMzcUQ2cEYxYXhQdFpXakpSckE?oc=5",
+     "time": "2026-12-06T14:40+09:00"
+    },
+    {
+     "title": "내일부터 나스닥 낮에도 열린다…서학개미 반도체 ETF 호가 '부담'",
+     "source": "블로터",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ibHhyOHRiWXN3dUtmU1lfbVB6Mkc1cmNIc2QzejNJSXhqeXNnWXFuWThSSGd1M2RITm5pRWZJeURMdzlyeUsxS1pUT1BCbkdlb0lMLXR5WkI3NFByUE5fdlVGU2hISDQz0gFsQVVfeXFMTXlBbk56bW10bHRNN2dIeGNjc1d4Wnp6QkQ1bjRJblZyNWhoUDBrSnZaOF8tVnp3V3daUDI1ZllyNnBXWEJKd09mRm93bGxWcldLeDNMcV9haW55aHUteHdncWdsckxYYUpGbzBN?oc=5",
+     "time": "2026-12-06T09:46+09:00"
+    }
+   ]
+  }
+ }
+}
