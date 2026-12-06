@@ -40,6 +40,8 @@ function sprite([hair, shirt, tie]) {
 const BOSS_LOOK = ["#2b2b2b", "#3a4252", "#f04452"];
 
 const st = { run: null, data: null, timer: null, replaying: false, lastStep: {}, tab: "전체", seen: new Set() };
+// 종목코드가 숫자처럼 보여 객체 순서가 바뀌므로, 분석 시작 때 정한 순서대로
+const listOf = view => (view.order || Object.keys(view.agents)).map(t => view.agents[t]).filter(Boolean);
 const verdictClass = v => !v ? "" : v.includes("충족") ? "v-go" : v.includes("대기") ? "v-wait" : "v-no";
 
 function deskHTML({ id, look, name, sub, log, verdict, pm }) {
@@ -55,7 +57,7 @@ function deskHTML({ id, look, name, sub, log, verdict, pm }) {
 }
 
 function draw(view) {
-  const agents = Object.values(view.agents);
+  const agents = listOf(view);
   // 반장
   $("pm").innerHTML = deskHTML({ id: "boss", look: BOSS_LOOK, name: "반장 (PM)", sub: "지금 대화하는 Claude", log: view.boss, pm: true });
   // 종목 담당
@@ -82,7 +84,7 @@ function draw(view) {
 
 const COLORS = ["#3182f6", "#00a661", "#ff8a00", "#8b5cf6", "#e5487a", "#0bb5c9", "#4e5968", "#2f6b4f"];
 function drawFeed(view) {
-  const agents = Object.values(view.agents);
+  const agents = listOf(view);
   const tabs = ["전체", ...agents.map(a => a.name)];
   if (!tabs.includes(st.tab)) st.tab = "전체";
   $("con-tabs").innerHTML = tabs.map(t => `<span class="${t === st.tab ? "on" : ""}">${esc(t)}</span>`).join("");
@@ -155,7 +157,7 @@ function cardHTML(a, i) {
   </div>`;
 }
 function drawCards(view) {
-  const agents = Object.values(view.agents);
+  const agents = listOf(view);
   const done = agents.map((a, i) => [a, i]).filter(([a]) => a.card && a.log.some(x => x.step === "완료"));
   let s = "";
   if (done.length) {
@@ -188,7 +190,7 @@ async function refresh() {
   $("mode").textContent = live ? "실시간" : "끝남";
   $("mode").className = "chip mode " + (live ? "live" : "");
   $("replay").style.display = live ? "none" : "";
-  draw({ boss: d.info.boss.log, agents: d.agents, summary: d.info.summary });
+  draw({ boss: d.info.boss.log, agents: d.agents, order: d.info.tickers, summary: d.info.summary });
   clearTimeout(st.timer);
   if (live) st.timer = setTimeout(refresh, 2000);
 }
@@ -202,7 +204,7 @@ async function replay() {
   const d = st.data;
   const events = [...d.info.boss.log.map(x => ({ ...x, who: "boss" })), ...Object.values(d.agents).flatMap(a => a.log.map(x => ({ ...x, who: a.ticker })))]
     .sort((a, b) => a.t.localeCompare(b.t));
-  const view = { boss: [], summary: null, agents: Object.fromEntries(Object.values(d.agents).map(a => [a.ticker, { ...a, log: [] }])) };
+  const view = { boss: [], summary: null, order: d.info.tickers, agents: Object.fromEntries(Object.values(d.agents).map(a => [a.ticker, { ...a, log: [] }])) };
   for (const e of events) {
     if (e.who === "boss") view.boss.push(e); else view.agents[e.who].log.push(e);
     if (e.who === "boss" && e.step === "완료") view.summary = d.info.summary;
