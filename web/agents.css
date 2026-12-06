@@ -165,3 +165,4 @@ select,.btn{font:inherit;font-size:13px;background:#fff;color:var(--text);border
   .lrow{grid-template-columns:minmax(0,1fr) auto;gap:2px 8px}
   .lrow .ll{grid-column:1/-1;grid-row:2}
 }
+.box .how{margin:6px 0 2px;font-size:13px;color:#5b6472}

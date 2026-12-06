@@ -144,7 +144,7 @@ function cardHTML(a, i) {
     <div class="mainp">주인공: <b>${esc(c.main_player?.who)}</b> <span>${esc(c.main_player?.why)}</span></div>
     <div class="rels">${rel}</div>
     <details><summary>들어갈 조건 · 손절 · 익절 (원문)</summary>
-      <div class="box"><b>들어갈 자리</b>${esc(p.entry_zone || "—")}<ul>${(p.entry_when || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+      <div class="box"><b>들어갈 자리</b>${esc(p.entry_zone || "—")}${p.entry_how ? `<p class="how">🕘 ${esc(p.entry_how)}</p>` : ""}<ul>${(p.entry_when || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
       <div class="box"><b>손절</b>${esc(p.stop || "—")}</div>
       <div class="box"><b>익절</b><ul>${(p.take_profit || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
       ${p.sell_advice ? `<div class="box"><b>보유 중이라면</b>${esc(p.sell_advice)}</div>` : ""}</details>

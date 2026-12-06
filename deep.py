@@ -167,12 +167,26 @@ def signal_stats(df, who, thr, big):
     a, ret, nxt = df[who + "억"], df["chg"], df["chg"].shift(-1)
     c3 = df["Close"].shift(-3) / df["Close"] - 1
     out = {"당일상관": r1(a.corr(ret), 2), "다음날상관": r1(a.corr(nxt), 2)}
+    o1 = df["Open"].shift(-1)                       # 신호 다음날 시가 (프리마켓·시초가에 사는 경우)
+    gap = (o1 / df["Close"] - 1) * 100              # 다음날 시가가 신호날 종가보다 몇 % 높게 시작했나
+    o3 = (df["Close"].shift(-3) / o1 - 1) * 100     # 다음날 시가에 사서 신호 3거래일 뒤 종가까지
+
+    def buy_at(cond):                               # 매수 신호 뒤 두 가지 진입 방법 비교
+        g, r = gap[cond].dropna(), o3[cond].dropna()
+        return {"다음날시가갭평균%": r1(g.mean(), 1) if len(g) else None,
+                "갭상승": f"{int((g > 0).sum())}/{len(g)}",
+                "시가매수3일후평균%": r1(r.mean(), 1) if len(r) else None,
+                "시가매수상승": f"{int((r > 0).sum())}/{len(r)}"}
+
     for name, cond in (("2일연속매수", (a > thr) & (a.shift(1) > thr)), ("2일연속매도", (a < -thr) & (a.shift(1) < -thr))):
         hit = c3[cond].dropna() * 100
         out[name] = {"횟수": int(len(hit)), "3일후평균%": r1(hit.mean(), 1) if len(hit) else None,
                      "상승": f"{int((hit > 0).sum())}/{len(hit)}"}
+        if name == "2일연속매수":
+            out[name].update(buy_at(cond))
     nb = nxt[a > big].dropna()
-    out["큰매수다음날"] = {"기준억": big, "횟수": int(len(nb)), "다음날상승": f"{int((nb > 0).sum())}/{len(nb)}"}
+    out["큰매수다음날"] = {"기준억": big, "횟수": int(len(nb)), "다음날상승": f"{int((nb > 0).sum())}/{len(nb)}",
+                       **buy_at(a > big)}
     s, n = 0, 0                          # 지금 몇 일 연속인지 (+ 매수 / − 매도)
     for v in a.iloc[::-1]:
         if v == 0 or v != v or (s and np.sign(v) != s):
@@ -223,7 +237,7 @@ def deep(code):
         "최근20일": [{"date": d.strftime("%Y-%m-%d"), "종가": int(r["Close"]), "등락%": r1(r["chg"], 2),
                     "거래대금억": r1(r["value억"], 0), **{k: r1(r[k + "억"], 1) for k in MAIN}}
                    for d, r in df.iloc[-20:].iterrows()],
-        "계산법": "금액 = 순매수 주식 수 × 그날 (고가+저가+종가)/3. 순매수 기준이라 실제 매수·매도 총량과 펀드별 평단은 알 수 없음. 표본이 적으면 통계는 참고만.",
+        "계산법": "금액 = 순매수 주식 수 × 그날 (고가+저가+종가)/3. 3일후평균%·상승 = 신호날 종가(애프터마켓 매수와 비슷)에 사서 3거래일 뒤 종가, 시가매수 = 다음날 시가(프리마켓·시초가)에 사서 같은 날 종가까지. 순매수 기준이라 실제 매수·매도 총량과 펀드별 평단은 알 수 없음. 표본이 적으면 통계는 참고만.",
     })
     try:
         sh = short_rows(code)
