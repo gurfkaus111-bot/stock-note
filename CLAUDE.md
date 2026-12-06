@@ -15,12 +15,12 @@
 ## 누가 어떤 파일을 쓰나 (충돌 방지 — 꼭 지키기)
 | 파일 | 쓰는 곳 |
 |---|---|
-| `data/latest.json`, `data/briefs/`, `data/score.json`, `data/index.json`, `data/logos/` | GitHub Actions만 |
+| `data/latest.json`, `data/briefs/`, `data/score.json`, `data/index.json`, `data/charts.json`, `data/logos/` | GitHub Actions만 |
 | `data/flows.json` (토스 수급) | 집 PC만 (`flows.py`, 토스에 등록한 IP라서) |
 | `data/claude/날짜.json` (요약·평가) | 집 PC 클로드코드만 |
 
 집 PC에서는 **항상 먼저 `git pull`**, 끝나면 `data/claude/`·`data/flows.json`만 `git add` → commit → push.
-집 PC에서 `collect.py`를 돌렸다면 그 결과는 올리지 말고 `git checkout -- data/latest.json data/briefs data/score.json data/index.json`로 되돌린다.
+집 PC에서 `collect.py`를 돌렸다면 그 결과는 올리지 말고 `git checkout -- data/latest.json data/briefs data/score.json data/index.json data/charts.json`로 되돌린다.
 (git이 PATH에 없으면 `C:\Program Files\Git\cmd\git.exe`, gh는 `C:\Program Files\GitHub CLI\gh.exe`)
 
 ## 실행
@@ -48,7 +48,7 @@
 
 ## "오늘 평가 업데이트해줘"
 1. `git pull` (최신 시세·뉴스), 집 PC면 수급도 갱신 (위 "수급 업데이트" 1~2)
-2. `data/latest.json`의 각 종목 `stats`(박스권은 `stats.box`), `news`와 `data/flows.json`의 `stocks[ticker]`(`signals`, `watch`)를 읽는다 (필요하면 뉴스 원문 링크를 열어 확인)
+2. `data/latest.json`의 각 종목 `stats`(박스권은 `stats.box`, 이평선 분류는 `stats.ma`), `news`와 `data/flows.json`의 `stocks[ticker]`(`signals`, `watch`)를 읽는다 (필요하면 뉴스 원문 링크를 열어 확인)
 3. 기준: **단기 추세매매 — 사서 2~3거래일 안에 수익 내고 파는 관점**
    - 추천: 추세·거래량·수급·재료가 같은 방향으로 받쳐 주고, 손절 기준이 가까운 경우
    - 보류: 신호가 섞였거나 확인이 더 필요한 경우 (급락 직후 반등 확인 전 등)

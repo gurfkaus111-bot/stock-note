@@ -5,6 +5,7 @@ const state = {
   date: null, slot: null, open: null, allNews: false,
   mkt: localStorage.getItem("mkt") || "전체", filter: "전체", sort: localStorage.getItem("sort") || "기본",
   tab: localStorage.getItem("tab") || "관심",
+  board: localStorage.getItem("board") || "전체", boardMore: {}, charts: null, chartsLoading: false,
 };
 const bigWon = v => v == null ? "—" : v >= 1e12 ? `${(v / 1e12).toLocaleString("ko-KR", { maximumFractionDigits: v >= 1e14 ? 0 : 1 })}조` : `${Math.round(v / 1e8).toLocaleString("ko-KR")}억`;
 const firstSentence = t => (t || "").split(/(?<=\.)\s/)[0];
@@ -71,7 +72,7 @@ const GUIDE = [
   ["개인만 순매수", MEANING.retail.dn],
   ["외국인 보유율 늘어남·줄어듦", MEANING.hold.up + " 줄어들면 반대로 꾸준히 팔고 있다는 뜻이에요."],
   ["공매도 비중이 평소의 몇 배", MEANING.short.dn],
-  ["'수급 확인' 테두리는 언제?", "평소의 2.5배 이상 쏠림, 5일 이상 연속 매매, 외국인·기관이 둘 다 평소보다 많이 산 날, 외국인 보유율 1%p 이상 변화, 공매도 급증 중 하나라도 있으면 주황 테두리로 표시해요. '좋다/나쁘다'가 아니라 '오늘 한번 들여다볼 종목'이라는 뜻이에요."],
+  ["'수급 확인' 테두리는 언제?", "평소의 4배 이상 쏠림, 7일 이상 연속 매매, 외국인·기관이 둘 다 평소보다 많이 산 날, 외국인 보유율 2.5%p 이상 변화, 공매도 급증 중 하나라도 있으면 주황 테두리로 표시해요. '좋다/나쁘다'가 아니라 '오늘 한번 들여다볼 종목'이라는 뜻이에요."],
   ["꼭 기억할 것", "수급은 '누가 샀나'일 뿐 앞으로 오른다는 보장이 아니에요. 주가·거래량과 같은 방향일 때(예: 외국인 매수 + 주가 상승 + 거래량 증가) 의미가 커지고, 반대일 때는 조심해서 봐요."],
 ];
 const BOX_GUIDE = [
@@ -79,6 +80,30 @@ const BOX_GUIDE = [
   ["여기서는 어떻게 찾아요?", "종가가 그 종목의 평소 움직임에 맞춘 폭(8~15%) 안에서 10거래일 이상 머물면 박스로 표시해요. 박스 위·아래 가격은 그 기간의 가장 높은·낮은 종가예요."],
   ["단기 매매에서 어떻게 봐요?", "박스 위를 거래량과 함께 뚫으면(돌파) 새 흐름이 시작될 수 있어서 많이 지켜봐요. 박스 아래로 빠지면(이탈) 약해졌다는 신호로 봐요. 박스 안에서는 아래쪽이 사는 자리, 위쪽이 파는 자리로 쓰는 사람이 많아요."],
   ["토스증권에서 박스 그리는 법", "① 종목 상세의 '토스증권에서 차트 보기'를 누르거나, 토스증권 웹(tossinvest.com)에서 종목을 열어요. ② 차트 위 '일'을 눌러 일봉으로 바꿔요. ③ 차트 위쪽 연필 모양 '그리기'를 누르면 추세선·수평선·사각형 등이 나와요. 여기서 '사각형'을 골라요. ④ 이 화면에 나온 '박스 시작일'의 '위 가격' 자리를 누른 채, 오늘 날짜의 '아래 가격' 자리까지 끌어서 놓아요. ⑤ 더 쉬운 방법: '수평선'으로 위 가격과 아래 가격에 선을 하나씩 그어도 같은 뜻이에요. ⑥ 다 쓰면 '지표 및 그리기 제거' 버튼으로 지울 수 있어요. (토스증권 웹 화면 기준으로 확인했어요. 휴대폰 앱은 메뉴 위치가 조금 다를 수 있어요.)"],
+];
+// 이평선 분류 (collect.py 의 ma_trend 와 같은 이름)
+const MA_INFO = {
+  돌파: { icon: "🚀", short: "거래량 실어 이평선 위로", tone: "hot",
+    mean: "주가가 20일선(또는 60일선) 아래에 있다가 평소보다 많은 거래량과 함께 위로 올라선 날이에요. 새 상승 흐름의 시작일 수 있어요. 다음 날 다시 선 아래로 내려가면 '가짜 돌파'일 수 있으니 하루 더 지켜봐요." },
+  골든크로스: { icon: "✨", short: "5일선이 20일선 위로", tone: "hot",
+    mean: "짧은 평균(5일선)이 긴 평균(20일선)을 아래에서 위로 뚫었어요. 최근 일주일 주가가 한 달 평균보다 강해졌다는 뜻이에요. 이미 꽤 오른 뒤에 나오기도 해서 늦은 신호일 수 있어요." },
+  눌림목: { icon: "🎯", short: "오르다 20일선까지 쉬는 중", tone: "good",
+    mean: "오르던 종목이 잠깐 쉬면서 20일선 근처까지 내려온 상태예요. 추세매매에서 많이 기다리는 자리예요. 20일선에서 버티고 다시 오르는지 확인하고, 20일선을 깨고 내려가면 조심해요." },
+  정배열: { icon: "📈", short: "5>20>60일선, 오르는 중", tone: "good",
+    mean: "위에서부터 5일선 > 20일선 > 60일선(> 120일선) 순서로 놓인 상태예요. 짧게 봐도 길게 봐도 오르는 중이라는 뜻이에요. 다만 20일선에서 15% 넘게 떠 있으면 쉬어 가는 경우가 많아요." },
+  이탈: { icon: "⚠️", short: "20일선 아래로 · 데드크로스", tone: "bad",
+    mean: "주가가 20일선(또는 60일선) 아래로 내려왔거나, 5일선이 20일선 아래로 꺾였어요(데드크로스). 단기 흐름이 약해졌다는 신호예요." },
+  역배열: { icon: "📉", short: "5<20<60일선, 내리는 중", tone: "bad",
+    mean: "5일선 < 20일선 < 60일선 순서예요. 계속 내려가는 중이라는 뜻이라, 바닥을 확인하기 전에는 단기매매로 들어가기 어려운 자리예요." },
+  혼조: { icon: "〰️", short: "방향이 섞임", tone: "",
+    mean: "이평선 방향이 섞여 있어서 뚜렷한 흐름이 없어요." },
+};
+const MA_GUIDE = [
+  ["이평선(이동평균선)이 뭐예요?", "최근 며칠 종가의 평균을 날마다 이어 그린 선이에요. 5일선은 약 1주, 20일선은 약 한 달, 60일선은 석 달, 120일선은 반년 평균이에요. 주가가 선 위에 있으면 그 기간에 산 사람들이 평균적으로 이익이라 버티는 힘이 되고(지지), 선 아래면 본전 생각에 팔려는 사람이 많아 누르는 힘이 돼요(저항)."],
+  ["단기 추세매매에서는 어떻게 써요?", "보통 20일선을 '생명선'으로 봐요. 20일선이 위로 향하고 주가가 그 위에 있으면 추세가 살아 있다고 보고, 20일선 근처까지 내려왔다가 다시 오를 때(눌림목)나 이평선을 뚫고 올라설 때(돌파)를 들어갈 자리로 많이 봐요. 20일선을 거래량 실어 깨고 내려가면 정리하는 기준으로 써요."],
+  ...["돌파", "골든크로스", "눌림목", "정배열", "이탈", "역배열"].map(k => [`${MA_INFO[k].icon} ${k}`, MA_INFO[k].mean]),
+  ["전광판 '오늘 집중' 은 어떻게 골라요?", "돌파·골든크로스·눌림목·정배열 중 하나이면서 외국인·기관 매수, 거래량 증가 같은 다른 신호가 같은 방향으로 받쳐 주는 종목을 점수로 골라요. 많이 떠 있거나(20일선 +15%↑) 매도 수급이 강하면 점수를 깎아요. '살 종목'이 아니라 '오늘 차트를 먼저 열어 볼 종목'이에요."],
+  ["꼭 기억할 것", "이평선은 지난 가격의 평균이라 늘 한발 늦어요. 갑작스러운 뉴스·지수 급락에는 소용이 없고, 옆으로 기는 장에서는 골든·데드크로스가 자주 엇갈려요. 수급·거래량과 함께 보세요."],
 ];
 const guideHTML = list => list.map(([t, b], i) => `<details ${i === 0 ? "open" : ""}><summary>${esc(t)}</summary><p>${esc(b)}</p></details>`).join("");
 
@@ -142,6 +167,118 @@ function drawBrief() {
 }
 const tossURL = code => `https://tossinvest.com/stocks/A${encodeURIComponent(code)}`;
 
+// ── 이평선 전광판 ─────────────────────────────────────
+const maOf = s => s.stats?.ma;
+const BOARD_KINDS = ["돌파", "골든크로스", "눌림목", "정배열", "이탈", "역배열"];
+// 여러 신호가 같은 방향이면 점수를 더한다 (살 종목이 아니라 먼저 볼 순서)
+function focusScore(s) {
+  const m = maOf(s);
+  const base = m && { 돌파: 3, 골든크로스: 2, 눌림목: 3, 정배열: 1 }[m.kind];
+  if (base == null) return { score: -9, why: [] };
+  let score = base; const why = [];
+  const f = flowOf(s);
+  if (f?.signals) {
+    const up = f.signals.filter(x => x.dir === "up" && x.who !== "개인");
+    const both = up.find(x => x.kind === "both"), one = up.find(x => x.kind === "streak" || x.kind === "spike");
+    if (both) { score += 2; why.push("외국인·기관 함께 매수"); }
+    else if (one) { score += 1; why.push(one.text); }
+    if (f.signals.some(x => x.dir === "dn" && x.strong)) { score -= 1; why.push("매도 수급 주의"); }
+  }
+  if (m.kind !== "돌파" && (m.vol_ratio || 0) >= 1.5) { score += 1; why.push(`거래량 ${m.vol_ratio.toFixed(1)}배`); }
+  if ((m.gap20 || 0) > 15) { score -= 2; why.push("20일선에서 많이 뜸"); }
+  if (s.stats?.box?.state === "위로 돌파") { score += 1; why.push("박스 돌파"); }
+  if ((s.stats?.chg ?? 0) <= -5) { score -= 2; why.push("오늘 급락"); }
+  return { score, why };
+}
+function drawBoard() {
+  const all = (state.latest?.stocks || []).filter(maOf);
+  const wl = new Set(state.latest?.watchlist || []);
+  const scopes = ["전체", "관심", "국내", "해외"];
+  if (!scopes.includes(state.board)) state.board = "전체";
+  $("board-seg").innerHTML = scopes.map(k => `<span class="${k === state.board ? "on" : ""}">${k}</span>`).join("");
+  document.querySelectorAll("#board-seg span").forEach(e => e.onclick = () => { state.board = e.textContent; localStorage.setItem("board", state.board); drawBoard(); });
+  const stocks = all.filter(s => state.board === "전체" || (state.board === "관심" ? wl.has(s.ticker) : (state.board === "국내") === (s.market === "KR")));
+  const dates = stocks.map(s => s.stats.date).sort();
+  $("board-sub").textContent = `${stocks.length}종목 · ${md(dates[dates.length - 1])} 종가 기준 · 단기 추세매매 관점 자동 분류 · 추천이 아니라 먼저 들여다볼 순서예요`;
+  const scored = stocks.map(s => ({ s, ...focusScore(s) }));
+  const byScore = (a, b) => b.score - a.score || (b.s.marcap || 0) - (a.s.marcap || 0);
+  const focus = scored.filter(x => x.score >= 3).sort(byScore).slice(0, 8);
+  const chgB = s => `<b class="${cls(s.stats.chg)}">${pct(s.stats.chg, 1)}</b>`;
+
+  // 흐르는 글자 (전광판 느낌). 집중 종목, 없으면 돌파·골든크로스
+  const mq = (focus.length ? focus : scored.filter(x => ["돌파", "골든크로스"].includes(maOf(x.s).kind)).sort(byScore).slice(0, 8));
+  const mqHTML = mq.map(x => `<span>${MA_INFO[maOf(x.s).kind].icon} ${esc(x.s.name)} ${chgB(x.s)} ${esc(maOf(x.s).kind)}</span>`).join("");
+  $("board-marquee").innerHTML = mq.length ? `<div class="mq-in">${mqHTML}${mqHTML}</div>` : "";
+
+  let h = `<div class="ftitle">🔥 오늘 집중 <small>이평선 + 수급·거래량이 같은 방향</small></div>`;
+  h += focus.length ? `<div class="focus">${focus.map(x => {
+    const m = maOf(x.s);
+    return `<div class="fcard" data-t="${esc(x.s.ticker)}"><div class="fc-top"><span class="fc-nm">${esc(x.s.name)}</span>${chgB(x.s)}</div>
+      <div class="fc-kind k-${MA_INFO[m.kind].tone}">${MA_INFO[m.kind].icon} ${esc(m.kind)}</div>
+      <div class="fc-why">${esc(m.why)}</div>${x.why.length ? `<div class="fc-tags">${x.why.map(w => `<span>${esc(w)}</span>`).join("")}</div>` : ""}</div>`;
+  }).join("")}</div>` : `<div class="bempty">오늘은 여러 신호가 함께 맞는 종목이 없어요. 아래 분류를 보세요.</div>`;
+
+  h += `<div class="bgrid">` + BOARD_KINDS.map(k => {
+    const list = scored.filter(x => maOf(x.s).kind === k).sort(byScore);
+    const more = state.boardMore[k], shown = more ? list : list.slice(0, 6);
+    const info = MA_INFO[k];
+    return `<div class="bpanel k-${info.tone}"><div class="bp-head"><span>${info.icon} ${k}</span><b>${list.length}</b></div><div class="bp-sub">${esc(info.short)}</div>` +
+      (shown.map(x => {
+        const g = maOf(x.s).gap20;
+        return `<div class="brow" data-t="${esc(x.s.ticker)}" title="${esc(maOf(x.s).why)}"><span class="bn">${esc(x.s.name)}</span><span class="bg">${g == null ? "" : "20선 " + pct(g, 1)}</span>${chgB(x.s)}</div>`;
+      }).join("") || `<div class="bp-none">없음</div>`) +
+      (list.length > 6 ? `<button class="bmore" data-k="${k}">${more ? "접기" : `+${list.length - 6}개 더`}</button>` : "") + `</div>`;
+  }).join("") + `</div>`;
+  const nMix = scored.filter(x => maOf(x.s).kind === "혼조").length;
+  h += `<div class="bfoot">방향이 섞인 ${nMix}종목은 뺐어요 · 누르면 아래 종목 상세가 열려요 · 분류 뜻은 '읽는 법'</div>`;
+  $("board").innerHTML = h;
+  document.querySelectorAll("#board .fcard, #board .brow").forEach(e => e.onclick = () => openStock(e.dataset.t));
+  document.querySelectorAll("#board .bmore").forEach(e => e.onclick = () => { state.boardMore[e.dataset.k] = !state.boardMore[e.dataset.k]; drawBoard(); });
+}
+// 전광판에서 누른 종목을 아래 목록에서 펼친다
+function openStock(t) {
+  const sec = (state.latest?.sectors || []).find(x => x.tickers.includes(t));
+  state.tab = (state.latest?.watchlist || []).includes(t) || !sec ? "관심" : sec.name;
+  state.filter = "전체"; state.mkt = "전체"; state.open = t;
+  drawList();
+  document.querySelector(`#list .row[data-t="${CSS.escape(t)}"]`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+// 종목 상세의 이평선 그림 (charts.json 은 처음 펼칠 때 한 번만 받는다)
+function chartSVG(s) {
+  const c = state.charts?.stocks?.[s.ticker];
+  if (!c) return "";
+  const W = 600, H = 170, P = 4;
+  const series = [["c", "#191f28", 2], ["m60", "#00a661", 1.4], ["m20", "#f04452", 1.6], ["m5", "#ff8a00", 1.4]];
+  const vals = series.flatMap(([k]) => c[k]).filter(v => v != null);
+  const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1, n = c.c.length;
+  const xy = (v, i) => `${(i / (n - 1) * W).toFixed(1)},${(P + (hi - v) / span * (H - 2 * P)).toFixed(1)}`;
+  const line = ([k, col, w]) => `<polyline points="${c[k].map((v, i) => v == null ? null : xy(v, i)).filter(Boolean).join(" ")}" fill="none" stroke="${col}" stroke-width="${w}" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>`;
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${series.map(line).join("")}</svg>
+    <div class="legend"><span>${esc(c.d[0])}</span><span>${esc(c.d[n - 1])}</span></div>`;
+}
+async function ensureCharts() {
+  if (state.charts || state.chartsLoading) return;
+  state.chartsLoading = true;
+  state.charts = await getJSON("../data/charts.json") || { stocks: {} };
+  if (state.open && $("mac")) {
+    const s = state.latest.stocks.find(x => x.ticker === state.open);
+    $("mac").innerHTML = (s && chartSVG(s)) || `<div class="sub" style="margin:0">그림 자료가 아직 없어요</div>`;
+  }
+}
+function maHTML(s) {
+  const m = maOf(s);
+  if (!m) return "";
+  const info = MA_INFO[m.kind];
+  const cell = n => m["ma" + n] == null ? "" : `<div>${n}일선<b>${won(m["ma" + n], s.market)}</b>${m["gap" + n] == null ? "" : `<span class="${cls(m["gap" + n])}">지금 주가가 ${m["gap" + n] >= 0 ? "위" : "아래"} ${pct(m["gap" + n], 1)}</span>`}</div>`;
+  return `<div class="box"><h3>이평선 <span class="tag k-${info.tone} ktag">${info.icon} ${esc(m.kind)}</span><span class="sub" style="margin:0;font-weight:400">${esc(m.align)}</span></h3>
+    <div class="mawhy">${esc(m.why)}</div>
+    <div class="mean">${esc(info.mean)}</div>
+    <div class="machart" id="mac">${chartSVG(s) || `<div class="sub" style="margin:0">그림 불러오는 중…</div>`}</div>
+    <div class="malegend"><span><i style="background:#191f28"></i>주가</span><span><i style="background:#ff8a00"></i>5일선</span><span><i style="background:#f04452"></i>20일선</span><span><i style="background:#00a661"></i>60일선</span><span>최근 60거래일</span></div>
+    <div class="kv" style="margin-top:10px">${[5, 20, 60, 120].map(cell).join("")}</div></div>`;
+}
+
 // ── 관심종목 ──────────────────────────────────────────
 function latestEval() {
   const ds = state.claudeDates.slice().reverse();
@@ -153,6 +290,8 @@ const isWatch = s => !!flowOf(s)?.watch;
 const hasBox = s => !!s.stats?.box;
 function tagsHTML(s) {
   let h = "";
+  const mk = maOf(s)?.kind;
+  if (["돌파", "골든크로스", "눌림목", "이탈"].includes(mk)) h += `<span class="tag k-${MA_INFO[mk].tone} ktag">${mk === "골든크로스" ? "골든" : mk}</span>`;
   if (isWatch(s)) h += `<span class="tag t-watch">수급 확인</span>`;
   const b = s.stats?.box;
   if (b) h += b.state === "박스 안" ? `<span class="tag t-box">박스 ${b.days}일째</span>`
@@ -184,7 +323,11 @@ function drawList() {
     const top = $("sec-list").getBoundingClientRect().top;
     if (top < 0) $("sec-list").scrollIntoView({ block: "start" });   // 목록이 짧아져 화면이 아래로 밀려나지 않게
   });
-  document.querySelector("#sector-tabs .stab.on")?.scrollIntoView({ block: "nearest", inline: "center" });
+  const onTab = document.querySelector("#sector-tabs .stab.on");   // 탭 줄만 옆으로 (화면 전체는 안 움직이게)
+  if (onTab) {
+    const box = $("sector-tabs");
+    box.scrollLeft += onTab.getBoundingClientRect().left - box.getBoundingClientRect().left - box.clientWidth / 2 + onTab.clientWidth / 2;
+  }
   const tabTickers = tabs.find(t => t[0] === state.tab)[1];
   let stocks = tabTickers.map(t => byT[t]).filter(Boolean);
   if (state.tab !== "관심") stocks.sort((a, b) => (b.marcap || 0) - (a.marcap || 0));
@@ -223,6 +366,7 @@ function drawList() {
     drawList();
     if (state.open) document.querySelector(`#list .row[data-t="${CSS.escape(state.open)}"]`)?.scrollIntoView({ behavior: "smooth", block: "start" });
   });
+  if (state.open) ensureCharts();
 }
 
 function detailHTML(s, e, evDate) {
@@ -248,6 +392,7 @@ function detailHTML(s, e, evDate) {
   } else if ((state.latest?.watchlist || []).includes(s.ticker)) {
     h += `<div class="box"><h3>Claude 평가</h3><div class="sub" style="margin:0">아직 평가 전이에요.</div></div>`;
   }
+  h += maHTML(s);
   h += flowHTML(s);
   h += boxHTML(s);
   // 차트 요약
@@ -287,26 +432,50 @@ function flowHTML(s) {
   const f = flowOf(s);
   if (s.market !== "KR") return `<div class="box"><h3>수급</h3><div class="sub" style="margin:0">해외 종목은 외국인·기관 매매 자료가 제공되지 않아요.</div></div>`;
   if (!f || !f.days) return `<div class="box"><h3>수급</h3><div class="sub" style="margin:0">아직 수급 자료가 없어요. 집 PC에서 클로드코드에 "수급 업데이트해줘"라고 하면 채워요.${f?.notes?.length ? " (" + f.notes.map(esc).join(" · ") + ")" : ""}</div></div>`;
-  const when = `${f.date ? esc(f.date) + " 거래 기준" : ""}`;
-  let h = `<div class="box ${f.watch ? "box-watch" : ""}"><h3>수급 · 평소와 다른 점 <span class="sub" style="margin:0;font-weight:400">${when}</span></h3>`;
+  const when = `${f.date ? esc(md(f.date)) + " 거래 기준" : ""}`;
+  const px = s.stats?.price;
+  const money = sh => {   // 주 수 × 현재가 = 대략 금액
+    if (sh == null || !px) return "—";
+    const v = sh * px, a = Math.abs(v), sign = v > 0 ? "+" : v < 0 ? "−" : "";
+    return sign + (a >= 1e8 ? bigWon(a) : `${Math.round(a / 1e4).toLocaleString("ko-KR")}만`) + "원";
+  };
+  const WHO = ["외국인", "기관", "개인"];
+  const verb = v => v > 0 ? "샀어요" : v < 0 ? "팔았어요" : "거의 안 했어요";
+  let h = `<div class="box ${f.watch ? "box-watch" : ""}"><h3>수급 · 누가 사고 팔았나 <span class="sub" style="margin:0;font-weight:400">${when}</span></h3>`;
+  // 한 줄 요약 (최근 5일 합계)
+  const parts = WHO.filter(w => f[w]).map(w => {
+    const x = f[w], st = Math.abs(x.streak) >= 3 ? ` (${Math.abs(x.streak)}일 연속)` : "";
+    return `<b>${w}</b>은 <b class="${cls(x.sum5)}">${money(Math.abs(x.sum5 || 0)).replace("+", "")}</b> ${verb(x.sum5)}${st}`;
+  });
+  h += `<div class="fsum">최근 5일 동안 ${parts.join(", ")}.</div>`;
+  // 칸 그림: 한 칸 = 하루. 빨강 = 산 날, 파랑 = 판 날, 진할수록 많이
+  if (f.days?.length) {
+    const d = f.days.slice().reverse();     // 왼쪽이 오래된 날
+    const cell = (v, mx) => {
+      const a = v ? Math.max(.18, Math.min(1, Math.abs(v) / mx)) : 0;
+      const bg = !v ? "#e5e8eb" : v > 0 ? `rgba(240,68,82,${a})` : `rgba(49,130,246,${a})`;
+      return `<i style="background:${bg}"></i>`;
+    };
+    h += `<div class="fgrid"><span></span><div class="fdays"><span>${esc(md(d[0].date))}</span><span>→ ${esc(md(d[d.length - 1].date))} (최근)</span></div><span class="r">5일 합계</span>`;
+    for (const w of WHO) {
+      if (!f[w]) continue;
+      const mx = Math.max(1, ...d.map(r => Math.abs(r[w] || 0)));
+      h += `<span class="fwho">${w}</span><div class="fcells">${d.map(r => cell(r[w], mx)).join("")}</div><span class="r ${cls(f[w].sum5)}"><b>${money(f[w].sum5)}</b></span>`;
+    }
+    h += `</div><div class="flegend"><span><i style="background:rgba(240,68,82,.85)"></i>산 날</span><span><i style="background:rgba(49,130,246,.85)"></i>판 날</span><span>색이 진할수록 많이 · 한 칸 = 하루</span></div>`;
+    h += `<details class="fnum"><summary>날짜별 숫자 보기</summary><table><tr><th>날짜</th>${WHO.map(w => `<th>${w}</th>`).join("")}</tr>` +
+      f.days.map(r => `<tr><td>${esc(md(r.date))}</td>${WHO.map(w => `<td class="${cls(r[w])}">${money(r[w])}</td>`).join("")}</tr>`).join("") +
+      `</table><div class="sub" style="margin:6px 0 0">금액은 산·판 주식 수 × 현재가로 계산한 대략 값이에요.</div></details>`;
+  }
+  // 평소와 다른 점 (뜻 풀이 포함)
+  h += `<div class="sec-title" style="margin-top:14px">평소와 다른 점</div>`;
   h += f.signals.length ? f.signals.map(x => `<div class="sigrow"><span class="sig ${x.dir}"><span class="${x.dir}">${esc(x.text)}</span></span>${meaning(x) ? `<div class="mean">${esc(meaning(x))}</div>` : ""}</div>`).join("")
     : `<div class="sub" style="margin:0 0 8px">평소와 크게 다른 점은 없어요</div>`;
-  const card = (who) => {
-    const x = f[who]; if (!x) return "";
-    const streak = x.streak ? `${Math.abs(x.streak)}일 연속 ${x.streak > 0 ? "순매수" : "순매도"}` : "";
-    return `<div>${who} 오늘<b class="${cls(x.today)}">${x.today == null ? "—" : (x.today > 0 ? "+" : "") + num(x.today) + "주"}</b>${esc(streak)}${streak ? " · " : ""}5일 ${x.sum5 > 0 ? "+" : ""}${num(x.sum5)}주</div>`;
-  };
-  h += `<div class="kv" style="margin-top:6px">${card("외국인")}${card("기관")}${card("개인")}`;
-  if (f.보유율) h += `<div>외국인 보유율<b>${f.보유율.now.toFixed(2)}%</b><span class="${cls(f.보유율.chg20)}">기간 중 ${f.보유율.chg20 > 0 ? "+" : ""}${f.보유율.chg20.toFixed(2)}%p</span></div>`;
-  if (f.공매도) h += `<div>공매도 비중<b>${f.공매도.today == null ? "—" : f.공매도.today.toFixed(1) + "%"}</b>평소 ${f.공매도.avg == null ? "—" : f.공매도.avg.toFixed(1) + "%"}</div>`;
-  h += `</div>`;
-  if (f.days?.length) {
-    const d = f.days.slice().reverse();
-    const mx = Math.max(1, ...d.flatMap(r => [Math.abs(r.외국인 || 0), Math.abs(r.기관 || 0)]));
-    const bar = (v, col) => `<i style="height:${Math.max(2, Math.abs(v || 0) / mx * 50)}px;background:${(v || 0) >= 0 ? "var(--up)" : "var(--dn)"};opacity:${col}"></i>`;
-    h += `<div class="sec-title" style="margin-top:12px">최근 10일 순매수 <span class="hint">진한 막대 외국인 · 연한 막대 기관 · 빨강 매수, 파랑 매도</span></div>
-      <div class="bars">${d.map(r => bar(r.외국인, 1) + bar(r.기관, .4) + `<span style="width:6px"></span>`).join("")}</div>
-      <div class="legend"><span>${esc(d[0].date)}</span><span>${esc(d[d.length - 1].date)}</span></div>`;
+  if (f.보유율 || f.공매도) {
+    h += `<div class="kv" style="margin-top:6px">`;
+    if (f.보유율) h += `<div>외국인 보유율<b>${f.보유율.now.toFixed(2)}%</b><span class="${cls(f.보유율.chg20)}">20일 동안 ${f.보유율.chg20 > 0 ? "+" : ""}${f.보유율.chg20.toFixed(2)}%p</span></div>`;
+    if (f.공매도) h += `<div>공매도 비중<b>${f.공매도.today == null ? "—" : f.공매도.today.toFixed(1) + "%"}</b>평소 ${f.공매도.avg == null ? "—" : f.공매도.avg.toFixed(1) + "%"}</div>`;
+    h += `</div>`;
   }
   if (f.notes?.length) h += `<div class="sub" style="margin:8px 0 0">${f.notes.map(esc).join(" · ")}</div>`;
   return h + `</div>`;
@@ -314,6 +483,7 @@ function flowHTML(s) {
 
 // ── 읽는 법·성적·안내 ─────────────────────────────────
 function drawGuide() {
+  $("guide-ma").innerHTML = guideHTML(MA_GUIDE);
   $("guide-flow").innerHTML = guideHTML(GUIDE);
   $("guide-box").innerHTML = guideHTML(BOX_GUIDE);
 }
@@ -342,7 +512,7 @@ function recentDays(n) {
   for (let i = n - 1; i >= 0; i--) out.push(new Date(t - i * 86400e3).toISOString().slice(0, 10));
   return out;
 }
-function drawAll() { drawTop(); drawDates(); drawBrief(); drawList(); drawGuide(); drawScore(); drawNotes(); }
+function drawAll() { drawTop(); drawBoard(); drawDates(); drawBrief(); drawList(); drawGuide(); drawScore(); drawNotes(); }
 (async function init() {
   [state.latest, state.index, state.score, state.flows] = await Promise.all([getJSON("../data/latest.json"), getJSON("../data/index.json"), getJSON("../data/score.json"), getJSON("../data/flows.json")]);
   if (!state.latest) { document.querySelector(".wrap").innerHTML = `<section class="card"><h2>자료가 아직 없어요</h2><p class="sub">GitHub 자동 수집이 한 번 돌면 채워져요.</p></section>`; return; }

@@ -99,7 +99,69 @@ def stock_stats(df):
         "high20": r1(df["High"].iloc[-20:].max(), 4), "low20": r1(df["Low"].iloc[-20:].min(), 4),
         "spark": [r1(x, 4) for x in c.iloc[-30:]],
         "box": box_range(df),
+        "ma": ma_trend(df),
     }
+
+
+# ── 이평선(이동평균선) 분석 ─────────────────────────────────
+# 전광판에 나오는 순서. 혼조는 전광판에 안 나온다
+MA_KINDS = ["돌파", "골든크로스", "눌림목", "정배열", "이탈", "역배열", "혼조"]
+
+
+def ma_trend(df):
+    """5·20·60·120일 이평선으로 지금 상태를 한 가지로 분류한다 (단기 추세매매 관점)."""
+    c, v = df["Close"], df["Volume"]
+    if len(c) < 70:
+        return None
+    m = {n: c.rolling(n).mean() for n in (5, 20, 60, 120)}
+    val = {n: m[n].iloc[-1] for n in m}
+    p = c.iloc[-1]
+    has120 = val[120] == val[120]
+    gap = {n: (p / val[n] - 1) * 100 if val[n] == val[n] else None for n in m}
+    slope20 = (m[20].iloc[-1] / m[20].iloc[-6] - 1) * 100            # 20일선이 5일 동안 오른 정도
+    vol_base = v.iloc[-21:-1].mean()
+    vr = float(v.iloc[-1] / vol_base) if vol_base else 0.0
+    up_align = val[5] > val[20] > val[60] and (not has120 or val[60] > val[120])
+    dn_align = val[5] < val[20] < val[60] and (not has120 or val[60] < val[120])
+    d = (m[5] - m[20]).iloc[-4:]                                       # 최근 3일 안의 5일선·20일선 교차
+    golden = next((3 - i for i in range(1, 4) if d.iloc[i] > 0 >= d.iloc[i - 1]), None)
+    dead = next((3 - i for i in range(1, 4) if d.iloc[i] < 0 <= d.iloc[i - 1]), None)
+    up_through = [n for n in (20, 60) if c.iloc[-1] > m[n].iloc[-1] and c.iloc[-2] <= m[n].iloc[-2]]
+    dn_through = [n for n in (20, 60) if c.iloc[-1] < m[n].iloc[-1] and c.iloc[-2] >= m[n].iloc[-2]]
+    was_above = ((c / m[20] - 1) * 100).iloc[-10:-1].max()             # 최근 열흘 중 20일선 위로 가장 떠 있던 정도
+    order = "5>20>60" + (">120" if has120 else "")
+    when = lambda k: "오늘" if k == 0 else f"{k}일 전"
+
+    if up_through and vr >= 1.5:
+        kind, why = "돌파", f"오늘 {'·'.join(map(str, up_through))}일선을 위로 뚫음 · 거래량 평소의 {vr:.1f}배"
+    elif golden is not None and p > val[5] and p > val[20]:          # 교차 뒤에도 5일선 위에서 버티는 중
+        kind, why = "골든크로스", f"{when(golden)} 5일선이 20일선을 위로 교차 (골든크로스)"
+    elif val[20] > val[60] and slope20 > 0 and -3 <= gap[20] <= 2 and was_above >= 4:
+        kind, why = "눌림목", f"오르던 20일선 근처로 내려옴 (20일선 대비 {gap[20]:+.1f}%)"
+    elif up_align and p > val[20]:
+        kind, why = "정배열", f"{order}일선 정배열 · 20일선 위 {gap[20]:+.1f}%" + (" · 많이 떠 있음" if gap[20] > 15 else "")
+    elif dn_through or dead is not None:
+        kind = "이탈"
+        why = f"오늘 {'·'.join(map(str, dn_through))}일선 아래로 내려옴" if dn_through else f"{when(dead)} 5일선이 20일선 아래로 교차 (데드크로스)"
+    elif dn_align and p < val[20]:
+        kind, why = "역배열", f"{order.replace('>', '<')}일선 역배열 · 20일선 아래 {gap[20]:+.1f}%"
+    else:
+        kind, why = "혼조", "이평선 방향이 섞여 있음"
+    return {"kind": kind, "why": why,
+            "align": "정배열" if up_align else "역배열" if dn_align else "섞임",
+            **{f"ma{n}": r1(val[n], 4) for n in m}, **{f"gap{n}": r1(gap[n], 1) for n in m},
+            "slope20": r1(slope20, 1), "vol_ratio": r1(vr, 1)}
+
+
+def chart_series(df, n=60):
+    """종목 상세의 이평선 그림용 (최근 n거래일 종가와 5·20·60일선). latest.json 이 커지지 않게 따로 저장."""
+    c = df["Close"]
+
+    def small(x):   # 1000 넘는 가격은 정수로 (파일 크기 줄이기)
+        return None if x != x else int(round(x)) if abs(x) >= 1000 else round(float(x), 2)
+    return {"d": [x.strftime("%m-%d") for x in df.index[-n:]],
+            "c": [small(x) for x in c.iloc[-n:]],
+            **{f"m{k}": [small(x) for x in c.rolling(k).mean().iloc[-n:]] for k in (5, 20, 60)}}
 
 
 BOX_MIN_DAYS = 10  # 최소 이만큼(거래일) 이어져야 박스로 친다
@@ -237,6 +299,7 @@ def collect_watchlist():
     except Exception as e:
         notes.append(f"회사 홈페이지 목록 못 받음: {type(e).__name__}")
     caps, usdkrw = market_caps(notes)
+    charts = {}
 
     def one(w):
         item = {k: w[k] for k in ("name", "ticker", "market")}
@@ -244,7 +307,9 @@ def collect_watchlist():
         item["about"] = ABOUT.get(w["ticker"], "")
         item["marcap"] = caps.get(w["ticker"])
         try:
-            item["stats"] = stock_stats(daily(w["ticker"]))
+            df = daily(w["ticker"])
+            item["stats"] = stock_stats(df)
+            charts[w["ticker"]] = chart_series(df)
         except Exception as e:
             item["stats"] = None
             item["notes"].append(f"시세 못 받음: {type(e).__name__}")
@@ -264,7 +329,9 @@ def collect_watchlist():
         notes.append(f"{no_news}개 종목은 최근 뉴스가 비어 있어요 (구글 뉴스가 막았을 수 있어요)")
     extra = {"watchlist": [w["ticker"] for w in WATCHLIST],
              "sectors": [{"name": n, "tickers": [c for _, c, _ in st]} for n, st in SECTORS],
-             "usdkrw": r1(usdkrw)}
+             "usdkrw": r1(usdkrw), "ma_kinds": MA_KINDS}
+    (DATA / "charts.json").write_text(json.dumps({"collected_at": now().isoformat(timespec="minutes"), "stocks": charts},
+                                                 ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return stocks, notes, extra
 
 

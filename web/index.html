@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="나만의 증권">
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header class="top">
@@ -20,11 +20,20 @@
     <div class="updated" id="updated"></div>
   </div>
   <nav class="jump">
-    <a href="#sec-brief">브리핑</a><a href="#sec-list">종목</a><a href="#sec-guide">읽는 법</a><a href="#sec-score">성적</a>
+    <a href="#sec-board">전광판</a><a href="#sec-brief">브리핑</a><a href="#sec-list">종목</a><a href="#sec-guide">읽는 법</a><a href="#sec-score">성적</a>
   </nav>
 </header>
 <main class="wrap">
   <div class="col-main">
+    <section class="card board" id="sec-board">
+      <div class="card-head">
+        <h2><span class="led">●</span> 이평선 전광판</h2>
+        <div class="seg dark" id="board-seg"></div>
+      </div>
+      <div class="bsub" id="board-sub"></div>
+      <div class="marquee" id="board-marquee"></div>
+      <div id="board"></div>
+    </section>
     <section class="card" id="sec-brief">
       <div class="card-head">
         <h2>시간대별 주요 뉴스</h2>
@@ -47,6 +56,8 @@
     <section class="card" id="sec-guide">
       <h2>읽는 법</h2>
       <div class="sub" style="margin-top:6px">눌러서 펼쳐 보세요. 종목을 누르면 그 종목 신호의 뜻도 같이 나와요.</div>
+      <div class="sec-title">이평선 읽는 법 · 전광판</div>
+      <div class="guide" id="guide-ma"></div>
       <div class="sec-title">수급 읽는 법</div>
       <div class="guide" id="guide-flow"></div>
       <div class="sec-title">박스권 읽는 법 · 토스에서 그리기</div>
@@ -65,6 +76,6 @@
   </aside>
 </main>
 <footer class="foot">Claude 평가는 단기(2~3일) 추세 관점의 실험 기록이에요. 투자 권유가 아니며, 매매 판단은 직접 하세요. 주문 기능은 없어요.</footer>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
