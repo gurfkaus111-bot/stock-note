@@ -101,36 +101,74 @@ function drawFeed(view) {
   if (ts.length) $("clock").textContent = hm(ts[ts.length - 1]);
 }
 
+// ── 결과 카드 (읽기 쉽게: 한눈에 → 가격 사다리 → 점검 → 주체 → 접힌 자세히) ──
+const KIND = { stop: ["손절", "k-stop"], entry: ["진입", "k-entry"], target: ["익절", "k-target"], watch: ["참고", "k-watch"] };
+const fmt = v => Math.round(v).toLocaleString("ko-KR");
+function ladderHTML(c) {
+  const now = c.ref_price, rows = (c.ladder || []).map(x => ({ ...x, top: Math.max(x.price, x.price2 ?? x.price) }));
+  if (!rows.length || !now) return "";
+  rows.push({ now: true, price: now, top: now, label: "지금 (기준 종가)" });
+  rows.sort((a, b) => b.top - a.top);
+  const dist = (p) => { const d = (p / now - 1) * 100; return `${d > 0 ? "+" : ""}${d.toFixed(0)}%`; };
+  return `<div class="ladder">${rows.map(r => {
+    if (r.now) return `<div class="lrow now"><span class="lp">▶ ${fmt(r.price)}</span><span class="ll">${esc(r.label)}</span><span class="ld"></span></div>`;
+    const [kname, kc] = KIND[r.kind] || KIND.watch;
+    const price = r.price2 != null ? `${fmt(Math.max(r.price, r.price2))}~${fmt(Math.min(r.price, r.price2))}` : fmt(r.price);
+    const d = r.price2 != null ? `${dist(Math.max(r.price, r.price2))} ~ ${dist(Math.min(r.price, r.price2))}` : dist(r.price);
+    return `<div class="lrow ${kc}"><span class="lp">${price}</span><span class="ll"><i>${kname}</i>${esc(r.label)}</span><span class="ld">${d}</span></div>`;
+  }).join("")}</div>`;
+}
+const strength = v => {
+  if (v == null) return ["—", ""];
+  const a = Math.abs(v), n = a >= 0.45 ? 3 : a >= 0.3 ? 2 : a >= 0.15 ? 1 : 0;
+  const word = v < -0.15 ? "반대로 움직임" : ["거의 무관", "약하게 같이", "꽤 같이", "강하게 같이"][n];
+  return [`<span class="dots">${"●".repeat(n)}${"○".repeat(3 - n)}</span>`, word];
+};
 function cardHTML(a, i) {
-  const c = a.card;
-  const chk = (c.checklist || []).map(x => `<div class="chk"><span>${x.met === true ? "✅" : x.met === false ? "❌" : "❔"}</span><div>${esc(x.cond)}<div class="now">${esc(x.now || "")}</div></div></div>`).join("");
-  const lv = arr => (arr || []).map(x => `<div><span class="num">${won(x.price)}</span> ${esc(x.why)}</div>`).join("") || "—";
-  const p = c.plan || {};
-  return `<div class="card" id="card-${esc(a.ticker)}"><h3>${sprite(LOOKS[i % LOOKS.length]).replace('class="man"', 'width="22" height="24"')} ${esc(a.name)} <span class="verdict ${verdictClass(c.verdict)}">${esc(c.verdict)}</span>
-      <span class="ref">${esc(NICK[i % NICK.length])} 작성 · ${esc(c.ref_date || "")} 종가 ${won(c.ref_price)} 기준</span></h3>
-    <div class="hl">${esc(c.headline)}</div><div class="why">${esc(c.verdict_why || "")}</div>
-    <div class="sec">주가를 움직이는 주체</div>
-    <div class="why"><b style="color:var(--text)">${esc(c.main_player?.who)}</b> — ${esc(c.main_player?.why)}</div>
-    <table><tr><th>주체</th><th>당일 상관</th><th>근거</th></tr>${(c.relations || []).map(r => `<tr><td>${esc(r.who)}</td><td class="num">${r.corr == null ? "—" : Number(r.corr).toFixed(2)}</td><td>${esc(r.text)}</td></tr>`).join("")}</table>
-    <div class="sec">추정 평단가 <span style="font-weight:400;color:var(--muted)">(순매수로 거꾸로 계산한 대략 값)</span></div>
-    <table><tr><th>주체</th><th>추정 평단</th><th>지금 가격</th><th>뜻</th></tr>${(c.avg_costs || []).map(r => `<tr><td>${esc(r.who)}</td><td class="num">${won(r.price)}</td><td class="num ${cls(r.vs_now)}">${pct(r.vs_now)}</td><td>${esc(r.text)}</td></tr>`).join("")}</table>
-    <div class="sec">가격대</div>
-    <div class="grid2"><div class="box"><b>받쳐 줄 자리 (지지)</b>${lv(c.levels?.support)}</div><div class="box"><b>막힐 자리 (저항)</b>${lv(c.levels?.resistance)}</div></div>
-    <div class="sec">매매 계획 (조건)</div>
-    <div class="grid2">
+  const c = a.card, p = c.plan || {};
+  const chks = c.checklist || [], met = chks.filter(x => x.met === true).length;
+  const chk = chks.map(x => `<div class="chk ${x.met === true ? "ok" : x.met === false ? "no" : ""}"><span class="ic">${x.met === true ? "✅" : x.met === false ? "❌" : "❔"}</span><div>${esc(x.cond)}<div class="now">${esc(x.now || "")}</div></div></div>`).join("");
+  const rel = (c.relations || []).map(r => { const [d, w] = strength(r.corr); return `<div class="rel"><b>${esc(r.who)}</b>${d}<span class="rw">${esc(w)}</span><div class="rt">${esc(r.text)}</div></div>`; }).join("");
+  const avg = (c.avg_costs || []).map(r => `<tr><td>${esc(r.who)}</td><td class="num">${won(r.price)}</td><td class="num ${cls(r.vs_now)}">${r.vs_now == null ? "—" : `지금이 ${pct(r.vs_now)}`}</td></tr><tr class="sub"><td colspan="3">${esc(r.text)}</td></tr>`).join("");
+  const changes = Array.isArray(c.changes) ? c.changes : c.changes ? [c.changes] : [];
+  return `<div class="card" id="card-${esc(a.ticker)}">
+    <h3>${sprite(LOOKS[i % LOOKS.length]).replace('class="man"', 'width="22" height="24"')} ${i + 1}. ${esc(a.name)} <span class="verdict ${verdictClass(c.verdict)}">${esc(c.verdict)}</span>
+      <span class="ref">${esc(NICK[i % NICK.length])} 작성 · ${esc(c.ref_date || "")} 종가 ${won(c.ref_price)}</span></h3>
+    <div class="glance"><div class="one">${esc(c.one_liner || c.headline)}</div>
+      ${(c.key_points || []).length ? `<ul>${c.key_points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<div class="why">${esc(c.verdict_why || "")}</div>`}</div>
+    ${ladderHTML(c) ? `<div class="sec">가격 사다리 <small>위에서부터 높은 가격 · 오른쪽은 지금 가격과의 거리</small></div>${ladderHTML(c)}` : ""}
+    <div class="sec">오늘 점검 <small>${met}/${chks.length} 충족</small></div>${chk || "—"}
+    <div class="sec">누가 주가를 움직이나</div>
+    <div class="mainp">주인공: <b>${esc(c.main_player?.who)}</b> <span>${esc(c.main_player?.why)}</span></div>
+    <div class="rels">${rel}</div>
+    <details><summary>들어갈 조건 · 손절 · 익절 (원문)</summary>
       <div class="box"><b>들어갈 자리</b>${esc(p.entry_zone || "—")}<ul>${(p.entry_when || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
-      <div class="box"><b>손절 · 익절</b>손절: ${esc(p.stop || "—")}<ul>${(p.take_profit || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
-    </div>
-    ${p.sell_advice ? `<div class="box" style="margin-top:10px"><b>보유 중이라면 (매도 판단)</b>${esc(p.sell_advice)}</div>` : ""}
-    <div class="sec">오늘 점검</div>${chk || "—"}
-    <div class="sec">재료</div><div class="why">뉴스: ${esc(c.news_summary || "—")}<br>공시: ${esc(c.disclosure_summary || "공시 자료 없음")}</div>
-    ${c.changes ? `<div class="sec">메모와 달라진 점</div><div class="why">${esc(c.changes)}</div>` : ""}
-    <div class="sec">위험</div><ul>${(c.risks || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+      <div class="box"><b>손절</b>${esc(p.stop || "—")}</div>
+      <div class="box"><b>익절</b><ul>${(p.take_profit || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+      ${p.sell_advice ? `<div class="box"><b>보유 중이라면</b>${esc(p.sell_advice)}</div>` : ""}</details>
+    <details><summary>추정 평단가 (${(c.avg_costs || []).length}개 주체)</summary><div class="hint">순매수로 거꾸로 계산한 대략 값이에요. 실제 평단과 다를 수 있어요.</div><table>${avg}</table></details>
+    <details><summary>재료 · 위험</summary>
+      <div class="box"><b>뉴스</b>${esc(c.news_summary || "—")}</div>
+      <div class="box"><b>공시</b>${esc(c.disclosure_summary || "공시 자료 없음")}</div>
+      <div class="box"><b>위험</b><ul>${(c.risks || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div></details>
+    ${changes.length ? `<details><summary>메모와 달라진 점 (${changes.length})</summary><ul class="chg">${changes.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>` : ""}
+  </div>`;
 }
 function drawCards(view) {
   const agents = Object.values(view.agents);
-  $("summary").innerHTML = view.summary ? `<div class="card"><h3>${sprite(BOSS_LOOK).replace('class="man"', 'width="22" height="24"')} 반장 정리</h3><div class="why" style="margin-top:6px">${esc(view.summary)}</div></div>` : "";
-  $("cards").innerHTML = agents.map((a, i) => a.card && a.log.some(x => x.step === "완료") ? cardHTML(a, i) : "").join("");
+  const done = agents.map((a, i) => [a, i]).filter(([a]) => a.card && a.log.some(x => x.step === "완료"));
+  let s = "";
+  if (done.length) {
+    s = `<div class="card sum"><h3>${sprite(BOSS_LOOK).replace('class="man"', 'width="22" height="24"')} 반장 정리 <span class="ref">누르면 그 종목 카드로</span></h3>
+      ${view.summary ? `<div class="total">${esc(view.summary)}</div>` : ""}
+      <div class="srows">${done.map(([a, i]) => {
+        const c = a.card, ch = c.checklist || [];
+        return `<a class="srow" href="#card-${esc(a.ticker)}"><span class="sn">${i + 1}. ${esc(a.name)}</span><span class="verdict ${verdictClass(c.verdict)}">${esc(c.verdict)}</span>
+          <span class="so">${esc(c.one_liner || c.headline)}</span><span class="sm">${won(c.ref_price)} · 점검 ${ch.filter(x => x.met === true).length}/${ch.length}</span></a>`;
+      }).join("")}</div></div>`;
+  }
+  $("summary").innerHTML = s;
+  $("cards").innerHTML = done.map(([a, i]) => cardHTML(a, i)).join("");
 }
 
 async function loadRun(run) {

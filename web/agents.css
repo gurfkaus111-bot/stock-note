@@ -112,3 +112,56 @@ select,.btn{font:inherit;font-size:13px;background:#fff;color:var(--text);border
   .wall{height:58px}.window:nth-child(1),.window:nth-child(5){display:none}
 }
 @media (prefers-reduced-motion:reduce){.typing svg.man,.paper,.tape-in,.mode.live::before,.typing .lamp{animation:none}}
+
+/* 결과 카드 읽기 쉽게 */
+.card .ref{margin-left:auto}
+.card .sec small{font-weight:500;color:var(--muted);font-size:11.5px;margin-left:6px}
+.sum .total{font-size:14px;color:var(--sub);margin:8px 0 4px;line-height:1.6}
+.srows{margin-top:8px}
+.srow{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 10px;border-top:1px solid #f1e3cc;color:inherit;text-decoration:none;border-radius:8px}
+.srow:hover{background:#fff}
+.srow .sn{font-weight:800;font-size:15px;white-space:nowrap}
+.srow .so{font-size:14px;line-height:1.5}
+.srow .sm{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.srow .verdict{margin:0}
+.glance{background:#fffaf2;border:2px solid #ffe0b2;border-radius:12px;padding:12px 14px;margin-top:10px}
+.glance .one{font-size:16px;font-weight:800;line-height:1.5}
+.glance ul{margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.75;color:var(--text)}
+.ladder{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.lrow{display:grid;grid-template-columns:150px minmax(0,1fr) 80px;gap:8px;align-items:center;padding:7px 12px;border-top:1px solid var(--line);font-size:13.5px}
+.lrow:first-child{border-top:0}
+.lp{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ld{text-align:right;color:var(--muted);font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ll i{font-style:normal;font-size:11px;font-weight:800;padding:1px 6px;border-radius:5px;margin-right:6px;background:#eef0f3;color:var(--sub)}
+.lrow.now{background:#191f28;color:#fff;font-weight:800}
+.k-target .ll i{background:#fff0f1;color:var(--up)} .k-target{background:#fffafa}
+.k-entry .ll i{background:#e7f8ef;color:var(--ok)} .k-entry{background:#f5fcf8}
+.k-stop .ll i{background:#ebf3fe;color:var(--dn)} .k-stop{background:#f7faff}
+.chk{align-items:flex-start}
+.chk.ok{background:#f5fcf8} .chk.no{background:#fff}
+.chk .ic{width:22px;flex:none}
+.mainp{font-size:14px;line-height:1.6;margin-bottom:6px}
+.mainp b{color:#c25e00;font-size:15px} .mainp span{color:var(--sub)}
+.rels{display:grid;gap:6px}
+.rel{display:grid;grid-template-columns:64px 52px minmax(0,1fr);gap:4px 8px;align-items:center;background:#f9fafb;border-radius:10px;padding:8px 10px;font-size:13.5px}
+.rel .dots{color:#ff8a00;letter-spacing:1px;font-size:12px}
+.rel .rw{font-size:12.5px;font-weight:700;color:var(--sub)}
+.rel .rt{grid-column:1/-1;font-size:13px;color:var(--sub);line-height:1.55}
+.card details{margin-top:10px;border:1px solid var(--line);border-radius:10px;padding:0 12px}
+.card details summary{cursor:pointer;padding:10px 0;font-weight:700;font-size:14px;list-style:none}
+.card details summary::before{content:"▸ ";color:#c25e00} .card details[open] summary::before{content:"▾ "}
+.card details summary::-webkit-details-marker{display:none}
+.card details .box{margin-bottom:8px}
+.card details table{margin-bottom:10px} .card details tr.sub td{border-top:0;color:var(--muted);font-size:12.5px;padding-top:0}
+.card .hint{font-size:12px;color:var(--muted);margin-bottom:6px}
+.chg{margin:0 0 10px!important}
+@media (max-width:600px){
+  .srow{grid-template-columns:auto 1fr;gap:4px 8px}.srow .so,.srow .sm{grid-column:1/-1}
+  .lrow{grid-template-columns:118px minmax(0,1fr) 58px;padding:7px 8px;font-size:13px}
+  .card{padding:14px 12px}.card .ref{margin-left:0;width:100%}
+}
+.srow .verdict{justify-self:start}
+@media (max-width:600px){
+  .lrow{grid-template-columns:minmax(0,1fr) auto;gap:2px 8px}
+  .lrow .ll{grid-column:1/-1;grid-row:2}
+}

@@ -35,13 +35,26 @@ $env:PYTHONIOENCODING='utf-8'; .\.venv\Scripts\python.exe agents.py log RUN CODE
    ```
 8. `완료`: `agents.py log RUN CODE 완료 "<결론 한 줄>"`
 
+## 쉽게 쓰기 (사용자는 주식 초보, 휴대폰으로 읽음 — 꼭 지키기)
+- 한 문장에 한 가지만. 문장은 짧게 (key_points·checklist·relations.text는 40자 안팎)
+- 어려운 말 대신 쉬운 말: "당일상관" → "같이 움직이는 정도", "후행" → "오른 뒤 따라 사는", "매물대" → "팔려는 물량이 많은 자리"
+- 가격은 "112,900원"처럼 쉼표와 원, 비율은 "8/12번 상승"처럼
+- 판정 이유는 one_liner 한 줄과 key_points 3개로 끝나야 한다. 긴 설명은 verdict_why·plan·risks·changes 로 (화면에서 접혀 있음)
+- changes 는 한 줄씩 나눈 목록으로
+
 ## 카드 형식 (모든 칸 필수, 값이 없으면 null)
 ```json
 {
+  "one_liner": "지금 상황을 한 줄로 (30자 안팎, 예: 지금은 비싸요. 9.5~10만원 + 사모 3일 연속 매수를 기다려요)",
+  "key_points": ["판정 근거 3개, 각 40자 안팎"],
+  "ladder": [{"price": 136700, "label": "넘으면 남은 물량 계속 보유", "kind": "target"},
+             {"price": 95000, "price2": 100000, "label": "진입 박스", "kind": "entry"},
+             {"price": 88000, "label": "종가 이탈 시 계획 폐기", "kind": "stop"},
+             {"price": 109997, "label": "사모 추정 평단", "kind": "watch"}],
   "headline": "한 줄 요약 (40자 안팎)",
   "verdict": "진입 조건 충족 | 대기 | 관망 | 계획 폐기",
   "verdict_why": "왜 그 판정인지 한두 문장",
-  "main_player": {"who": "사모", "why": "숫자 근거 한 문장"},
+  "main_player": {"who": "사모", "why": "쉬운 말 한 문장, 50자 안팎"},
   "relations": [{"who": "사모", "corr": 0.46, "text": "2일 연속 매수 뒤 3일 평균 +5.1% (8/12)"}],
   "avg_costs": [{"who": "사모", "price": 109997, "vs_now": 2.6, "text": "평단 근처라 깨지면 매물 가능"}],
   "news_summary": "재료 한두 문장",
@@ -51,10 +64,12 @@ $env:PYTHONIOENCODING='utf-8'; .\.venv\Scripts\python.exe agents.py log RUN CODE
            "take_profit": ["1차 …", "2차 …"], "sell_advice": "보유 중일 때 매도 판단 기준 한두 문장"},
   "checklist": [{"cond": "사모 3일 이상 연속 순매수", "met": false, "now": "지금 사모 1일 순매도"}],
   "risks": ["위험 1~3개"],
-  "changes": "사용자 메모와 달라진 결론이 있으면 숫자와 함께, 없으면 null",
+  "changes": ["사용자 메모와 달라진 점을 한 줄씩, 숫자와 함께 (없으면 null)"],
   "ref_date": "data/deep 의 date", "ref_price": 112900
 }
 ```
+
+ladder 의 kind: target(익절·목표) / entry(진입 자리, 구간이면 price2) / stop(손절) / watch(평단·이평선 등 참고 가격). 6~9개.
 
 ## 지킬 것
 - 주문 기능·주문 안내 없음. 토스는 조회만. API 키·비밀번호를 만지거나 출력하지 않는다 (`.env` 읽지 않기).

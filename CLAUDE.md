@@ -73,7 +73,7 @@
 4. `deep.py 코드…` (토스 기관별 120일·공매도·시세·뉴스·공시 → `data/deep/코드.json`). 실패한 종목은 이유를 알려 주고 뺀다
 5. 종목마다 에이전트를 **동시에** 띄운다 (Agent 도구, 한 메시지에 여러 개, general-purpose):
    프롬프트 = "`prompts/danta-analyst.md`를 읽고 그대로 해. RUN=…, CODE=…, 종목=…"
-6. 다 끝나면 카드들을 읽고 확인(숫자가 deep 파일과 맞는지) → `agents.py finish RUN "반장 정리 한 줄"`
+6. 다 끝나면 카드들을 읽고 확인(숫자가 deep 파일과 맞는지) → `agents.py finish RUN "총평 한 줄 (40자 안팎, 종목별 내용은 화면이 카드에서 자동으로 번호 목록을 만든다)"`
 7. `git add data/agents` → commit → push (휴대폰 다시보기용). `data/deep/`, `notes/`는 올리지 않는다 (.gitignore)
 8. 사용자에게 종목별 판정·주된 주체·핵심 조건을 짧게 (투자 권유 아님)
 - 사용자 종목 메모는 `notes/코드.md` (비나텍 = `notes/126340.md`, 사용자가 준 인수인계). 메모의 "에이전트에게 요청"도 따른다

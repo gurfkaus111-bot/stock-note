@@ -19,7 +19,7 @@ from collect import DATA, load, now, save, universe
 
 AG = DATA / "agents"
 STEPS = ["대기", "자료", "뉴스", "공시", "수급", "평단", "가격대", "정리", "완료", "오류"]
-CARD_KEYS = ["headline", "verdict", "main_player", "relations", "avg_costs", "news_summary",
+CARD_KEYS = ["one_liner", "key_points", "ladder", "headline", "verdict", "main_player", "relations", "avg_costs", "news_summary",
              "levels", "plan", "checklist", "risks"]
 CHARACTERS = ["🦊", "🐻", "🐼", "🐯", "🐰", "🐨", "🐸", "🦁", "🐶", "🐱"]
 
