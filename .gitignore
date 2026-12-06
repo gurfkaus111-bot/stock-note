@@ -8,3 +8,6 @@ __pycache__/
 *.tmp
 data/logs/
 .claude/
+# 사용자 종목 메모·깊은 분석 원자료 (이 PC 전용)
+notes/
+data/deep/

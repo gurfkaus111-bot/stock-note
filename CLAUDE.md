@@ -17,7 +17,7 @@
 |---|---|
 | `data/latest.json`, `data/briefs/`, `data/score.json`, `data/index.json`, `data/charts.json`, `data/logos/` | GitHub Actions만 |
 | `data/flows.json` (토스 수급) | 집 PC만 (`flows.py`, 토스에 등록한 IP라서) |
-| `data/claude/날짜.json` (요약·평가) | 집 PC 클로드코드만 |
+| `data/claude/날짜.json` (요약·평가), `data/agents/` (단타 분석 에이전트) | 집 PC 클로드코드만 |
 
 집 PC에서는 **항상 먼저 `git pull`**, 끝나면 `data/claude/`·`data/flows.json`만 `git add` → commit → push.
 집 PC에서 `collect.py`를 돌렸다면 그 결과는 올리지 말고 `git checkout -- data/latest.json data/briefs data/score.json data/index.json data/charts.json`로 되돌린다.
@@ -65,3 +65,16 @@
    파일 맨 위에 `"date": "오늘", "written_at": "..."`. `ref_date`는 채점 기준(그날 종가 → 3거래일 뒤 종가)이라 꼭 `stats.date`를 쓴다.
 5. `git add data/claude data/flows.json` → commit → push. 채점(`score.json`)은 다음 클라우드 수집 때 자동 갱신된다
 6. 사용자에게 결과를 짧게 알려준다 (추천·비추천 종목과 이유 한 줄씩, 투자 권유 아님)
+
+## "OO, OO 단타 분석해줘" (에이전트 분업 — 사용자가 말한 국내 종목만)
+1. `git pull`. 종목 이름 → 코드는 `data/latest.json`이나 `sectors.py`에서 찾는다 (없으면 사용자에게 확인)
+2. 작업실 화면: 집 미리보기 서버가 꺼져 있으면 켜고(`python -m http.server 8502`, 백그라운드) http://localhost:8502/web/agents.html 를 알려 준다
+3. `agents.py start 코드…` → 분석 번호(RUN). `agents.py log RUN boss 자료 "…"`로 반장 진행도 남긴다
+4. `deep.py 코드…` (토스 기관별 120일·공매도·시세·뉴스·공시 → `data/deep/코드.json`). 실패한 종목은 이유를 알려 주고 뺀다
+5. 종목마다 에이전트를 **동시에** 띄운다 (Agent 도구, 한 메시지에 여러 개, general-purpose):
+   프롬프트 = "`prompts/danta-analyst.md`를 읽고 그대로 해. RUN=…, CODE=…, 종목=…"
+6. 다 끝나면 카드들을 읽고 확인(숫자가 deep 파일과 맞는지) → `agents.py finish RUN "반장 정리 한 줄"`
+7. `git add data/agents` → commit → push (휴대폰 다시보기용). `data/deep/`, `notes/`는 올리지 않는다 (.gitignore)
+8. 사용자에게 종목별 판정·주된 주체·핵심 조건을 짧게 (투자 권유 아님)
+- 사용자 종목 메모는 `notes/코드.md` (비나텍 = `notes/126340.md`, 사용자가 준 인수인계). 메모의 "에이전트에게 요청"도 따른다
+- 공시는 `.env`의 `DART_API_KEY`가 있어야 받는다 (값은 읽지 않기)
