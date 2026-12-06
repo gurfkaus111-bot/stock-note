@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-06T19:56+09:00",
+ "collected_at": "2026-12-06T20:07+09:00",
  "source": "토스증권 Open API (조회 전용)",
  "stocks": {
   "005930": {
@@ -7,6 +7,8 @@
     {
      "who": "기관",
      "dir": "up",
+     "kind": "streak",
+     "strong": false,
      "text": "기관 3일 연속 순매수"
     }
    ],
@@ -142,18 +144,23 @@
       "비중": 2.02
      }
     ]
-   }
+   },
+   "watch": false
   },
   "000660": {
    "signals": [
     {
      "who": "기관",
      "dir": "dn",
+     "kind": "streak",
+     "strong": true,
      "text": "기관 6일 연속 순매도"
     },
     {
      "who": "외국인",
      "dir": "up",
+     "kind": "hold",
+     "strong": true,
      "text": "외국인 보유율 20일간 +1.50%p"
     }
    ],
@@ -289,13 +296,23 @@
       "비중": 2.32
      }
     ]
-   }
+   },
+   "watch": true
   },
   "009150": {
    "signals": [
     {
+     "who": "개인",
+     "dir": "dn",
+     "kind": "retail",
+     "strong": false,
+     "text": "개인만 순매수 (외국인·기관은 순매도)"
+    },
+    {
      "who": "외국인",
      "dir": "up",
+     "kind": "hold",
+     "strong": false,
      "text": "외국인 보유율 20일간 +0.43%p"
     }
    ],
@@ -431,7 +448,8 @@
       "비중": 6.39
      }
     ]
-   }
+   },
+   "watch": false
   },
   "278470": {
    "signals": [],
@@ -567,18 +585,30 @@
       "비중": 12.02
      }
     ]
-   }
+   },
+   "watch": false
   },
   "347700": {
    "signals": [
     {
      "who": "기관",
      "dir": "dn",
+     "kind": "spike",
+     "strong": true,
      "text": "기관 오늘 순매도, 평소의 4.5배"
+    },
+    {
+     "who": "개인",
+     "dir": "dn",
+     "kind": "retail",
+     "strong": false,
+     "text": "개인만 순매수 (외국인·기관은 순매도)"
     },
     {
      "who": "외국인",
      "dir": "up",
+     "kind": "hold",
+     "strong": true,
      "text": "외국인 보유율 20일간 +1.53%p"
     }
    ],
@@ -714,23 +744,30 @@
       "비중": 5.81
      }
     ]
-   }
+   },
+   "watch": true
   },
   "126340": {
    "signals": [
     {
      "who": "외국인",
      "dir": "up",
+     "kind": "spike",
+     "strong": true,
      "text": "외국인 오늘 순매수, 평소의 3.2배"
     },
     {
      "who": "기관",
      "dir": "dn",
+     "kind": "spike",
+     "strong": true,
      "text": "기관 오늘 순매도, 평소의 2.6배"
     },
     {
      "who": "외국인",
      "dir": "dn",
+     "kind": "hold",
+     "strong": false,
      "text": "외국인 보유율 20일간 -0.40%p"
     }
    ],
@@ -866,13 +903,16 @@
       "비중": 5.86
      }
     ]
-   }
+   },
+   "watch": true
   },
   "010170": {
    "signals": [
     {
      "who": "외국인",
      "dir": "up",
+     "kind": "hold",
+     "strong": true,
      "text": "외국인 보유율 20일간 +4.25%p"
     }
    ],
@@ -1008,10 +1048,19 @@
       "비중": 0.47
      }
     ]
-   }
+   },
+   "watch": true
   },
   "053800": {
-   "signals": [],
+   "signals": [
+    {
+     "who": "개인",
+     "dir": "dn",
+     "kind": "retail",
+     "strong": false,
+     "text": "개인만 순매수 (외국인·기관은 순매도)"
+    }
+   ],
    "notes": [],
    "date": "2026-12-04",
    "days": [
@@ -1144,18 +1193,23 @@
       "비중": 1.98
      }
     ]
-   }
+   },
+   "watch": false
   },
   "150900": {
    "signals": [
     {
      "who": "기관",
      "dir": "dn",
+     "kind": "streak",
+     "strong": false,
      "text": "기관 3일 연속 순매도"
     },
     {
      "who": "외국인",
      "dir": "up",
+     "kind": "hold",
+     "strong": true,
      "text": "외국인 보유율 20일간 +2.70%p"
     }
    ],
@@ -1291,13 +1345,23 @@
       "비중": 1.01
      }
     ]
-   }
+   },
+   "watch": true
   },
   "098460": {
    "signals": [
     {
+     "who": "개인",
+     "dir": "dn",
+     "kind": "retail",
+     "strong": false,
+     "text": "개인만 순매수 (외국인·기관은 순매도)"
+    },
+    {
      "who": "외국인",
      "dir": "dn",
+     "kind": "hold",
+     "strong": true,
      "text": "외국인 보유율 20일간 -2.24%p"
     }
    ],
@@ -1433,19 +1497,31 @@
       "비중": 1.69
      }
     ]
-   }
+   },
+   "watch": true
   },
   "277810": {
    "signals": [
     {
      "who": "외국인",
      "dir": "dn",
+     "kind": "spike",
+     "strong": true,
      "text": "외국인 오늘 순매도, 평소의 3.3배"
     },
     {
      "who": "기관",
      "dir": "dn",
+     "kind": "spike",
+     "strong": true,
      "text": "기관 오늘 순매도, 평소의 2.7배"
+    },
+    {
+     "who": "개인",
+     "dir": "dn",
+     "kind": "retail",
+     "strong": false,
+     "text": "개인만 순매수 (외국인·기관은 순매도)"
     }
    ],
    "notes": [],
@@ -1580,13 +1656,16 @@
       "비중": 35.19
      }
     ]
-   }
+   },
+   "watch": true
   },
   "005380": {
    "signals": [
     {
      "who": "외국인",
      "dir": "dn",
+     "kind": "spike",
+     "strong": true,
      "text": "외국인 오늘 순매도, 평소의 5.1배"
     }
    ],
@@ -1722,7 +1801,8 @@
       "비중": 8.81
      }
     ]
-   }
+   },
+   "watch": true
   },
   "012450": {
    "signals": [],
@@ -1858,7 +1938,8 @@
       "비중": 18.17
      }
     ]
-   }
+   },
+   "watch": false
   },
   "373220": {
    "signals": [],
@@ -1994,18 +2075,23 @@
       "비중": 33.24
      }
     ]
-   }
+   },
+   "watch": false
   },
   "006400": {
    "signals": [
     {
      "who": "기관",
      "dir": "dn",
+     "kind": "streak",
+     "strong": false,
      "text": "기관 3일 연속 순매도"
     },
     {
      "who": "외국인",
      "dir": "up",
+     "kind": "hold",
+     "strong": false,
      "text": "외국인 보유율 20일간 +0.45%p"
     }
    ],
@@ -2141,18 +2227,23 @@
       "비중": 9.49
      }
     ]
-   }
+   },
+   "watch": false
   },
   "298040": {
    "signals": [
     {
      "who": "외국인",
      "dir": "up",
+     "kind": "streak",
+     "strong": true,
      "text": "외국인 7일 연속 순매수"
     },
     {
      "who": "외국인",
      "dir": "up",
+     "kind": "hold",
+     "strong": true,
      "text": "외국인 보유율 20일간 +1.04%p"
     }
    ],
@@ -2288,18 +2379,23 @@
       "비중": 17.93
      }
     ]
-   }
+   },
+   "watch": true
   },
   "267260": {
    "signals": [
     {
      "who": "외국인",
      "dir": "up",
+     "kind": "hold",
+     "strong": false,
      "text": "외국인 보유율 20일간 +0.42%p"
     },
     {
      "who": "공매도",
      "dir": "dn",
+     "kind": "short",
+     "strong": true,
      "text": "공매도 비중 28.7%, 평소의 2.6배"
     }
    ],
@@ -2435,7 +2531,8 @@
       "비중": 10.89
      }
     ]
-   }
+   },
+   "watch": true
   }
  }
 }

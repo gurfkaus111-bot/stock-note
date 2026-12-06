@@ -48,16 +48,27 @@ def flow_signals(code):
                 continue
             word = "순매수" if (today or 0) > 0 else "순매도"
             if abs(info["streak"]) >= 3:
-                out["signals"].append({"who": who, "dir": "up" if info["streak"] > 0 else "dn",
+                out["signals"].append({"who": who, "dir": "up" if info["streak"] > 0 else "dn", "kind": "streak",
+                                       "strong": abs(info["streak"]) >= 5,
                                        "text": f"{who} {abs(info['streak'])}일 연속 {'순매수' if info['streak'] > 0 else '순매도'}"})
             if info["ratio"] and info["ratio"] >= 2.5:
-                out["signals"].append({"who": who, "dir": "up" if today > 0 else "dn",
+                out["signals"].append({"who": who, "dir": "up" if today > 0 else "dn", "kind": "spike",
+                                       "strong": True,
                                        "text": f"{who} 오늘 {word}, 평소의 {info['ratio']:.1f}배"})
+        f, g, p = out["외국인"]["today"], out["기관"]["today"], out["개인"]["today"]
+        if f and g and f > 0 and g > 0:
+            big = (out["외국인"]["ratio"] or 0) >= 1 and (out["기관"]["ratio"] or 0) >= 1   # 둘 다 평소보다 많이
+            out["signals"].append({"who": "외국인·기관", "dir": "up", "kind": "both", "strong": big,
+                                   "text": "외국인·기관 함께 순매수"})
+        elif f and g and p and f < 0 and g < 0 and p > 0:
+            out["signals"].append({"who": "개인", "dir": "dn", "kind": "retail", "strong": False,
+                                   "text": "개인만 순매수 (외국인·기관은 순매도)"})
         hold = [r["보유율"] for r in it if r["보유율"] is not None]
         if len(hold) >= 2:
             out["보유율"] = {"now": r1(hold[0]), "chg20": r1(hold[0] - hold[-1])}
             if abs(hold[0] - hold[-1]) >= 0.3:
-                out["signals"].append({"who": "외국인", "dir": "up" if hold[0] > hold[-1] else "dn",
+                out["signals"].append({"who": "외국인", "dir": "up" if hold[0] > hold[-1] else "dn", "kind": "hold",
+                                       "strong": abs(hold[0] - hold[-1]) >= 1.0,
                                        "text": f"외국인 보유율 {len(hold)}일간 {hold[0] - hold[-1]:+.2f}%p"})
     except toss.TossError as e:
         out["notes"].append(f"투자자별 매매 못 받음: {e}")
@@ -70,10 +81,11 @@ def flow_signals(code):
                           "ratio": r1(rates[0] / base, 1) if base else None,
                           "days": [{"date": r["date"], "비중": r1(r["비중"])} for r in ss[:10]]}
             if base and rates[0] >= 3 and rates[0] / base >= 2:
-                out["signals"].append({"who": "공매도", "dir": "dn",
+                out["signals"].append({"who": "공매도", "dir": "dn", "kind": "short", "strong": True,
                                        "text": f"공매도 비중 {rates[0]:.1f}%, 평소의 {rates[0] / base:.1f}배"})
     except toss.TossError as e:
         out["notes"].append(f"공매도 못 받음: {e}")
+    out["watch"] = any(s["strong"] for s in out["signals"])   # 화면에서 '수급 확인' 표시
     return out
 
 

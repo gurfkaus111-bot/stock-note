@@ -97,7 +97,47 @@ def stock_stats(df):
         "rsi": r1(rsi(c).iloc[-1], 1),
         "high20": r1(df["High"].iloc[-20:].max(), 4), "low20": r1(df["Low"].iloc[-20:].min(), 4),
         "spark": [r1(x, 4) for x in c.iloc[-30:]],
+        "box": box_range(df),
     }
+
+
+BOX_MIN_DAYS = 10  # 최소 이만큼(거래일) 이어져야 박스로 친다
+
+
+def _box_width(c):
+    """박스로 볼 폭(%). 평소 하루 움직임의 4배, 8~15% 사이 (조용한 종목은 좁게, 출렁이는 종목은 넓게)."""
+    daily = (c.pct_change().abs() * 100).iloc[-60:].median()
+    return float(min(15.0, max(8.0, 4 * daily))) if daily == daily else 10.0
+
+
+def _box_days(c, width):
+    """끝에서부터 거꾸로, 종가 폭이 width% 안인 가장 긴 기간(거래일)."""
+    best = None
+    for n in range(BOX_MIN_DAYS, min(len(c), 120) + 1):
+        w = c.iloc[-n:]
+        if (w.max() / w.min() - 1) * 100 <= width:
+            best = n
+        else:
+            break   # 기간을 늘리면 폭은 줄지 않으니 여기서 끝
+    return best
+
+
+def box_range(df):
+    """횡보(박스권) 찾기. 종가 기준 위·아래 가격, 며칠째인지, 오늘 돌파/이탈했는지."""
+    c = df["Close"]
+    width = _box_width(c)
+    state, n, base = "박스 안", _box_days(c, width), c
+    if not n:                       # 오늘 박스를 벗어났는지: 어제까지의 박스로 다시 본다
+        n, base = _box_days(c.iloc[:-1], width), c.iloc[:-1]
+        if not n:
+            return None
+        state = "위로 돌파" if c.iloc[-1] > base.iloc[-n:].max() else "아래로 이탈"
+    w = base.iloc[-n:]
+    top, bot = w.max(), w.min()
+    return {"state": state, "days": n, "since": w.index[0].strftime("%Y-%m-%d"),
+            "top": r1(top, 4), "bottom": r1(bot, 4), "width": r1((top / bot - 1) * 100, 1),
+            "pos": r1((c.iloc[-1] - bot) / (top - bot) * 100, 0) if top > bot else None,
+            "rule": f"종가가 {width:.0f}% 폭 안에서 {BOX_MIN_DAYS}거래일 이상 (이 종목 평소 움직임 기준)"}
 
 
 # ── 뉴스 (구글 뉴스 RSS, 무료) ─────────────────────────────

@@ -46,7 +46,7 @@
 
 ## "오늘 평가 업데이트해줘"
 1. `git pull` (최신 시세·뉴스), 집 PC면 수급도 갱신 (위 "수급 업데이트" 1~2)
-2. `data/latest.json`의 각 종목 `stats`, `news`와 `data/flows.json`의 `stocks[ticker]`를 읽는다 (필요하면 뉴스 원문 링크를 열어 확인)
+2. `data/latest.json`의 각 종목 `stats`(박스권은 `stats.box`), `news`와 `data/flows.json`의 `stocks[ticker]`(`signals`, `watch`)를 읽는다 (필요하면 뉴스 원문 링크를 열어 확인)
 3. 기준: **단기 추세매매 — 사서 2~3거래일 안에 수익 내고 파는 관점**
    - 추천: 추세·거래량·수급·재료가 같은 방향으로 받쳐 주고, 손절 기준이 가까운 경우
    - 보류: 신호가 섞였거나 확인이 더 필요한 경우 (급락 직후 반등 확인 전 등)
