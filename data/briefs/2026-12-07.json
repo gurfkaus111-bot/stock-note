@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-07",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-07T07:38+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24186.78,
+     "chg": -2.37,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7297.07,
+     "chg": -1.47,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "다우존스",
+     "value": 50760.79,
+     "chg": -0.77,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1316.66,
+     "chg": 0.02,
+     "date": "2026-12-06"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "미국 금광주 일제히 올랐다…아이티센글로벌·엘컴텍 수혜 기대",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EYnhaVXFDcjVKbTloSklGMkF0X1l3enBTT0VpaGc4MTZNZkFCMGxHUHlmMnU5VE9sMzJ0dGUzYVJlUVFHUm5YMzNIX0dfNk1RLTBYaUhPcDZFdXZMUG1CTWNWUXpTdE9MUFZjeHRMcUxEOTDSAXdBVV95cUxNUlVuWWxYTzNMOXdTRmpmd3ZSVlJyaW5tb04tV21LWmkzMDhpbWh0VS1CMTMwZ09jT1R6RGRWRDZzRXlGQW5obXdxdWVhaXVWVlJWTlFVWElOTTg4RzUzSnJPSFZGV1RlMGswakJPc1BId1NRcVBsUQ?oc=5",
+     "time": "2026-12-07T07:21+09:00"
+    },
+    {
+     "title": "잠들지 않는 뉴욕증시…美주식가격 결정에 아시아 영향력 커진다",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuWm5UM1YzbGZhMW1oakhDMHVRNHUzLWota3BMbzNvVlA4cEw1UUJMMTVONHBQLUR6SFV5UVNwM3Jxd3U5SFQxVmQ5SUFrV0hLVnM2VjlsZ0hiMnROVHZyNjFjNWtZdVk?oc=5",
+     "time": "2026-12-07T07:09+09:00"
+    },
+    {
+     "title": "[서학개미 레이더] 나스닥 23시간 거래 개막…야간 유동성은 ‘얇다’ 경고",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1SeDRkc0dfSVF0UUhINV9oaE8yWHhGN3I5WWt5YXl2LTdiLTRzRWVfbGU3QzdianBWUTlxNXUyYV8yT09zS05EVDV3?oc=5",
+     "time": "2026-12-07T07:04+09:00"
+    },
+    {
+     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 일제히 하락-[글로벌 마감 시황]",
+     "source": "한국경제TV",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tRzBGVGFnRXlKdmdNUXFBSHBCMXFPNm9kVmFYejFhYTFmOXpkNmpiZlcxQ3ZHMWs3c2ZlUFQyb3dMZ2JMR1FfUTEzbGx0OUYxck94dndaTUh3Uy1nUTduX1JER19nci13QkJvSUUxV2ktTHNpd0Jn?oc=5",
+     "time": "2026-12-07T06:55+09:00"
+    },
+    {
+     "title": "美나스닥, 하루 23시간 거래…서학개미 자금 이동 빨라지나",
+     "source": "뉴시안",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YYmF0bXhONUZfazVUNWo5SlJZdnZpdDdpb0h0VHpXOEJVSHY2TVctcGJ6Y0Rma0RYZ2k4S0JibGlaYnZ1SUxwbTZvcU82Z1VyRGRlbWotS1E5VmJ1cC1XUmtsX2xuTEViR2xkLQ?oc=5",
+     "time": "2026-12-07T06:51+09:00"
+    },
+    {
+     "title": "美 증시, 7일부터 주 5일 하루 23시간 거래…'24시간 시장' 전환 가속",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13dG9PTUJ6bnlUZTN2QWlBVUF0ZHJ4bl95eU9xLTgxLS0yRENsZzBSLXd4ZUg0YTRFRDNGbURaUnplSmpKdnZKSjlQd2NzQkppZVJQOFowLVdzblZq?oc=5",
+     "time": "2026-12-07T06:50+09:00"
+    },
+    {
+     "title": "아시아 낮 시간 열린 뉴욕 증시 23시간 거래…5944조 원 아시아 자금에 한국·홍콩 거래소 연장 압박",
+     "source": "글로벌이코노믹",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbVhfVUFVUElBZDVSdnhUWG85Vmk5SDJZZmkwU1FLM2J6TFJXUDByXzN1UVFGbWxsU2pITjlGVEhnUzJMVkp6TExITjRZVXI3MEFrYkQ0OHQ3eGY5bHJaMWw5alVuNk11SzF4aHNidlRVblRkMjFRZkxsV2tSWE5uajFB?oc=5",
+     "time": "2026-12-07T06:39+09:00"
+    },
+    {
+     "title": "오늘부터 밤낮 없어지는 美증시…증권가, '매매 편의성' 승부수",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01SGpoM3FfQTdLQXJHcDhXdlJCN2tCRHVSRjBoTlBfTkpJX2VJSTBoT2Z4TVhlZkxOVGRDVG4wTnYwTUx0c3hWYmlqNmdBaUc1b2FnbzdJSmJ5RC04cE85UNIBeEFVX3lxTFBnSzQ5TnMyYURPQVkyWkdwYUdqNEFwZklMYUlsXzFBaWJRY1ltS3F5c0J4cG5kMTlCLXB2NmlhbXowX3c1VDZqa0JGU2pRbE1zN1I2V2JCeWlTaHU3Rjh1alFGYzJ2X2JKN0JRT2k0WG51MzlFSmZHYQ?oc=5",
+     "time": "2026-12-07T06:00+09:00"
+    },
+    {
+     "title": "[미리보는 증시재료] 美 FOMC에 쏠린 눈…테슬라·스페이스X 합병 '촉각'",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVUy1ETTI4VGswTHZqU1lhQUhWWW1BQ2pyamxpQU9LcXlDWDdzcEp6dXF6WVVCbTM3bVZIYmpvZ2I4VWtteXFyM2tVYjdCNVFQSUVid3hheVF1Vjdj?oc=5",
+     "time": "2026-12-07T06:00+09:00"
+    },
+    {
+     "title": "연준 내년엔 금리 몇번 올리나…브로드컴, AI 투자심리 살릴까[이번주 美 증시는]",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vVzNmNzlPdjNscmlhTlJwbk1YU2ZITTkyREVpZjhMNm1NT3p3c2NMZ0tycDVzY2tkX2NhYUZoaThiMU4xUHhWQWNMU0o3RU1LbHVDVHJOdUxEWFRJUWNVbUR4cFJsYU9D0gFuQVVfeXFMTXVUdUhrZ1BCaGZPN2t4MzIxUUFkQktpWXF1MnhMODI3ejRFSmFoX0pCRjdwRVhBYi1vbXZGSlpvWFJtYnRlZ0pCd05paW1JMjBBSGtGRm5hM2kydFpOQVlHZ0xpTmI1RUFvZ0FlbFE?oc=5",
+     "time": "2026-12-07T05:35+09:00"
+    },
+    {
+     "title": "오늘부터 뉴욕증시 하루 23시간 거래…오전 10~11시만 휴장",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfbEx3Rk04bTlNcnBPS04zS3YwbnNkUy1GVk9GWG5COE9NdHNpTWxncE40X0IzbUhCMllRY3RLOGlSWU1TODhnYlVPQ1FOQ3lDeUY4ZGtyTnc?oc=5",
+     "time": "2026-12-07T05:31+09:00"
+    }
+   ]
+  }
+ }
+}
