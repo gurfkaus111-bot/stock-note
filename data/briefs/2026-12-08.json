@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-08",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-08T07:42+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 23826.04,
+     "chg": -1.49,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7222.54,
+     "chg": -1.02,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "다우존스",
+     "value": 50420.61,
+     "chg": -0.67,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1312.48,
+     "chg": -0.3,
+     "date": "2026-12-07"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "뉴욕증시 일제히 하락…테슬라 10.36%·엔비디아 5.72% 급락에 나스닥 휘청",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjS01mcnkxU2hSTjVFWXdUN2JKMHVBQjg1UG9lLWM1YkZtQWN3ckljWHN0Z3l0ek1DaG00ejB5NFJaVG9iRUdidTlRVXUzbmtTZnNxdFVUaDRiLXZ4bzZWbF92VXAxUQ?oc=5",
+     "time": "2026-12-08T07:28+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] 테슬라·엔비디아 급락에 일제히 하락…나스닥 1.49%↓",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14Ul9mRmgweENQcjV1bmJDZWtTOE5ZMEc2X0hrZ2VJNmRhYzcxOC1wS1JMaEtxTU0tQ3JfdnZXMXhEdDZWX1BUSmdwSjVackN1eUc2THpiR2pUd9IBWEFVX3lxTE9Sa1N1c0ZpUnZOU3lIQk1KWFMteklBeXpOa0lMc0NwUDlxN0FsaUhtcmd5dDNpNUx0TTRCa1RTdjNsWWRIbHhfX0xUOFNFY003WlRDT0dmblc?oc=5",
+     "time": "2026-12-08T07:19+09:00"
+    },
+    {
+     "title": "[증시키워드] 美 반도체 또 급락…삼전·SK하닉 약세 속 보안주로 쏠린 눈",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzam4tUTczRElrZHBBbjFxYm9xdjktVGdGODY1R3pqOWpnakk0d2Q5QWVWQTFtTFpiX28tVjV1eEo0c2hOTGtlT1ZNcWF6VEhYa1ZDVQ?oc=5",
+     "time": "2026-12-08T07:15+09:00"
+    },
+    {
+     "title": "\"미국 압승\"…SK하이닉스 ADR, 국내 주가보다 40% 비싸",
+     "source": "www.ebn.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LZG5YWWozRlB4M0dhUmMtZEUtZC1lcVNEemVfem9zMTlqRXRxSDc1T3QwTk83ZHlTWGlqZ3h1alh0ck80NzBlbHlESmh2MVhuTHZNY3pjLUVrblA3dEpoV1FScEdHY2dV?oc=5",
+     "time": "2026-12-08T07:05+09:00"
+    },
+    {
+     "title": "미국증시 하락…테슬라 10% 급락, 엔비디아·SK하이닉스 동반 약세",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9meDY5b01iQ2FvTU52aTRWOVVYeGk3dV9pMHluZlcxeDBQLXNiOF9GTDlnbkFwRmY3cGw1c2NLS0dxMEZvd09GTEI1bllncllRQTZSalVVajZvWGZmQkZNVjg0ZFZDajl4UHY0TjR5TlNDZw?oc=5",
+     "time": "2026-12-08T07:02+09:00"
+    },
+    {
+     "title": "개미는 미국으로…'빈집' 터는 외국인",
+     "source": "데일리안",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN0MtRG5SalVUMEtGVnFaYTkzU0s4T0Frb0Q5dXNHazM4U09wakp0NVE4Smo5Zk05X3YwVjRDMFJsbGF2Rmo1Y01nX093eUFPX3NCRk1WSnk4b19zZDVZM3dwbVNUX3Qya0JnYnpDa3V6SGRCeXhJYkFWOGs2MGlIdjNiQkRuVmVjMlNaRXM4Y1VfcWg5Y2pBdm50eHo0M0tEV3UwNnhEeUxqMFlkTENHWlVNQzRHbWVaUUh0VWJveE1HNjY3d1JnRG1nQzUyTUdPYVdsakFRSUVSZ0ZsbEIxY0x0eHVDeWZsdTVfTjBVZHFrY3ZkR0RueGhZN1dlQQ?oc=5",
+     "time": "2026-12-08T07:01+09:00"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아發 불안·테슬라 쇼크 속 일제히 하락 마감",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1RxT1F5eHFPQU9TR2FFTkZnVWM5Sng2Q3lmRjVaZVN6REpQV1BuVG5DY21VSTFfN1hHSVF3djE2MFNHSjJXQ1NnZkFjQkZFaDFXM1NmbnNJRy1mTERYSUE3TmxqbHA3TDNRR244YXZwYi1jU2w5Zm5xaEVFT3A0UUFHMmVuMGlXb2c3dVc5NXdGOG5iTnpkR3IzQ0k5UdIBsgFBVV95cUxOYmZhSi1vV2FWZktyQ1dXV3Ewa2JLV25yOEt2SGpLSzA4cmxDS0RJM3hDQXhuTTBlYXl5OFBLdndFcUpWLXZQZTg4QWpCcVJnVk1mNWRheGM5dnNEMVFLcUZ2TnVSN3ljWnNvZW1yZUJwMFF0NzZ3eU4xelhjTTJwZDI5TVNvWXk2UEJTVV9IbmQtTkVCRzdhNTFVTkQzSDhOeVFKUmRFT1dTNk8za3g4ZUNR?oc=5",
+     "time": "2026-12-08T06:52+09:00"
+    },
+    {
+     "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
+     "time": "2026-12-08T06:47+09:00"
+    },
+    {
+     "title": "뉴욕증시 반도체지수 이틀 새 10% 하락, S&P500 낙폭의 4배",
+     "source": "비즈중앙",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52N3FGeEJDOUVYanBpVXd3RE9QX0NuVVdWeGRlS1ptZFpxSG1uallpOWhFMVZUNzA1OVZyRXBIWmlrUHRqRUk2eU1fSThEUFpyLURJNHp0bXI5bmxkbE1fSFRHVWZ2MXFOelkxeWFfYU8?oc=5",
+     "time": "2026-12-08T06:40+09:00"
+    },
+    {
+     "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUg?oc=5",
+     "time": "2026-12-08T06:39+09:00"
+    },
+    {
+     "title": "뉴욕증시 기술주 투매 확산…국내 반도체·전력기기 수혜주도 시험대",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JcC1MV0QwR2RYYlBDSlk1M0lpT3lsMXVwTTN3X0hrSWpzVjZpUVdLT3ktNy0tMTN5YWJabURzVlhERWJCQkZ0YTBTZmp6cEphRGJaQ2VqbUt4Ql9XcWxaOTJmcG1uMV9oanc2d2JZSnpGcjDSAXdBVV95cUxQV19IWTNDQ1NWS3otY0xaQ1pyYVZscW5iYk9Pem1hajdyMW1JcVZjMDd3Yk9jUTFrRU01UkRLNWdyT0NvcVhfS1ZrNXBRX2xpd3Q5Qk5sWHBpOUJIb241Si1zMWVSVmVHa1k2WDg1bnJzNWs4MTFVdw?oc=5",
+     "time": "2026-12-08T06:39+09:00"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 협상 결렬…대형 기술주 악재에 뉴욕증시 하락",
+     "source": "www.theconnectmoney.com",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qelp2ZE01d043S3ZXaDJHQjRuVm9GN0ZMcHNmbndnNDZmT1Bfel9sbTFpUXUyY05XU0JnY0tFRUpXNmwyWUFKdnFZczIwWXRfdW44Y243c0NUZHlWTVByLQ?oc=5",
+     "time": "2026-12-08T06:22+09:00"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아·테슬라 동반 급락에 하락 마감…나스닥 1.5%↓",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nR2Z0RmlmWHJXWnJwdHBXc1dmM0VBNDJjZWRRTlU5U0QwOEEwdUpGTmNBaURTT2VlUGpFR0w4OTUwNUkyOXRnMmhDNGpQZ0JLNGRTR3laS2RUdF91?oc=5",
+     "time": "2026-12-08T06:16+09:00"
+    },
+    {
+     "title": "국채선물, 美 증시 부진에 상승…10년물 14틱↑",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpZ215RVBaendsY2V4SG5XTGgwNVpPZWtsZF9Iek1sQTJHcFlnMlRIX0hwY0h0djBzVWdXQ1BCLV9hU2pySnpDU01EREx0Z3pjY05YdVAwMUI3a0p2eTVraFNJREJDQmN2TS1IMjhhTXRzZw?oc=5",
+     "time": "2026-12-08T06:10+09:00"
+    },
+    {
+     "title": "[서울데이터랩]미국 증시, 기술주와 반도체 약세에 일제히 하락 마감",
+     "source": "서울신문",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fdU9QTF9sUzgwY2V5SGJtcG5PaDNIYVQ0MXN6VDlWRUl6R3RwaDRadzA3NzZyaHA3ckdoSHZBT1BIeFNoenZqYld4TzlpWE5hbnhrOVR1cUdfX1FUd1hGdndkOE03WWZDZGk0VVFyRTBYRTV2cElvRXFTVUJoQQ?oc=5",
+     "time": "2026-12-08T06:08+09:00"
+    }
+   ]
+  }
+ }
+}
