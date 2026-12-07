@@ -100,6 +100,108 @@
      "time": "2026-12-07T05:31+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-07T11:37+09:00",
+   "notes": [
+    "주도 업종·종목 못 받음: KeyError: 'n'"
+   ],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5241.55,
+     "chg": -5.01,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "코스닥",
+     "value": 711.39,
+     "chg": -5.92,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1315.93,
+     "chg": -0.03,
+     "date": "2026-12-07"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[장중수급포착] 이글루, 외국인 7일 연속 순매수행진... 주가 +27.79%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51SlZET0dwVWQ2UFNUT3lsQjJUemdwZWQtQXk4TUJhRzRKRGFhVV9ZcHhjVUVObUtubnVhNWlNb3V6OWgxLV9rYnhWSzNYTFFqQURqMWU1UjlSSmE5?oc=5",
+     "time": "2026-12-07T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 아이씨티케이, 외국인/기관 동시 순매수… 주가 +15.43%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RejBCWmNuWHZ6Vm10cThQbk1EWlh3QkhwbVpSWFVQQzBzN3otbEtqcjh2dnZ3MTdYdTk5RlNDSmV4Wi1VM2ltYlFkXzN0ZEJvQi1iOEhaZGEzNkZq?oc=5",
+     "time": "2026-12-07T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 한컴위드, 외국인/기관 동시 순매수… 주가 +13.56%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNcFk4RDNlR0ZpUktteldyUUNNOWdiRmJTX2hyX2tSNVZpZndLMkxfeDFnVFllOWpYdmpLSTJFV1NhbHI2VmxscFJNczh6MnFhT3ZreUpJQUdvZzB3?oc=5",
+     "time": "2026-12-07T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 다올투자증권, 외국인/기관 동시 순매수… 주가 +2.39%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zWlowTVNCYks4X05uaUxfNlNEUmg5RkNhVThXZW9nVU91bHdfOVQxZmFuR1g4SmN1RkZJaW9aQ2tJSzJmdFVuMWhySHpMSzBzQU9IX0VDWUhYbGVY?oc=5",
+     "time": "2026-12-07T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 아톤, 외국인/기관 동시 순매수… 주가 +17.28%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oNDkzQzEtZWJic3JRV1RjOGVlVzRWSGI4RzBZYkVUUkRlWEw4akViUFNFS0lFdmlQTTlPT2dGOU1hN2RId2JqcDFPTEhELVVEVmRSVkFsV2h2UWNQ?oc=5",
+     "time": "2026-12-07T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] LG씨엔에스, 외국인/기관 동시 순매수… 주가 +5.18%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92djBZWmlXZ2NoUmp6YmY5V0ZmUGNvNF91OVY1WUs1QkFLZWRsSmY0QzNkekZDWnlwMDR1cF9CZVhuSXFBUjVFNzN3SUtDNjJ0QnBQUkdjcjNWMTNx?oc=5",
+     "time": "2026-12-07T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 글로벌텍스프리, 외국인/기관 동시 순매수… 주가 +2.31%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xbkFCcXBOM19BQXJfVWJpNHl6QWtheUNlbEFtTE1lUk1mcm1EMFlHOWlnVVBWQWJWWHhDMW5TR1NkOEMtS1RlcjBoMzN5YVE0b1RIN19DcTVJejRK?oc=5",
+     "time": "2026-12-07T10:16+09:00"
+    },
+    {
+     "title": "[장중수급포착] 에이플러스에셋, 외국인/기관 동시 순매수… 주가 +1.14%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4OEFaQmFuRVdtNVY1VnowTFRQZ04xamFTT200UnNGa2xKWGdPTnRnZjdYNzJiVkFVYTFUNnpjc1JtTzJTdFJuajBTak55SEd1QWNTeFpyeUdtLTFD?oc=5",
+     "time": "2026-12-07T10:16+09:00"
+    },
+    {
+     "title": "[장중수급포착] 라온시큐어, 외국인/기관 동시 순매수… 주가 +15.55%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lSHB4NkJtaENoOHlPT19oc2pJZ0VSckJwVGRRT1FsOVE0T1lQVGItUldwOU5vc1NNQnJJTVpDZjFueWpSWDdxS01QVnZzc3FQUUN0cHUwUGx0SGM0?oc=5",
+     "time": "2026-12-07T10:16+09:00"
+    },
+    {
+     "title": "[장중수급포착] 스피어, 외국인/기관 동시 순매수… 주가 +1.63%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XcmY1bXBUQkNDTVRXS2dNM3BXb3JtdHFad1ZzSzQ4aEx3dURmbXl0STlVdm4tTnpZRnFXV1pKSFd6MnBKY1ZrN1Q5cWtOYnh3TEE1ZVItUDZvanQ2?oc=5",
+     "time": "2026-12-07T10:16+09:00"
+    },
+    {
+     "title": "'오픈AI 쇼크' 선반영 vs 변동성 우려…코스피 5300선 등락[개장시황]",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ucW5sV2VBbklUWm90M2d5a0NQamdwblI5VFJjd1pVSmM1UnUtTGpZclowYzVIZlJ2WTBMX0Jick5EclVsc1JZV1JyOHl3bV95THhRLUdaTlpWZDQ?oc=5",
+     "time": "2026-12-07T09:32+09:00"
+    },
+    {
+     "title": "코스피, 강세 출발 후 장초반 상승폭 축소…삼전닉스 강보합(종합)",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VZWNmZzdqYi03THFvWFU0M3BMdGFkTmZVYlBJWlZFczFuY3JZbGFYU0lvcTdHUGRpY2hDYjNId0dGa2RVNjVidU5kRk5VM3JhOHF0ZTVucWlsSzjSAWBBVV95cUxOOXZWSWFZOGtybTdUdTdrRDVOVzRNcnVmUWhXX0lwUWxYa1dUdng4S1BNWDB3d2ZqXzFMbnFrZ3R1ZHJiVGIwZ1RlSTZBVXNyZFVDaU5WUVdEQ21ITWpLZVo?oc=5",
+     "time": "2026-12-07T09:31+09:00"
+    }
+   ]
   }
  }
 }
