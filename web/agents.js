@@ -177,6 +177,7 @@ function cardHTML(a, i) {
       <span class="ref">${esc(NICK[i % NICK.length])} 작성 · ${esc(c.ref_date || "")} 종가 ${won(c.ref_price)}</span></h3>
     <div class="glance"><div class="one">${esc(c.one_liner || c.headline)}</div>
       ${(c.key_points || []).length ? `<ul>${c.key_points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<div class="why">${esc(c.verdict_why || "")}</div>`}</div>
+    ${holdHTML(a)}
     ${c.signal ? `<div class="sig">🔔 <b>${esc(SETUP_NAME[c.signal.setup] || c.signal.setup)}</b> 신호 (${esc(c.signal.date)} 종가 ${won(c.signal.price)}) · 과거 1년 ${esc(c.signal.past)}<div class="how">${esc(c.signal.rule)}</div></div>` : ""}
     ${(c.cautions || []).length ? `<div class="caut"><b>⚠️ 주의</b><ul>${c.cautions.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
     ${ladderHTML(c) ? `<div class="sec">가격 사다리 <small>위에서부터 높은 가격 · 오른쪽은 지금 가격과의 거리</small></div>${ladderHTML(c)}` : ""}
@@ -344,3 +345,15 @@ function scoreHTML() {
     <table>${rows}</table></div>`;
 }
 getJSON("../data/agents/score.json").then(d => { SCORE = d; st.cardsHTML = null; if (st.view) drawCards(st.view); });
+
+// ── 내 보유 (data/holdings.json, 사용자가 공개 허락) ──
+let HOLD = null;
+function holdHTML(a) {
+  const h = HOLD?.stocks?.[a.ticker], c = a.card || {};
+  if (!h) return "";
+  const cost = h.avg * h.qty, now = c.ref_price, r = now ? (now / h.avg - 1) * 100 : null;
+  const pl = now ? (now - h.avg) * h.qty : null;
+  return `<div class="hold">💼 <b>내 보유</b> 평단 ${won(h.avg)} × ${h.qty.toLocaleString("ko-KR")}주 = ${won(cost)}
+    ${now ? `<div class="how">${esc(c.ref_date || "")} 종가 ${won(now)} 기준 <b class="${cls(r)}">${pct(r)}</b> (${pl > 0 ? "+" : ""}${won(pl)}) · ${esc(h.since)}부터 보유</div>` : ""}</div>`;
+}
+getJSON("../data/holdings.json").then(d => { HOLD = d; st.cardsHTML = null; if (st.view) drawCards(st.view); });

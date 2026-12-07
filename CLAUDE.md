@@ -17,6 +17,7 @@
 |---|---|
 | `data/latest.json`, `data/briefs/`, `data/score.json`, `data/index.json`, `data/charts.json`, `data/logos/` | GitHub Actions만 |
 | `data/flows.json` (토스 수급) | 집 PC만 (`flows.py`, 토스에 등록한 IP라서) |
+| `data/holdings.json` (내 보유: 평단·수량, 사용자가 공개 허락 — 매수·매도 말하면 고침) | 집 PC 클로드코드만 |
 | `data/claude/날짜.json` (요약·평가), `data/agents/` (단타 분석 에이전트, `score.json` 채점) | 집 PC 클로드코드만 |
 
 집 PC에서는 **항상 먼저 `git pull`**, 끝나면 `data/claude/`·`data/flows.json`만 `git add` → commit → push.
