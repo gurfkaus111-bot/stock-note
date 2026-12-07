@@ -64,7 +64,7 @@ function draw(view) {
   // 종목 담당
   $("desks").innerHTML = agents.map((a, i) => {
     const done = a.log.some(x => x.step === "완료");
-    return deskHTML({ id: a.ticker, look: LOOKS[i % LOOKS.length], name: `${a.name} 담당`, sub: `${NICK[i % NICK.length]} · ${a.ticker}`, log: a.log.length ? a.log : [{ step: "대기", msg: "출근 전" }], verdict: done && a.card?.verdict });
+    return deskHTML({ id: a.ticker, look: LOOKS[i % LOOKS.length], name: `${a.name} 담당`, sub: `${NICK[i % NICK.length]} · ${a.ticker === "sector" ? "섹터 전체" : a.ticker}`, log: a.log.length ? a.log : [{ step: "대기", msg: "출근 전" }], verdict: done && a.card?.verdict });
   }).join("");
   document.querySelectorAll(".agent[data-id]").forEach(e => e.onclick = () => document.getElementById("card-" + e.dataset.id)?.scrollIntoView({ behavior: "smooth" }));
   // 단계가 바뀌면 서류가 떨어지는 효과
@@ -78,7 +78,7 @@ function draw(view) {
   }
   const doneN = agents.filter(a => a.log.some(x => x.step === "완료")).length;
   $("prog").textContent = `진행 ${doneN}/${agents.length}`;
-  $("sign").textContent = `오늘의 분석 · ${agents.map(a => a.name).join(" · ")}`;
+  $("sign").textContent = view.team ? `${view.team} · ${agents.length}명` : `오늘의 분석 · ${agents.map(a => a.name).join(" · ")}`;
   drawFeed(view);
   drawCards(view);
 }
@@ -145,6 +145,26 @@ function setupsHTML(c) {
       <div class="sv"><b class="up">익절 ${esc(x.tgt)}</b> · <b class="dn">손절 ${esc(x.stop)}</b> · 평균 <b class="${cls(x.avg)}">${pct(x.avg)}</b>${x.n < 5 ? ' · <span class="few">표본 적음</span>' : ""}</div>
       ${x.note ? `<div class="snote">${esc(x.note)}</div>` : ""}</div>`).join("")}</div>`;
 }
+// 섹터 담당 카드: 재료 → 대장·후발 → 일정 → 시나리오 → 단타 vs 보유
+function sectorHTML(a, i) {
+  const c = a.card;
+  const li = xs => (xs || []).map(x => `<li>${esc(x)}</li>`).join("");
+  const drv = (c.drivers || []).map(d => `<div class="drv"><div class="dh"><b>${esc(d.title)}</b><span class="tag ${d.kind === "앞으로" ? "fut" : ""}">${esc(d.kind || "")}</span><span class="tag">${esc(d.sure || "")}</span><span class="dd">${esc(d.date || "")}</span></div><div class="dt">${esc(d.text)}</div></div>`).join("");
+  const rank = (c.ranking || []).map(r => `<tr><td><b>${esc(r.name)}</b></td><td><span class="role">${esc(r.role)}</span></td><td class="num ${cls(r.chg20)}">${pct(r.chg20)}</td><td>${esc(r.flow || "")}</td></tr><tr class="sub"><td colspan="4">${esc(r.why || "")}</td></tr>`).join("");
+  const cal = (c.calendar || []).map(x => `<tr><td class="num">${esc(x.date)}</td><td>${esc(x.event)}</td></tr>`).join("");
+  const sc = (c.scenarios || []).map(x => `<div class="box"><b>${esc(x.name)}</b>${esc(x.cond)} → ${esc(x.what)}${x.watch ? `<div class="how">👀 ${esc(x.watch)}</div>` : ""}</div>`).join("");
+  return `<div class="card sector" id="card-sector">
+    <h3>${sprite(LOOKS[i % LOOKS.length]).replace('class="man"', 'width="22" height="24"')} ${i + 1}. ${esc(a.name)} <span class="verdict v-wait">섹터</span><span class="ref">${esc(NICK[i % NICK.length])} 작성</span></h3>
+    <div class="glance"><div class="one">${esc(c.one_liner || c.headline)}</div><ul>${li(c.key_points)}</ul></div>
+    ${drv ? `<div class="sec">왜 움직이나 (재료)</div><div class="drvs">${drv}</div>` : ""}
+    ${rank ? `<div class="sec">누가 대장이고 누가 따라가나 <small>최근 20일 등락</small></div><table>${rank}</table>` : ""}
+    ${c.flows ? `<div class="sec">섹터 수급</div><div class="why">${esc(c.flows)}</div>` : ""}
+    ${c.short_vs_hold ? `<div class="sec">며칠 단타 vs 한두 달 보유</div><div class="box">${esc(c.short_vs_hold)}</div>` : ""}
+    <details><summary>시나리오 (${(c.scenarios || []).length})</summary>${sc}</details>
+    ${cal ? `<details><summary>앞으로 일정 (${(c.calendar || []).length})</summary><table>${cal}</table></details>` : ""}
+    <details><summary>위험</summary><ul class="chg">${li(c.risks)}</ul></details>
+  </div>`;
+}
 function cardHTML(a, i) {
   const c = a.card, p = c.plan || {};
   const chks = c.checklist || [], met = chks.filter(x => x.met === true).length;
@@ -190,11 +210,13 @@ function drawCards(view) {
         <li><b class="v-no">계획 폐기</b> 메모에 정한 손절선·박스가 깨짐</li></ul></details>
       <div class="srows">${done.map(([a, i]) => {
         const c = a.card, ch = c.checklist || [];
+        if (a.ticker === "sector") return `<a class="srow sec-row" href="#card-sector"><span class="sn">${i + 1}. ${esc(a.name)}</span><span class="verdict v-wait">섹터</span>
+          <span class="so">${esc(c.one_liner || c.headline)}</span><span class="sm">대장·재료·일정 보기 ›</span></a>`;
         return `<a class="srow" href="#card-${esc(a.ticker)}"><span class="sn">${i + 1}. ${esc(a.name)}</span><span class="verdict ${verdictClass(c.verdict)}">${esc(c.verdict)}</span>
           <span class="so">${esc(c.one_liner || c.headline)}</span><span class="sm">${won(c.ref_price)} · 점검 ${ch.filter(x => x.met === true).length}/${ch.length}</span></a>`;
       }).join("")}</div></div>`;
   }
-  const html = done.map(([a, i]) => cardHTML(a, i)).join("");
+  const html = done.map(([a, i]) => a.ticker === "sector" ? sectorHTML(a, i) : cardHTML(a, i)).join("");
   if (s + html === st.cardsHTML) return;          // 바뀐 게 없으면 그대로 (펼친 칸·스크롤 유지)
   const opened = new Set([...document.querySelectorAll("#cards details[open]")].map(d => d.dataset.k));
   st.cardsHTML = s + html;
@@ -225,7 +247,7 @@ async function refresh() {
   $("mode").textContent = live ? "실시간" : "끝남";
   $("mode").className = "chip mode " + (live ? "live" : "");
   $("replay").style.display = live ? "none" : "";
-  draw({ boss: d.info.boss.log, agents: d.agents, order: d.info.tickers, summary: d.info.summary });
+  draw({ boss: d.info.boss.log, agents: d.agents, order: d.info.tickers, summary: d.info.summary, team: d.info.team });
   clearTimeout(st.timer);
   if (live) st.timer = setTimeout(refresh, 2000);
 }
@@ -239,7 +261,7 @@ async function replay() {
   const d = st.data;
   const events = [...d.info.boss.log.map(x => ({ ...x, who: "boss" })), ...Object.values(d.agents).flatMap(a => a.log.map(x => ({ ...x, who: a.ticker })))]
     .sort((a, b) => a.t.localeCompare(b.t));
-  const view = { boss: [], summary: null, order: d.info.tickers, agents: Object.fromEntries(Object.values(d.agents).map(a => [a.ticker, { ...a, log: [] }])) };
+  const view = { boss: [], summary: null, order: d.info.tickers, team: d.info.team, agents: Object.fromEntries(Object.values(d.agents).map(a => [a.ticker, { ...a, log: [] }])) };
   for (const e of events) {
     if (e.who === "boss") view.boss.push(e); else view.agents[e.who].log.push(e);
     if (e.who === "boss" && e.step === "완료") view.summary = d.info.summary;
@@ -267,7 +289,7 @@ async function drawTape(tickers) {
   }
   const want = new URLSearchParams(location.search).get("run");
   st.run = runs.find(r => r.run === want)?.run || runs[0].run;
-  const label = r => `${r.run.slice(4, 6)}/${r.run.slice(6, 8)} ${r.run.slice(9, 11)}:${r.run.slice(11, 13)} · ${r.names.length > 2 ? `${r.names[0]} 외 ${r.names.length - 1}종목` : r.names.join(", ")}`;
+  const label = r => `${r.run.slice(4, 6)}/${r.run.slice(6, 8)} ${r.run.slice(9, 11)}:${r.run.slice(11, 13)} · ${r.team ? `${r.team} (${r.names.length}명)` : r.names.length > 2 ? `${r.names[0]} 외 ${r.names.length - 1}종목` : r.names.join(", ")}`;
   $("run-pick").innerHTML = runs.map(r => `<option value="${esc(r.run)}" ${r.run === st.run ? "selected" : ""}>${esc(label(r))}</option>`).join("");
   $("run-pick").onchange = e => {
     st.run = e.target.value; st.lastStep = {}; st.seen = new Set(); st.cardsHTML = null;

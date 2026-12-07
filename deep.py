@@ -306,7 +306,8 @@ def deep(code):
                    for d, r in df.iloc[-20:].iterrows()],
         "계산법": "금액 = 순매수 주식 수 × 그날 (고가+저가+종가)/3. 성적은 '3일 안에' 기준: 신호날 종가(≈애프터마켓)에 사서 다음 3거래일 동안 최고·최저, 익절선(+1.5×ATR)과 손절선(−1×ATR) 중 먼저 닿은 쪽(같은 날 둘 다면 손절), 안 닿으면 3일째 종가. 시가진입 = 다음날 시가(≈프리마켓·시초가)에 산 경우. 순매수 기준이라 실제 매수·매도 총량과 펀드별 평단은 알 수 없음. 표본이 적으면 통계는 참고만.",
     })
-    best = max(MAIN, key=lambda k: out["통계"][k]["당일상관"] if out["통계"][k]["당일상관"] == out["통계"][k]["당일상관"] else -9)
+    corr = lambda k: out["통계"][k]["당일상관"]
+    best = max(MAIN, key=lambda k: corr(k) if isinstance(corr(k), (int, float)) and corr(k) == corr(k) else -9)
     out["주인공후보"] = best
     out["진입법성적"] = setups(df, best)
     try:

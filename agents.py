@@ -3,6 +3,7 @@
 단타 분석 에이전트 진행 기록 (집 PC 전용). 작업실 애니메이션 화면이 이 기록을 읽어 그린다.
 
   python agents.py start 126340 010170          새 분석 시작 → 분석 번호(run) 출력
+  python agents.py start --team 보안TFT팀 053800 150900 sector   팀 이름 + 섹터 담당(sector)까지
   python agents.py log <run> <종목|boss> <단계> "<한 줄>"   진행 한 줄 남기기
   python agents.py card <run> <종목> <카드.json 경로>        결과 카드 넣기 (형식 검사)
   python agents.py finish <run> "<반장 정리 한 줄>"         끝내기
@@ -21,6 +22,7 @@ AG = DATA / "agents"
 STEPS = ["대기", "자료", "뉴스", "공시", "수급", "평단", "가격대", "정리", "완료", "오류"]
 CARD_KEYS = ["one_liner", "key_points", "ladder", "headline", "verdict", "main_player", "relations", "avg_costs", "news_summary",
              "levels", "plan", "checklist", "risks"]
+SECTOR_KEYS = ["one_liner", "key_points", "headline", "drivers", "ranking", "flows", "risks", "scenarios"]
 CHARACTERS = ["🦊", "🐻", "🐼", "🐯", "🐰", "🐨", "🐸", "🦁", "🐶", "🐱"]
 
 
@@ -28,22 +30,27 @@ def ts():
     return now().isoformat(timespec="seconds")
 
 
-def _name(code):
+def _name(code, team=None):
+    if code == "sector":
+        return f"{(team or '').replace('TFT팀', '').replace('팀', '') or '섹터'} 섹터"
     w = next((x for x in universe() if x["ticker"] == code), None)
     deep = load(DATA / "deep" / f"{code}.json", {}) or {}
     return (w or {}).get("name") or deep.get("name") or code
 
 
 def start(codes):
+    team = None
+    if codes and codes[0] == "--team":
+        team, codes = codes[1], codes[2:]
     run = now().strftime("%Y%m%d-%H%M")
     d = AG / run
-    save(d / "run.json", {"run": run, "started": ts(), "finished": None, "tickers": codes,
+    save(d / "run.json", {"run": run, "team": team, "started": ts(), "finished": None, "tickers": codes,
                           "boss": {"log": [{"t": ts(), "step": "자료", "msg": f"{len(codes)}종목 분석 시작"}]}, "summary": None})
     for i, c in enumerate(codes):
-        save(d / f"{c}.json", {"ticker": c, "name": _name(c), "agent": f"{CHARACTERS[i % len(CHARACTERS)]} {i + 1}번",
+        save(d / f"{c}.json", {"ticker": c, "name": _name(c, team), "agent": f"{CHARACTERS[i % len(CHARACTERS)]} {i + 1}번",
                                "step": "대기", "log": [{"t": ts(), "step": "대기", "msg": "배정 받음"}], "card": None})
     idx = load(AG / "index.json", {"runs": []}) or {"runs": []}
-    idx["runs"] = [r for r in idx["runs"] if r["run"] != run] + [{"run": run, "tickers": codes, "names": [_name(c) for c in codes]}]
+    idx["runs"] = [r for r in idx["runs"] if r["run"] != run] + [{"run": run, "team": team, "tickers": codes, "names": [_name(c, team) for c in codes]}]
     save(AG / "index.json", idx)
     print(run)
 
@@ -65,7 +72,7 @@ def log(run, who, step, msg):
 
 def card(run, code, path):
     c = json.loads(open(path, encoding="utf-8").read())
-    miss = [k for k in CARD_KEYS if k not in c]
+    miss = [k for k in (SECTOR_KEYS if code == "sector" else CARD_KEYS) if k not in c]
     if miss:
         sys.exit(f"카드에 빠진 칸: {miss}")
     p = AG / run / f"{code}.json"
