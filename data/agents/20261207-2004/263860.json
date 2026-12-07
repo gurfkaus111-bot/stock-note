@@ -313,6 +313,7 @@
   ],
   "changes": null,
   "ref_date": "2026-12-07",
-  "ref_price": 70700
+  "ref_price": 70700,
+  "agent_verdict": "대기"
  }
 }

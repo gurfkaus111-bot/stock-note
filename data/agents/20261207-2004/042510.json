@@ -276,7 +276,7 @@
     "stop": "3/6",
     "avg": 3.2,
     "today": true,
-    "pick": true,
+    "pick": false,
     "note": "오늘 켜짐. 다음날 상승 5/6이지만 익절·손절 반반"
    }
   ],
@@ -314,6 +314,7 @@
   ],
   "changes": null,
   "ref_date": "2026-12-07",
-  "ref_price": 24950
+  "ref_price": 24950,
+  "agent_verdict": "관망"
  }
 }

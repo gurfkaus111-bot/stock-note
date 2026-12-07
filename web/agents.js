@@ -177,6 +177,8 @@ function cardHTML(a, i) {
       <span class="ref">${esc(NICK[i % NICK.length])} 작성 · ${esc(c.ref_date || "")} 종가 ${won(c.ref_price)}</span></h3>
     <div class="glance"><div class="one">${esc(c.one_liner || c.headline)}</div>
       ${(c.key_points || []).length ? `<ul>${c.key_points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<div class="why">${esc(c.verdict_why || "")}</div>`}</div>
+    ${c.signal ? `<div class="sig">🔔 <b>${esc(SETUP_NAME[c.signal.setup] || c.signal.setup)}</b> 신호 (${esc(c.signal.date)} 종가 ${won(c.signal.price)}) · 과거 1년 ${esc(c.signal.past)}<div class="how">${esc(c.signal.rule)}</div></div>` : ""}
+    ${(c.cautions || []).length ? `<div class="caut"><b>⚠️ 주의</b><ul>${c.cautions.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
     ${ladderHTML(c) ? `<div class="sec">가격 사다리 <small>위에서부터 높은 가격 · 오른쪽은 지금 가격과의 거리</small></div>${ladderHTML(c)}` : ""}
     ${setupsHTML(c)}
     <div class="sec">오늘 점검 <small>${met}/${chks.length} 충족</small></div>${chk || "—"}
@@ -204,9 +206,10 @@ function drawCards(view) {
     s = `<div class="card sum"><h3>${sprite(BOSS_LOOK).replace('class="man"', 'width="22" height="24"')} 반장 정리 <span class="ref">누르면 그 종목 카드로</span></h3>
       ${view.summary ? `<div class="total">${esc(view.summary)}</div>` : ""}
       <details class="legend"><summary>판정 뜻</summary><ul>
-        <li><b class="v-go">진입 조건 충족</b> 오늘 신호가 켜짐 → 장 마감 뒤(애프터)나 다음날 시가가 자리</li>
-        <li><b class="v-wait">대기</b> 이 종목에 통한 진입법이 있고, 정해 둔 조건이 오기를 기다림</li>
-        <li><b class="v-no">관망</b> 통한 진입법이 없거나 큰손이 계속 팔아서, 계획 없이 흐름만 지켜봄</li>
+        <li><b class="v-go">진입 조건 충족</b> 1년간 통한 진입법의 신호가 오늘 켜짐 → 다음날 프리·시초가(또는 장중 눌림) 기준. 성적표로 채점</li>
+        <li><b class="v-wait">대기</b> 통한 진입법이 있는데 오늘은 신호가 안 켜짐</li>
+        <li><b class="v-no">관망</b> 1년 성적으로 통한 진입법이 없음</li>
+        <li>판정은 신호대로 기계적으로 정해요. 에이전트의 걱정은 카드의 ⚠️ 주의 칸에 있어요</li>
         <li><b class="v-no">계획 폐기</b> 메모에 정한 손절선·박스가 깨짐</li></ul></details>
       <div class="srows">${done.map(([a, i]) => {
         const c = a.card, ch = c.checklist || [];
@@ -220,7 +223,7 @@ function drawCards(view) {
   if (s + html === st.cardsHTML) return;          // 바뀐 게 없으면 그대로 (펼친 칸·스크롤 유지)
   const opened = new Set([...document.querySelectorAll("#cards details[open]")].map(d => d.dataset.k));
   st.cardsHTML = s + html;
-  $("summary").innerHTML = s;
+  $("summary").innerHTML = scoreHTML() + s;
   $("cards").innerHTML = html;
   document.querySelectorAll("#cards .card").forEach(card => card.querySelectorAll("details").forEach((d, j) => {
     d.dataset.k = card.id + ":" + j;
@@ -326,3 +329,18 @@ function setupUI() {
   addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 }
+
+// ── 신호 성적표 (data/agents/score.json, score_signals.py 가 만듦) ──
+let SCORE = null;
+const ST_CLS = { 익절: "up", 손절: "dn", 시간: "", 진행중: "" };
+function scoreHTML() {
+  if (!SCORE || !(SCORE.signals || []).length) return "";
+  const m = SCORE.summary || {};
+  const rows = SCORE.signals.slice(0, 12).map(x => `<tr><td class="num">${esc(x.date.slice(5))}</td><td><b>${esc(x.name)}</b><div class="sub2">${esc(SETUP_NAME[x.setup] || x.setup)}</div></td>
+    <td><span class="st ${ST_CLS[x.status] || ""}">${esc(x.status)}</span></td><td class="num ${cls(x["ret%"])}">${x["ret%"] == null ? "—" : pct(x["ret%"])}</td></tr>
+    ${x.cause ? `<tr class="sub"><td colspan="4">🔍 원인: ${esc(x.cause.text)}</td></tr>` : ""}`).join("");
+  return `<div class="card score"><h3>📊 신호 성적표 <span class="ref">다음날 시가에 샀다고 보고 3일 채점 · ${esc(SCORE.updated || "")}</span></h3>
+    <div class="total">신호 ${m.신호 || 0}번 · 끝남 ${m.끝남 || 0} → <b class="up">익절 ${m.익절 || 0}</b> · <b class="dn">손절 ${m.손절 || 0}</b> · 시간 ${m.시간 || 0}${m["평균%"] != null ? ` · 평균 <b class="${cls(m["평균%"])}">${pct(m["평균%"])}</b>` : ""}</div>
+    <table>${rows}</table></div>`;
+}
+getJSON("../data/agents/score.json").then(d => { SCORE = d; st.cardsHTML = null; if (st.view) drawCards(st.view); });

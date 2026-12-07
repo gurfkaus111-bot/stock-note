@@ -17,7 +17,7 @@
 |---|---|
 | `data/latest.json`, `data/briefs/`, `data/score.json`, `data/index.json`, `data/charts.json`, `data/logos/` | GitHub Actions만 |
 | `data/flows.json` (토스 수급) | 집 PC만 (`flows.py`, 토스에 등록한 IP라서) |
-| `data/claude/날짜.json` (요약·평가), `data/agents/` (단타 분석 에이전트) | 집 PC 클로드코드만 |
+| `data/claude/날짜.json` (요약·평가), `data/agents/` (단타 분석 에이전트, `score.json` 채점) | 집 PC 클로드코드만 |
 
 집 PC에서는 **항상 먼저 `git pull`**, 끝나면 `data/claude/`·`data/flows.json`만 `git add` → commit → push.
 집 PC에서 `collect.py`를 돌렸다면 그 결과는 올리지 말고 `git checkout -- data/latest.json data/briefs data/score.json data/index.json data/charts.json`로 되돌린다.
@@ -66,6 +66,15 @@
 5. `git add data/claude data/flows.json` → commit → push. 채점(`score.json`)은 다음 클라우드 수집 때 자동 갱신된다
 6. 사용자에게 결과를 짧게 알려준다 (추천·비추천 종목과 이유 한 줄씩, 투자 권유 아님)
 
+## "오늘치 실행해줘" (퇴근 뒤 하루치 전부)
+1. `git pull` → 수급 업데이트 → 오늘 평가 (위 두 절차)
+2. 기존 단타팀 재분석 (`agents.py start --team 단타팀 …` 아래 절차), 사용자가 새 팀을 말하면 **추가로** 같이 (예: 보안TFT팀 = 안랩(대장)·파수AI·지니언스·라온시큐어·샌즈랩 + 섹터 담당 `sector`, `prompts/sector-analyst.md`)
+3. **채점**: `score_signals.py` → 끝난 신호 중 손절·마이너스 마감이 나오면 반장이 **원인 분석**:
+   그 종목 deep·뉴스·수급(그날 누가 팔았나, 시장 전체, 갭, 재료 소멸, 에이전트 cautions가 맞았나)을 보고
+   `score_signals.py note <id> "원인 한두 문장"`. 같은 원인이 반복되면 진입법·규칙 수정을 사용자에게 제안
+4. `git add data/agents data/claude data/flows.json` → commit → push
+5. 보고: 판정·주인공·들어갈 조건·볼 것 (사용자가 보유하지 않은 종목은 손절가 생략), 성적표 요약
+
 ## "OO, OO 단타 분석해줘" (에이전트 분업 — 사용자가 말한 국내 종목만)
 1. `git pull`. 종목 이름 → 코드는 `data/latest.json`이나 `sectors.py`에서 찾는다 (없으면 사용자에게 확인)
 2. 작업실 화면: 집 미리보기 서버가 꺼져 있으면 켜고(`python -m http.server 8502`, 백그라운드) http://localhost:8502/web/agents.html 를 알려 준다
@@ -73,6 +82,7 @@
 4. `deep.py 코드…` (토스 기관별 1년(250거래일)·공매도·시세·뉴스·공시 → `data/deep/코드.json`). 실패한 종목은 이유를 알려 주고 뺀다
 5. 종목마다 에이전트를 **동시에** 띄운다 (Agent 도구, 한 메시지에 여러 개, general-purpose):
    프롬프트 = "`prompts/danta-analyst.md`를 읽고 그대로 해. RUN=…, CODE=…, 종목=…"
+   - 판정은 `agents.py card`가 신호대로 기계적으로 정한다 (통한 진입법의 오늘신호 → 진입 조건 충족). 에이전트 의견은 agent_verdict·cautions
 6. 다 끝나면 카드들을 읽고 확인(숫자가 deep 파일과 맞는지) → `agents.py finish RUN "총평 한 줄 (40자 안팎, 종목별 내용은 화면이 카드에서 자동으로 번호 목록을 만든다)"`
 7. `git add data/agents` → commit → push (휴대폰 다시보기용). `data/deep/`, `notes/`는 올리지 않는다 (.gitignore)
 8. 사용자에게 종목별 판정·주된 주체·핵심 조건을 짧게 (투자 권유 아님)

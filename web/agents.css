@@ -225,3 +225,12 @@ body{touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-t
 .tag.fut{background:#e7f8ef;color:var(--ok)}
 .role{font-size:12px;font-weight:800;color:#c25e00}
 .srow.sec-row{background:#f5f9ff}
+/* 신호·주의·성적표 */
+.sig{margin-top:10px;background:#fff0f1;border:2px solid #ffc7cc;border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.6}
+.sig .how{font-size:12.5px;color:var(--sub)}
+.caut{margin-top:8px;background:#fffbea;border:1px solid #ffe08a;border-radius:12px;padding:8px 12px;font-size:13px}
+.caut ul{margin:4px 0 0;padding-left:18px;color:var(--sub);line-height:1.6}
+.card.score{border-color:#c9d6e8;background:#fbfcff;margin-bottom:12px}
+.card.score .st{font-size:12px;font-weight:800;padding:2px 7px;border-radius:6px;background:#eef0f3}
+.card.score .st.up{background:#fff0f1}.card.score .st.dn{background:#ebf3fe}
+.card.score .sub2{font-size:11.5px;color:var(--muted)}
