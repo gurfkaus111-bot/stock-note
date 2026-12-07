@@ -202,6 +202,339 @@
      "time": "2026-12-07T09:31+09:00"
     }
    ]
+  },
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-07T19:10+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5217.99,
+     "chg": -0.45,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "코스닥",
+     "value": 705.98,
+     "chg": -0.76,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1311.64,
+     "chg": -0.36,
+     "date": "2026-12-07"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[인도 특징주] '황제주' 보쉬, 사상 최고가 또 갈아치웠다…올해만 주가 두 배 '껑충'",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xaThpdl9XalA0blBvUDF3YmtQZV8zTzVxWW5DOFRxWGJ5Rm8xdmZLWGVqTVNMT1NRNW9haUt0UFRWT2tXN3NGUFdzWlBUdHdiT0hLeEp4TFVaUk5E?oc=5",
+     "time": "2026-12-07T18:55+09:00"
+    },
+    {
+     "title": "[특징주] 애드바이오텍, 중앙아시아 K뷰티 유통 확대 기대감에 강세",
+     "source": "바이오타임즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmZFYwa1R3emVHMTZkU1NLckV1ZU1ySExJaTI3WlBXcFJWWDAyZDAteF91cWlOaTltc3ZyOXVvVGFyQ1llVmlnUnBSZjJybk9XMWN0b2pvN0o0czhHb093eElnenhlOE82Tml4VQ?oc=5",
+     "time": "2026-12-07T18:37+09:00"
+    },
+    {
+     "title": "AI 수익성 우려·외인·기관 동반 매도에 코스피 약보합 마감",
+     "source": "프리진경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zOVV0eDk0YU83dGlBcThUNUVrMjgwd0pnaHlINzRjM0hDM0pxdy1qUzZvRkdnZDVlUzJKMGc1Um1nUWxlSll2UVJHMWFaOXJnZy1MdEExdDdqY0hqajdKbGozMGdseElQTHF0Zg?oc=5",
+     "time": "2026-12-07T18:03+09:00"
+    },
+    {
+     "title": "[특징주] 이수앱지스, 200억 유증에 애프터마켓 9%↑",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OTGczalFvZ0R2VnR4SGQ1bHYySG5iUFRfcDRYYy1ucDRZaHd4RmJOcV9mTUwyUThkRnpjekVzYnJXdEFIVE5zOXhac29ibHZGRklESzZIWktOYXot?oc=5",
+     "time": "2026-12-07T17:59+09:00"
+    },
+    {
+     "title": "[인도 특징주] 파라그 밀크, 5주간 69% 급등...사상 최고치 경신 눈앞",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84cWpyVm5xdGxyUmJQekJEcHJwNWxfMXdPR1BGVEpJM3ZMc3BGUTF0NVNQVjN5OUlpcGE4ZXZHZ0Z5aGcydE43c0E4VklJRkhGZEZxZU9MVEJ6ejZx?oc=5",
+     "time": "2026-12-07T17:41+09:00"
+    },
+    {
+     "title": "코스피, 장중 5340선 돌파 후 하락…5223.94 마감",
+     "source": "애드뉴스인천",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByLUtHc09SNDJOTjlncG93Y1JIVzcxaElSNVAzRUZ5dnZjaHBTMkJGb0FHdmJRVFlQMUtfZUctajZ1RVhjb0ZaRklSZjhaNEoxWkJSV1RUcURDdF93V1ROeTMxbnFIVEgwOFRz?oc=5",
+     "time": "2026-12-07T17:31+09:00"
+    },
+    {
+     "title": "[1207마감체크] 코스피, 외인·기관·개인 모두 매도... 5220선 약보합 마감",
+     "source": "인포스탁데일리",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xSERkcWxKS2pNWlJYOU5yeVNUa2FETm1nMVpEZ3d6RTk4ZjNja05wWjgzdFBobUdIRWk2bkkwUFNKY2RiWkl2dkRCOW1kOXdGeTNvZlkyY1VsUnpCY0p3RVA4T0NxU1cxaHJMWDFONWlIUDdLaVE?oc=5",
+     "time": "2026-12-07T17:26+09:00"
+    },
+    {
+     "title": "코스피, 장 초반 반등분 반납…0.34% 내린 5223.94 마감",
+     "source": "www.theconnectmoney.com",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EaWRFZmtpam01SnN5a0o2cnB4QkxuV2FBcWJJT2V6N255REo5UDFGaWhxNjdWdHRlbjRaT3ZXNVVwZ1JLTXpkb0YxeDQ4aFc1ZmNGMWl4cVI4OU0wdV9ZQw?oc=5",
+     "time": "2026-12-07T17:22+09:00"
+    },
+    {
+     "title": "코스피, 외인·기관 순매도에 5220선 하락 마감",
+     "source": "한국금융경제신문",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QdkRNWEJwN2RhaFZKVklVT2NCa2V6blYwVzllWC1ON0dsZHZjME9jYzRqZnlUS1VLb0hfRDUtWmRyazBITnN0R0hzSm9HQ3hOdjk4SU1FblgxR0hoTFVLMjFkRlJPY2tMOFk3btIBcEFVX3lxTFA5Q3oybmducXZ6bDNUWURFQmFNUGY1QUcydXE2dDlwWGVkNlpERkhPbmtod3k3V0lMNDVoZ1l4NE5lcWFmQldsSFBIWTdVa0ZwMHE1dXBPLTI4X0dTc0o1anJiOTh2Rm52NXh2WE1uY2k?oc=5",
+     "time": "2026-12-07T17:06+09:00"
+    },
+    {
+     "title": "[증시분석] 코스피 5,200대 하락 마감…장 초반 1.9% 상승분 반납",
+     "source": "강릉뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RY3YzU21rLWtsWUF3NmtjX3ZmZHpLTU5ka2xmV2dxenZMWlVqTk9RR294OG03UEh4YzNqc29tbThLM2xHd0o3dW1aRHdLYTlsTlpRRnhIbkR5UGJMNGpIa2gyZEUtUmJXc3dSbkxqaw?oc=5",
+     "time": "2026-12-07T16:58+09:00"
+    },
+    {
+     "title": "코스피, 등락 끝 0.34% 하락 마감…5,223.94 기록",
+     "source": "파이낸스투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1STWtWTjRnYUJleFREQW8tN3F5a2xOSjg4Q25Wcm9Pa204X0VPZ0lnUjgwMEl6LXZpUHRaT1lxZkRwMzBWTzlScmhURk9wUU9oTVlvZDBEcUtiWG5DT3NkZURGV2VtX3dBeXViUg?oc=5",
+     "time": "2026-12-07T16:53+09:00"
+    },
+    {
+     "title": "[KDF 시황] 코스피, 등락 끝 0.34% 내린 5223.94 마감… 기타법인 순매수가 하방 지지",
+     "source": "한국면세뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvWUtyRHMzS0hIYTNzS3BuMm5EZkwwcWRiY1NzbndLMmZXa04xdTA5MTZFb0dIQmpYbUJUYkt4Vmlqc2xhM1NvVm9vekhnOWpWbEE2VUd2X2dkamFvU052X2I4a0otNWMwbHc?oc=5",
+     "time": "2026-12-07T16:53+09:00"
+    },
+    {
+     "title": "코스피, 5,220선 마감…코스닥 지수도 하락",
+     "source": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DQ0drN085VGJ0dDBlbFhpR1k2ek9SaWd2Wlp4R0tVQzhheTgyNXB2OXZfNE9lVHpUanU3bmcya2pXWEtGaGxTM1NLSUdvMjhYbHB2QXhpMlI1QmJOeG10UzluNkJ6NU0?oc=5",
+     "time": "2026-12-07T16:50+09:00"
+    },
+    {
+     "title": "코스피, 외국인·기관 동반 매도에 5223.94 마감…코스닥도 0.58% 하락",
+     "source": "우리경제신문",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tREM1dlRianJJRlp5OEVmYW5lQV9wS0RlTmxUWGtkWFVFLXoyTVJodkgxeUhUTDBfMTNCbER0VHp6QXF0VmNrS0FkaFIwWF8zZFdUeDIxZ00?oc=5",
+     "time": "2026-12-07T16:49+09:00"
+    },
+    {
+     "title": "[ETF 특징주] 'AI 암호 위협' 공포 속 비트코인 펀드 3년 상승분 증발",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52a0FBLTVlc3BteGpRR2pSVktHWUs0VDdqZklVUFZhRkhjbWtySkphaGhtaXVVSnRxcUh1NzdDdlZqd2lwaWlSVDFIbDdXdHVPVnNHZllRREo0UC05?oc=5",
+     "time": "2026-12-07T16:47+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "소프트웨어 개발 및 공급업",
+     "chg": 18.48,
+     "amt": 24160,
+     "top": [
+      "지니언스",
+      "엑스게이트",
+      "한국정보인증"
+     ]
+    },
+    {
+     "name": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
+     "chg": 8.96,
+     "amt": 11140,
+     "top": [
+      "LG씨엔에스",
+      "삼성에스디에스",
+      "에스피소프트"
+     ]
+    },
+    {
+     "name": "전기 통신업",
+     "chg": 5.71,
+     "amt": 1747,
+     "top": [
+      "SK텔레콤",
+      "한국정보통신",
+      "KT"
+     ]
+    },
+    {
+     "name": "절연선 및 케이블 제조업",
+     "chg": 3.61,
+     "amt": 2180,
+     "top": [
+      "대한광통신",
+      "대원전선",
+      "대한전선"
+     ]
+    },
+    {
+     "name": "기타 금융업",
+     "chg": 1.74,
+     "amt": 12429,
+     "top": [
+      "SK스퀘어",
+      "SK",
+      "GS"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "자연과학 및 공학 연구개발업",
+     "chg": -4.17,
+     "amt": 1854,
+     "top": [
+      "알테오젠",
+      "올릭스",
+      "디앤디파마텍"
+     ]
+    },
+    {
+     "name": "특수 목적용 기계 제조업",
+     "chg": -3.03,
+     "amt": 9184,
+     "top": [
+      "주성엔지니어링",
+      "레인보우로보틱스",
+      "한미반도체"
+     ]
+    },
+    {
+     "name": "일차전지 및 이차전지 제조업",
+     "chg": -2.4,
+     "amt": 3337,
+     "top": [
+      "삼성SDI",
+      "LG에너지솔루션",
+      "포스코퓨처엠"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 29.96,
+     "amt": 3742,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "엑스게이트",
+     "code": "356680",
+     "chg": 4.57,
+     "amt": 3715,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 9.03,
+     "amt": 3165,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "한국정보인증",
+     "code": "053300",
+     "chg": 29.93,
+     "amt": 2847,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 13.58,
+     "amt": 2494,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 25.42,
+     "amt": 2325,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "아톤",
+     "code": "158430",
+     "chg": 29.46,
+     "amt": 2265,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "에스피소프트",
+     "code": "443670",
+     "chg": 23.67,
+     "amt": 1293,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "아이씨티케이",
+     "code": "456010",
+     "chg": 15.88,
+     "amt": 1272,
+     "industry": "반도체 제조업"
+    },
+    {
+     "name": "SK",
+     "code": "034730",
+     "chg": 5.6,
+     "amt": 1237,
+     "industry": "기타 금융업"
+    }
+   ],
+   "hot": [
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 29.96,
+     "amt": 3742,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "한국정보인증",
+     "code": "053300",
+     "chg": 29.93,
+     "amt": 2847,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 13.58,
+     "amt": 2494,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 25.42,
+     "amt": 2325,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "아톤",
+     "code": "158430",
+     "chg": 29.46,
+     "amt": 2265,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "에스피소프트",
+     "code": "443670",
+     "chg": 23.67,
+     "amt": 1293,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "아이씨티케이",
+     "code": "456010",
+     "chg": 15.88,
+     "amt": 1272,
+     "industry": "반도체 제조업"
+    },
+    {
+     "name": "케이씨에스",
+     "code": "115500",
+     "chg": 20.77,
+     "amt": 1048,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    }
+   ],
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
