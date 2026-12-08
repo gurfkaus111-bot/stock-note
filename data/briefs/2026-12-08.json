@@ -232,6 +232,339 @@
      "time": "2026-12-08T09:20+09:00"
     }
    ]
+  },
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-08T19:02+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5328.41,
+     "chg": 2.0,
+     "date": "2026-12-08"
+    },
+    {
+     "name": "코스닥",
+     "value": 729.53,
+     "chg": 3.15,
+     "date": "2026-12-08"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1320.63,
+     "chg": 0.36,
+     "date": "2026-12-08"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[포토] 코스피 2% 반등 마감…코스닥도 3%대 상승",
+     "source": "파이낸스투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UZ2lKOFdpTlUzbzNNQTVRZ3p2Z3Y3eXlRS2hKREQtVzJqenk4dThiQWdKalNzaWxjSnlRWW00c1hvclNKOElOQVNxX2RoTE1mZXV2eFFsd0Z4OWItSkgycHhvd3p3c05GSy04VQ?oc=5",
+     "time": "2026-12-08T18:30+09:00"
+    },
+    {
+     "title": "[인도 특징주] 타타손즈 IPO, 印 사상 최대 규모 기대...그룹 계열사 지분 매각 추진",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WSTlxbkVSSnU5LWVkQkdfYVF6MUZ1T2FKV1BTY0hVRGRHRURLWkFOdjlza1VpVkRNeUtraVlfd29TVkhJZTBBRmZsU0NQN2dRYmZURGNTNXpzbGpV?oc=5",
+     "time": "2026-12-08T18:13+09:00"
+    },
+    {
+     "title": "[특징주] 코오롱티슈진, 美 3상 두 차례 연속 실패에 하한가…개발비·CB 부담 확대",
+     "source": "바이오타임즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OUUs5QzlzOC1ZZ3FPNWRxS2VlM1dfM19OaW5vLWhEWGhwNnNhTC1XbHRNMTJXWXB2MDNsZGN4cGJoazZ0MU9kcEpENkdsY3g0VV9qWVZ4MGVNWTE4bzZ4UGVjQVBoN1VrNGVNYQ?oc=5",
+     "time": "2026-12-08T18:10+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피·코스닥 동반 상승...코스피 5300선 회복",
+     "source": "한양경제",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GNU9vOFFoQUxmbHFhUWxJSW01N1BMUEhUQ0Q5Nm1sbjRBcE1KcTR4REpqYWVmTFRBNmtEUi1sSmNvdG5UV3A3NnJUek1VLXBVTVNwLXhhSlBLc3FvaHJVMVFfQ21QVm10LVhjdVlNOVNmZw?oc=5",
+     "time": "2026-12-08T17:50+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피, 장중 200p 넘게 반등... 철강·이차전지 강세에 5300선 회복",
+     "source": "시장경제신문",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxTzg1R0ZyeE5vRWRsQm5QTHR1b1RPeDlzTF9ycEN4VlYtUWJHS09VTGZSYnREcktTQnVtbGQ5d296SEptaHoxS0V2ek5HWG0xeTZDakJGSHQ2UHhJX1FZbHhybzRIZkRqdTRZZEtTdzA?oc=5",
+     "time": "2026-12-08T17:45+09:00"
+    },
+    {
+     "title": "[마감] 코스피, 비반도체 순환매에 2.00% 상승…5300선 회복 By 알파경제 alphabiz",
+     "source": "Investing.com 한국어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xZm5Md1NnNkdyelIwcGgzUjR6UDlZRHlkZWMxZ2xISGc0U1VtUkUxMHo3SERlQ0xmNHhFR2JVb1AyMENEOVQtZjdETU9kLVJvOGtBNGpZMFh3eWZwNWJMNEp6WjROMlQ2TC15Wm9pU1o?oc=5",
+     "time": "2026-12-08T17:26+09:00"
+    },
+    {
+     "title": "코스피, 장 초반 2% 하락 딛고 5328 마감",
+     "source": "코리아리포트",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzX2QxRjZUc1RDcnZuWnlhVjk5UGt0WEJqWXN4cF9EMVpDX0syYmFEQ3IySUNjQXdQMEpIcWxDQTdYVGZnZ21NR1pjR1BGV1FQSlZoZTlzSnEzTHlzanZoZmsxWUNicjZpU1pReGRVWDU?oc=5",
+     "time": "2026-12-08T17:21+09:00"
+    },
+    {
+     "title": "[인도 특징주] 블루칩, RBI 금리 인상 이후 반등세 이어간다",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YMXpKWGpfeWNXMFpwbXlPVnNmT0hSNExFQnl4dTEyS01JYjdvQkFzb29wQ0tTaFp1YXVoMDdXZ3VGSTRTS2lzellCVEx4R1VkU0hDNlg4SzBjc1hG?oc=5",
+     "time": "2026-12-08T17:18+09:00"
+    },
+    {
+     "title": "톱텐 모두 오른 코스피, 2% 상승한 5328.41 마감...코스닥도 3% ↑",
+     "source": "오피니언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxOVo2U0pfTGdFb2F2S3pLaVpHU0JGZGtld0ExOG83ZlB4bks0ZWRma05ZSzk2WVVXMmpTWm45RjV3eEtzLWJWRnZucHJtTlJuajFzWnNoRldGX3YxTnJnM0E0RmJVcjhmQnNwRnhDQXc?oc=5",
+     "time": "2026-12-08T17:17+09:00"
+    },
+    {
+     "title": "[마감 시황] 코스피, 美 기술주 급락에도 2% 상승…외국인 1조원 순매도에 반등 지속성은 '미지수'",
+     "source": "폴리뉴스 Polinews",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55X1cwMWV6R3hqaTdPSkV6bmR4U3BRUTNnYkN4bUhFb2ZWLUhUWmRqWENza0RhdDdCT1ozcUFSTDFCQ01QdUJyamJNS0wwVGRyZzlSMUphR2NzYWkwczhiT0Vqd3RZQWZYV1Z3blpR?oc=5",
+     "time": "2026-12-08T17:08+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피 2% 반등…기관 매수에 비반도체 순환매",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSbXN1M2Y3M0lwM1VsUGk4THRQbVhVcnVPeVdJZ1k4dEFwR19LeWlMVzB2RUdYckZidTBZWHVLNUJidXhubWRSSm5qYVhCZ0ZvR3EzRjBiNFhIUUQ2RnktVTBBZDRGaTQ?oc=5",
+     "time": "2026-12-08T17:00+09:00"
+    },
+    {
+     "title": "[마감시황]기관 매수에 코스피 5300선 탈환…반도체 숨고르기, 이차전지 급등",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uLXAyaHVWcE80djYzTVdOYmlxRjZrVlRpNXhZTXI5NkNfeWNhNXI2X2xpWGxkc2ItOEh6QXNQekpqM2FaeXZLY2syYXpDVktEU2tlb3lWcFpHd9IBWEFVX3lxTFBkVTU2T3dQajM3RWJRdllrUGstY05DdTcyR1B5ZW8wOXJaVTJFNEk4SmdtSGt3QzZFN2x4NkdyUzVGT1FsVU1SNmN2UWFzRFRDamdqSTVRYzM?oc=5",
+     "time": "2026-12-08T17:00+09:00"
+    },
+    {
+     "title": "외국인 1조원 매도에도 코스피 5328 마감…반도체·이차전지주 반등",
+     "source": "https://www.theconnectmoney.com/",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLdTNXYnJlVXhVbFZvSW9nTjI3RVVZQlpIRnZqSHRrNzhvMnhEYnQ2SFRCM0F2Sm1vRmMzNEdzc25HQlBqVE0yYks3WU9DYlBTVDlDS044V0VFU2E4dnBDOQ?oc=5",
+     "time": "2026-12-08T16:58+09:00"
+    },
+    {
+     "title": "[ETF 특징주] 美 ETF 올해 자금 유입 2조달러 눈앞...반도체·비트코인은 이탈",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0blBObUpWYzBwbHZkRkVnM1FjYTdpS3d2NFZVWEdqclk3N2c2czFkc09nU2N6MHpFWGlWbzZmdWR0UGU3YUE2WVVDV3NiUWJHYjlxU1Izc3JJZDlW?oc=5",
+     "time": "2026-12-08T16:34+09:00"
+    },
+    {
+     "title": "[특징주] 자본시장대전환위 활동 개시에 주주환원 기대감↑…지주사 강세(종합)",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MZUwyNWJvTS1Fb0FzSGlOaFM1akR0M1lqWEN5TnkyelZpTFJjaWNPWWwwQzQxZXlJNGg1TXRtTEtEYk5CTGpnU0hIN2ZQYUxlUWhVQlF2ZzZUNGPSAWBBVV95cUxPN0dsdGV4d1RlcEszcm9ScG0wVlE3Z0EtNkktQU5Cand1NDc0Vks2a1EtTzZzWm00U3dxbllLaFpyZDdPWVRPNUx1OHVQSndDaEVpbnczdEl5eFo0VkxEZTk?oc=5",
+     "time": "2026-12-08T16:31+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "기타 정보 서비스업",
+     "chg": 23.29,
+     "amt": 1573,
+     "top": [
+      "이글루",
+      "KTcs",
+      "KTis"
+     ]
+    },
+    {
+     "name": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
+     "chg": 14.67,
+     "amt": 10288,
+     "top": [
+      "에스피소프트",
+      "삼성에스디에스",
+      "LG씨엔에스"
+     ]
+    },
+    {
+     "name": "기초 화학물질 제조업",
+     "chg": 9.86,
+     "amt": 3261,
+     "top": [
+      "이수스페셜티케미컬",
+      "원익홀딩스",
+      "LG화학"
+     ]
+    },
+    {
+     "name": "1차 철강 제조업",
+     "chg": 9.5,
+     "amt": 2044,
+     "top": [
+      "POSCO홀딩스",
+      "현대제철",
+      "세아베스틸지주"
+     ]
+    },
+    {
+     "name": "항공기,우주선 및 부품 제조업",
+     "chg": 8.79,
+     "amt": 2421,
+     "top": [
+      "하나에어로",
+      "한화에어로스페이스",
+      "한국항공우주"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "의약품 제조업",
+     "chg": -2.0,
+     "amt": 1509,
+     "top": [
+      "한미약품",
+      "삼천당제약",
+      "한올바이오파마"
+     ]
+    },
+    {
+     "name": "기초 의약물질 제조업",
+     "chg": -1.79,
+     "amt": 3239,
+     "top": [
+      "펩트론",
+      "삼성바이오로직스",
+      "셀트리온"
+     ]
+    },
+    {
+     "name": "소프트웨어 개발 및 공급업",
+     "chg": 1.14,
+     "amt": 17238,
+     "top": [
+      "한국정보인증",
+      "지니언스",
+      "안랩"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 2.67,
+     "amt": 38901,
+     "industry": "반도체 제조업"
+    },
+    {
+     "name": "삼성전자",
+     "code": "005930",
+     "chg": 0.81,
+     "amt": 22468,
+     "industry": "통신 및 방송 장비 제조업"
+    },
+    {
+     "name": "삼성전기",
+     "code": "009150",
+     "chg": 0.94,
+     "amt": 6605,
+     "industry": "전자부품 제조업"
+    },
+    {
+     "name": "SK스퀘어",
+     "code": "402340",
+     "chg": 0.52,
+     "amt": 3664,
+     "industry": "기타 금융업"
+    },
+    {
+     "name": "한국정보인증",
+     "code": "053300",
+     "chg": 0.46,
+     "amt": 3636,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "에스피소프트",
+     "code": "443670",
+     "chg": 29.95,
+     "amt": 3408,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "에이엘로봇",
+     "code": "471800",
+     "chg": 21.95,
+     "amt": 2873,
+     "industry": "특수 목적용 기계 제조업"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 6.49,
+     "amt": 2548,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "chg": 4.65,
+     "amt": 2299,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "삼성SDI",
+     "code": "006400",
+     "chg": 7.13,
+     "amt": 2223,
+     "industry": "일차전지 및 이차전지 제조업"
+    }
+   ],
+   "hot": [
+    {
+     "name": "에스피소프트",
+     "code": "443670",
+     "chg": 29.95,
+     "amt": 3408,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "에이엘로봇",
+     "code": "471800",
+     "chg": 21.95,
+     "amt": 2873,
+     "industry": "특수 목적용 기계 제조업"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 6.49,
+     "amt": 2548,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "삼성SDI",
+     "code": "006400",
+     "chg": 7.13,
+     "amt": 2223,
+     "industry": "일차전지 및 이차전지 제조업"
+    },
+    {
+     "name": "주성엔지니어링",
+     "code": "036930",
+     "chg": 6.25,
+     "amt": 1656,
+     "industry": "특수 목적용 기계 제조업"
+    },
+    {
+     "name": "삼성물산",
+     "code": "028260",
+     "chg": 6.08,
+     "amt": 1511,
+     "industry": "기타 전문 도매업"
+    },
+    {
+     "name": "POSCO홀딩스",
+     "code": "005490",
+     "chg": 8.43,
+     "amt": 1452,
+     "industry": "1차 철강 제조업"
+    },
+    {
+     "name": "LG에너지솔루션",
+     "code": "373220",
+     "chg": 7.45,
+     "amt": 1301,
+     "industry": "일차전지 및 이차전지 제조업"
+    }
+   ],
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
