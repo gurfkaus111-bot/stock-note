@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-09",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-09T07:49+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24026.11,
+     "chg": 0.84,
+     "date": "2026-12-08"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7257.08,
+     "chg": 0.48,
+     "date": "2026-12-08"
+    },
+    {
+     "name": "다우존스",
+     "value": 50738.8,
+     "chg": 0.63,
+     "date": "2026-12-08"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1318.11,
+     "chg": 0.17,
+     "date": "2026-12-08"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "뉴욕증시, 기술주 강세에 일제히 상승 마감...나스닥 0.8% 올라",
+     "source": "조세일보",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGUUFxOEY2a1dIR0g1RTF2Wk1aMWVpN28tRHdNX09kc1M1Rm1fbTg0enl2OFFTOEQ1V05EZDE3TkpRY3BTby1tdVRSaGdJQjd4V1N3NWlhVzQtUTNQdkFWTHVSZGVVT1EzYVRCU2V2MEhMRmRt?oc=5",
+     "time": "2026-12-09T07:40+09:00"
+    },
+    {
+     "title": "뉴욕증시, 반도체 지고 소프트웨어 뜨고…3대 지수 상승 마감",
+     "source": "https://www.theconnectmoney.com/",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4U1hzV3d0QURrU1pyeWZhMlA0MDFVZTkwVF9OYzl6MFJOWExMLWs3NTBMdGxucWhmZnZFbExXcVpNWjEwQ09nQzZkREl1T0FUUUNtZkhBTGExeWdOYzI1TQ?oc=5",
+     "time": "2026-12-09T07:33+09:00"
+    },
+    {
+     "title": "美연금 1.5경원 '큰손'에 사모시장 문 열려…서학개미 눈여겨볼 대목은",
+     "source": "마켓인",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLZllkejgxc1dZeDNLNVp2WlhqUnRFV3JPQTA5TFhvTzBuOUx0cHJsT0hzTVQ4V25wYzlrcG1pNDlyaEtneEFjd2h6eFRjaVdOdE93SFB4OGt5YWI4S2J4U3NNY1JORGp1aVBIMUJySDVkZ0E?oc=5",
+     "time": "2026-12-09T07:33+09:00"
+    },
+    {
+     "title": "[재테크 풍향계]美증시 23시간 거래 시대, 서학개미 체크리스트는",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12eTRjOG1UNWlxMF9kbXFtWlVGZ2F3bzBmWnU2TldQM2kzaWd2SElSaXY0U2FVUnVwOFFLRTdJWVBCbWdYRXdKcURkS3NZRjVVOG5zQUtLbFc4aGxwWkNjVQ?oc=5",
+     "time": "2026-12-09T07:24+09:00"
+    },
+    {
+     "title": "\"악재 또 터졌다\"...'합병 무산' 테슬라 10% 급락, 엔비디아도 6%↓[뉴욕마감]",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zeDR5V014cFBvR2NVdmIzMnpXNUk3S08wbmNDRkhSbGlGNWo1Y2lmeG52MmloMmNLR21wWkVLNVBtYWs5R1Q0ODlEQUZfbWVmRFBUT1BTb0VlZWFMMG52bzJKUGFoNnhk0gFuQVVfeXFMTVYwNHRMeXFWMzBCZGtYYkNDa3l6V0xPTzJudDNpcHItdHg3ZXZKaEM3Zm4yMkNYb0Y2Sy0wYjIybDlrc2hSTko5Um9OZ3RaNmd3UWx3TlNIQ0lVWnNuN1ZuM1RnU3BKaFR3OEgzM2c?oc=5",
+     "time": "2026-12-09T07:19+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] 美 금리 결정 앞두고 일제히 상승…소프트웨어주 강세",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YUng3b1NUWVc5OGRHR2VZeUVVSVU4SU84MTRrakswNkNYQXU1T29QcENSZWdONE9NVEduVFNNWnExVHJpdU9JajRmS1V0Mzd6Z3BJT2s2aFQxZ9IBWEFVX3lxTFA1c2U0aHJXdWN5dVRNeTJFVG9BX0VDdll0OTBVMnJrQmRESmczZTE2V1l3TkcyOXAwU0kzNUx2WFhSMjlwN2pEcnd0Mjk4d2drVDAzNEV0UzU?oc=5",
+     "time": "2026-12-09T07:18+09:00"
+    },
+    {
+     "title": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘 밤 미국 금리 결정 주목",
+     "source": "업코리아",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FMmpfZVYtTEducFhER1dyZXNIUnVBdEwzaVotX3U5bXo1S040NHhOdHVEaFJxQmlVX0ZWQ0hvNjNJR09kVXQtZ0Vlcm5BZkJEcGhia2EycFBMSEthSnJqcHZrYlNMcjJoU2RLd0dB?oc=5",
+     "time": "2026-12-09T07:17+09:00"
+    },
+    {
+     "title": "대형 기술주·소프트웨어 강세에 뉴욕증시 반등···반도체는 약세",
+     "source": "글로벌E",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IbjBWZVU5Y0ZhZHV1Q1dfZFpCSm01R1ZHOEZ5UWU1TFJwVXhteVBHVGpxSGVyT0JsZlNwaC1Zd3lMWldjaUVteDZMVnJhbWpFMnE2OTg1dGpuZXRpSnhqMzJoTTk3NDMwMzZ30gFvQVVfeXFMUHM2ckh4bHoyd3cwd2Z5d1ZJbUJ2eGM0b0o0bDlVQ0MzZXAzcEhrU3diVDk1bDk3N01fTzJRYXRZb2lUeDZvMU10UVJMckJ3NjR4Vi1sb2FkbDdXQlBsQWdDcTl6aEJCMF9WcUFuaUZN?oc=5",
+     "time": "2026-12-09T07:14+09:00"
+    },
+    {
+     "title": "뉴욕증시, 기술주 강세에 일제히 상승…엔비디아 등 반도체주는 하락",
+     "source": "더팩트",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82YnQtZUw2eHB3aGRmOTJFV0ViY2FGSzFrbDliNjZsWU4xYVlJY01nY3ZiM0pzVXdtNTlkNzQ0a0k3U2NsUXBrcXZsbzRkSGdPajhTZnJVWdIBUkFVX3lxTE5RVURKcWgtNGJpVU9lNVRyX0hnNV9ZSUY2UVVkTWRyd1RWVjltS2tyanJFbXBZRW9zbGpWZUR2bHc5X1RhUE1mamhlMEZvOFhablE?oc=5",
+     "time": "2026-12-09T07:06+09:00"
+    },
+    {
+     "title": "매일 미국 주식모으기…ISA가 무조건 더 유리할까?",
+     "source": "택스워치",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNdDV0YWVWNkp6X2RaZFZwZmlpYWE2VDJIRURId3dnTmsyYkxRa0lTalYwd1NESXhXMWNBTWR1bEtySHduckNEQll6djZtQWw3anV1MmJUb2xleklVUC16TlpRTVI?oc=5",
+     "time": "2026-12-09T07:00+09:00"
+    },
+    {
+     "title": "[뉴욕증시]금리 인상 전망 속 소프트웨어株 강세에 상승 마감",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JYlZrZjBSTWxENTlzcVpQWHdRWkNUdC1GX3hQUVZJWFBoWHRyVndBTVRPN1BMN2dOVU9xdUhLQmN3cWdhNDBqdy1hUjByWjBIR0hBRG0xalA1eDAwcVNDMw?oc=5",
+     "time": "2026-12-09T06:59+09:00"
+    },
+    {
+     "title": "[속보] 미국 뉴욕증시 도약에도 엔비디아·테슬라 하락…스페이스X 5.40%↑",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scGVaVzE1R0ZUeV9BU0x2cFk4WUNjemFtQTBqOXpYQS1CYlkwRXAwQmV0UTYtUkNmd2tGMUNZMjRKZFRqM2ZDNzV1S2ZoZ0syU2ZMTEhHREpBZTBndzBSNC11MDJ5VkRu?oc=5",
+     "time": "2026-12-09T06:58+09:00"
+    },
+    {
+     "title": "뉴욕증시, 기술주 강세에 반등 마감…나스닥 0.8%↑",
+     "source": "증권일보",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FTzEyd0VJTkFzdHlXOEpSRzhsMk44LVBGLWd2OXdkd1J6Wk1IU2RCNVhULTh1OElMcG9idmZtcjZjRTc0aldoRlpJaU5DcFlTaXdpa3hHblk4ZkZQOGFZNg?oc=5",
+     "time": "2026-12-09T06:53+09:00"
+    },
+    {
+     "title": "3거래일 만에 숨 고른 증시…저가매수에 기술주 반짝[뉴욕마감]",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mX3FuRVFYVDhyQWdfcXZ3cktHd0VXSTZ4VlpjUTZpZGRvMml0V3Q5S1J3dG85UW0yUlFyR0c2MVBGTkFob0ZYdWJmUGt1OHlNV1gzeFVEazh5ZHlpdnQyT2RBWUU2Y1lU0gFuQVVfeXFMT1NjcHJyZm9wWEVFd0lkVzZKdG0xSklsaVJQc012d2tKMTNTTHdOeWs3S29mbTkwUWhlUENGekV0NmVXMXV3VzZyQmp1VUhsS19Eaks4eXhsVGNEcEt5QWhMOFBBTkZtVERUczZlbXc?oc=5",
+     "time": "2026-12-09T06:53+09:00"
+    },
+    {
+     "title": "美 연준 금리 결정 앞두고… 뉴욕증시, 기술株 반등에 일제히 상승 마감",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX1BBRHVVMlpRYnZ6Q19PMk5OeGx5b2FPOXpXMUlFSHg5aExLUUhVTGQ5cC1EdExPMnFEQWNyd3U0YnZYQjJteHQyQV9JWlhZcFFnazhVazVMd3pKdjBKcGlQX2xDRFdvamsxRFZsb1MyMXp1cFMtRHBJa0FFM3BSUFdsQXVCbk15N0pKelNoT29VMGN2UFFfTDlCV2wzQdIBsgFBVV95cUxQOTBVWUhlb1YzSXA0N0VjdGhHeHBIQmh1M3VKYi1rLURaUTFoZ2JaSks5WnlZdEZ5aWxEZy1tb05JczFtSUlLNUhYbDNqS1ZqVnk1NVhzLWFmTjBWa2QzQi1kODloampaWFVFbktiSHVqaHhkN1Jwb3NBNkEwYlhpZ01aZEpkSFJsUWtwTEJqYU5UVnNMMm9HUklXb2J6QzRJbTUyWmlBcXVhdHRhMHlXUWJ3?oc=5",
+     "time": "2026-12-09T06:51+09:00"
+    }
+   ]
+  }
+ }
+}
