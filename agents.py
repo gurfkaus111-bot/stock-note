@@ -48,7 +48,11 @@ def start(codes):
     team = None
     if codes and codes[0] == "--team":
         team, codes = codes[1], codes[2:]
-    run = now().strftime("%Y%m%d-%H%M")
+    run = base = now().strftime("%Y%m%d-%H%M")
+    n = 1
+    while (AG / run).exists():  # 같은 분에 두 팀을 시작해도 번호가 겹치지 않게
+        n += 1
+        run = f"{base}-{n}"
     d = AG / run
     save(d / "run.json", {"run": run, "team": team, "started": ts(), "finished": None, "tickers": codes,
                           "boss": {"log": [{"t": ts(), "step": "자료", "msg": f"{len(codes)}종목 분석 시작"}]}, "summary": None})

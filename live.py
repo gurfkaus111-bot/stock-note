@@ -96,8 +96,9 @@ def check(code, cfg):
     p = q["price"]
     out.append(f"{q['name']}({code}) {p:,.0f}원 ({q['chg%']:+.2f}%)  상태 {q['status']}/{q['session']}  시각 {q['at']}")
     if q["open"]:
-        out.append(f"  시가 {q['open']:,.0f} ({pct(q['open'], q['prev']):+.1f}%)  고가 {q['high']:,.0f}  저가 {q['low']:,.0f}"
-                   f"  시가 대비 {pct(p, q['open']):+.1f}%  거래량 {q['vol']:,.0f}주 ({q['value억'] or 0:,.0f}억)")
+        f = lambda v, sp=",.0f": "?" if v is None else format(v, sp)
+        out.append(f"  시가 {f(q['open'])} ({f(pct(q['open'], q['prev']), '+.1f')}%)  고가 {f(q['high'])}  저가 {f(q['low'])}"
+                   f"  시가 대비 {f(pct(p, q['open']), '+.1f')}%  거래량 {f(q['vol'])}주 ({f(q['value억'])}억)")
 
     # 직전 점검 대비
     log = NOTES / f"live_{code}.csv"
@@ -106,7 +107,7 @@ def check(code, cfg):
         rows = [r for r in csv.DictReader(log.open(encoding="utf-8")) if r["time"].startswith(now.strftime("%Y-%m-%d"))]
         last = rows[-1] if rows else None
     if last:
-        lp = float(last["price"])
+        lp = float(last["price"] or 0)
         dv = (q["vol"] or 0) - float(last["vol"] or 0)
         out.append(f"  직전 점검({last['time'][11:16]}) 대비 {pct(p, lp):+.1f}%, 그 사이 거래량 {dv:,.0f}주")
 
