@@ -124,6 +124,114 @@
      "time": "2026-12-08T06:11+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-08T11:39+09:00",
+   "notes": [
+    "주도 업종·종목 못 받음: KeyError: 'n'"
+   ],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5223.94,
+     "chg": -0.34,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "코스닥",
+     "value": 707.27,
+     "chg": -0.58,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1315.38,
+     "chg": -0.04,
+     "date": "2026-12-08"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[장중수급포착] 현대지에프홀딩스, 외국인/기관 동시 순매수… 주가 +8.83%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3RWt3QzdXWlo2ak81bU1rNXRPZ1lUVkpxNURJMkRnSFdabzJOUERfcWtqSzVwSFdITWk0VExtcnJvWldPM0VramZzTEZKUFZ5NEg4b1o5QVpDZGpD?oc=5",
+     "time": "2026-12-08T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 에코프로비엠, 외국인/기관 동시 순매수… 주가 +7.92%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wV3BOMDN4S0FSa1VyRzNVTEVuTDg4TGlBS3J2bXJ6TExBY1NrNmdMSUJ2WDZMc2ZONzh0M2ZHZFlfSGhSU3ZCZlNCb2JBNGdlajRJb0Njb3hTTVhn?oc=5",
+     "time": "2026-12-08T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 현대오토에버, 외국인/기관 동시 순매수… 주가 +6.57%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FM2FNaDFpMlJEU2FJOWthb25ObnJGWnEyempWZHpwX2s5b2FlaHZzRUZQcXB0MWxwLWVycHZNYWIxak0xajdmYVlfLWVUR3FjQ0ZMWU1KNmwtODBx?oc=5",
+     "time": "2026-12-08T11:30+09:00"
+    },
+    {
+     "title": "[ET특징주] 황상연 대표이사 자진 사임… 한미약품·사이언스 동반 하락",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSSk1MZzdmS09EVnprM0R3dWFQaUJDZC13dndXc003YTNZejRTV3lfcDV2SjgxSTZhY1FFS1Iwd3VoOEU2a2RaR3lFN0EtZw?oc=5",
+     "time": "2026-12-08T11:22+09:00"
+    },
+    {
+     "title": "[ET특징주] 코오롱티슈진, '골관절염 치료제' 美 임상 3상 실패에 하한가",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfZnpReHgtTmRzOUdSYlVaTk5XeW0tU0Y2VTRqQ1lZSHBqU3NVeXVsRDhyV19ab1F6Qmtzek5CTUZoUG5YbUc5OXNjYjI5Zw?oc=5",
+     "time": "2026-12-08T11:11+09:00"
+    },
+    {
+     "title": "[장중수급포착] 레이크머티리얼즈, 외국인/기관 동시 순매수… 주가 +5.45%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lM1FmNWRxUlVCanNLUEJjOGlKcFY1a3BSXzgyRzZ3TEJHRFJCaGl2QTFiTG9hTjUzb0lRUVROMkZDSlFiRDZzbnZmS1FZRGwxeUJVbEZQalZxNEFB?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 현대퓨처넷, 외국인/기관 동시 순매수… 주가 +3.53%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6SWpZSFMtVVlJanotSW1XRFFuci1pNzdRaFRIcVJtLUk2Ukw2SnRzenVBWmRzMWJoNWsyeXFpdEVCYzF0TVBuNmFDUkNXOFlEcGUyTDhEQXFIa0FO?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 에이플러스에셋, 외국인/기관 동시 순매수… 주가 +2.39%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZLURJN1ZLdWJJZC1GX0xDbTVZT1QxN2xiVFJ0djNKRFRyZXFsRE4xN19fbEpuOTJOZ0tudjRpZ1MyU3J5cVBuWnFBUTE2LUoxRzZIRjZGOGlBWEdM?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 오리온홀딩스, 외국인/기관 동시 순매수… 주가 +8.51%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByb1g1eUVFN1VzZVRhTkdpd1FQRy1Jc0NkS0JqN3VJd0VlcmlZUHVnTVQ5QldqS0lvRHY0SzFUci1UYVl4Y0kybGpZMWpwcl84VnNfVDBjYVhTdk9k?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 하림지주, 외국인/기관 동시 순매수… 주가 +3.67%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrRVB3Q005REdoaXotX3B1U3ZQamtHY0dJNjhvNG9vN2VtQmNYQ2FwX09JejNhVDZOWks4SHJ4emRsNy15V211NktkcmoweV9UcTFpR0p0bzMzR0ox?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 한일시멘트, 외국인/기관 동시 순매수… 주가 +3.86%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fQktFVHhwZ09BWDJSaGZfRUZoZzRHWEpUTmZjUWNOd05mdWQyR2lnOTBzbVo4ZmlfMkpIQlgyUmJPT2ZJeW9tYU9GazJ6MTdEVkU2QmRzYXNmeHR6?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 포스코퓨처엠, 외국인/기관 동시 순매수… 주가 +4.93%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YWENObnlfMXQ1UWRDaWRyU3pNb3lRLUJOelNNNnhIbnhsU3YwM3BWQkxTYVBJY0tiWTR0R2ZrdkMyX2l1NDZlS2tEYXYyNlBDRUNmRW44MENOT3At?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "AI산업 불안 재점화…삼전닉스 내림세에 코스피 1%대 하락[개장시황]",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wNF9VQm1jZWNVM1paQlRkakYxMmk2cVY4WHpicE0tWmh6LW1MRXBnTFcyMWtBdHlQNjhaR2xDV2lGYkxIckVwR1RReTAwTW95NHJSeURaOTU2aVk?oc=5",
+     "time": "2026-12-08T09:20+09:00"
+    }
+   ]
   }
  }
 }
