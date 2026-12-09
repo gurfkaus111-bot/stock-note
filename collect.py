@@ -348,6 +348,32 @@ def indices(symbols):
     return out
 
 
+NAVER_IDX = {"KS11": "KOSPI", "KQ11": "KOSDAQ"}
+
+
+def naver_index(sym, name):
+    """코스피·코스닥은 네이버 시세로 (FinanceDataReader가 장 마감 뒤에도 오전 값에 멈춘 적이 있어서)."""
+    r = requests.get(f"https://m.stock.naver.com/api/index/{NAVER_IDX[sym]}/basic",
+                     headers={"User-Agent": "Mozilla/5.0"}, timeout=10)
+    j = r.json()
+    num = lambda x: float(str(x).replace(",", ""))
+    return {"name": name, "value": r1(num(j["closePrice"])), "chg": r1(num(j["fluctuationsRatio"])),
+            "date": j["localTradedAt"][:10], "src": "네이버", "status": j.get("marketStatus")}
+
+
+def kr_indices():
+    out = []
+    for sym, name in KR_IDX:
+        if sym in NAVER_IDX:
+            try:
+                out.append(naver_index(sym, name))
+                continue
+            except Exception:
+                pass   # 네이버가 안 되면 원래 방식으로
+        out += indices([(sym, name)])
+    return out
+
+
 US_IDX = [("IXIC", "나스닥"), ("US500", "S&P 500"), ("DJI", "다우존스"), ("USD/KRW", "달러 환율")]
 KR_IDX = [("KS11", "코스피"), ("KQ11", "코스닥"), ("USD/KRW", "달러 환율")]
 
@@ -397,7 +423,7 @@ QUERIES = {"us": ["뉴욕증시 마감", "미국 증시", "나스닥 반도체"]
 
 def collect_slot(slot):
     rec = {"slot": slot, "label": SLOTS[slot], "collected_at": now().isoformat(timespec="minutes"), "notes": []}
-    rec["indices"] = indices(US_IDX if slot == "us" else KR_IDX)
+    rec["indices"] = indices(US_IDX) if slot == "us" else kr_indices()
     heads, seen = [], set()
     for q in QUERIES[slot]:
         try:
@@ -416,6 +442,12 @@ def collect_slot(slot):
             rec["notes"].append(f"주도 업종·종목 못 받음: {type(e).__name__}: {e}")
     p = DATA / "briefs" / f"{now():%Y-%m-%d}.json"
     day = load(p, {"date": f"{now():%Y-%m-%d}", "slots": {}})
+    mid = day["slots"].get("mid", {})
+    if slot == "close" and rec.get("leaders") and rec.get("leaders") == mid.get("leaders"):
+        # 장중(mid)과 종목·등락률이 한 글자도 안 다르면 멈춘 자료 → 틀린 표를 보여주지 않게 뺀다
+        for k in ("strong_sectors", "weak_sectors", "leaders", "hot"):
+            rec.pop(k, None)
+        rec["notes"].append("주도 업종·종목 표가 장중 자료와 똑같아서(자료 멈춤) 뺐음")
     day["slots"][slot] = rec
     save(p, day)
     return rec
