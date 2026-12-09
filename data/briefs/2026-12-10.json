@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-10",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-10T08:00+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24063.38,
+     "chg": 0.16,
+     "date": "2026-12-09"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7258.07,
+     "chg": 0.01,
+     "date": "2026-12-09"
+    },
+    {
+     "name": "다우존스",
+     "value": 50735.17,
+     "chg": -0.01,
+     "date": "2026-12-09"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1317.6,
+     "chg": 0.45,
+     "date": "2026-12-09"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "뉴욕증시, 연준 '매파 인상'에도 낙폭 만회…반도체주 강세[뉴스새벽배송]",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWnJWS1BvVnF3SnVFWnVZZTBZa1FZWTdiVUZudmFWUElrYmFYalA1Y2dQRVlXNXhhYktvQzc2RlZVWVdJVm1CRUJlUm1wOXY3bmJLcDlnZzRGbHNuR1lxRHBxdHB2c2hjQmJFaGhPUlUxYjRiWllUTUNxVnM0UjY5Qg?oc=5",
+     "time": "2026-12-10T07:57+09:00"
+    },
+    {
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, 매파 연준 속 반도체 강세...보합 마감",
+     "source": "오피니언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93YWNpMU5RZVVnSWROMVFDeG9xVW1KSTlQd1VDcVVTSWI4Q2xicURZZWk3MXJqSnk5V0RHMjRhU3Q2eXZ0a0hoZlUxSVdYNHp5RGVQa0JaSHF6elRpQlRQWjE2WVVZcEhwWGh6LThNQnhDQQ?oc=5",
+     "time": "2026-12-10T07:42+09:00"
+    },
+    {
+     "title": "뉴욕증시, 매파 연준에 출렁…낙폭 만회하며 보합권 마감(종합)",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3ZXNsLWtEci1YdmhXYklna2p0cDY5QnByQmdON1h5dFM5MWE1RjZCQjJSTEdzLUZRQ1ppT2VtSTFVYndxektnLUh5ZGY2LU9NZUlVZW5sLUlvNEHSAWBBVV95cUxNb2NJcXBQamtibVZUVGJlU2pUU2RPcXhwaHhXc2syTEVWcWVvcnozdEhKRmNfWFhLelAtc3Y1RkpocDR1S0x4M3llT25FY29EeWNPQkFDV3ZhRVN4aUdBZ2g?oc=5",
+     "time": "2026-12-10T07:42+09:00"
+    },
+    {
+     "title": "[오늘의 증시]'슈퍼 목요일' 밝았다…美 반도체 훈풍에 코스피 반등 기대",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBacU84RXJDNDV3VndDbWdRejE0d1dtY2tVSFJjV1g1UFVnRWUtMHc4S1VBU0JQTkUwYWtQQmpWbEZXVkNRSXJsc3lBQWtXMThVRHozMk1oRWtRdE1uTTBBQ9IBeEFVX3lxTE1BVjNRTmpZZFR3MzRXN2dUU2VwN2hsLVJGN3dDdGdVWGxNRzE5RnV2MlFTcXJyWlhGOWV6WWNGQ2tNQVI3dGI1TnZZSDN2dFZZcHBzOFdhc0lnVlJxY1piRFlGdFgwYmtlTGNfY2NaWkRiNFRfc3pFZQ?oc=5",
+     "time": "2026-12-10T07:42+09:00"
+    },
+    {
+     "title": "12월10(목)장전 예상 테마",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSVd3VmJlWDhWeUdKa1NreE1zcG9QTmN5YjR0SzBCVHhxaDhPWnBsM09RWFZ2RDJ2WE13M18zUlJaXzF1Z29KN0lNNXI2UWpRek9FVnpHTHNESnZxWnRpSF9OcUNVN0ZCRXR0X2FTNGQtcTVPVS1VZm1PSDN2SGRoSGFR?oc=5",
+     "time": "2026-12-10T07:40+09:00"
+    },
+    {
+     "title": "뉴욕증시, 연준 금리 인상에도 혼조 마감...마이크론 11.1% 급등",
+     "source": "M이코노미뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11RG9jaloxdmJqcG5KUG5kR2d2X1lHZm1JYlpESENXMVJ0XzQwSFVBNU95U3NyQWJITl9HdGttYUdmZDRKMS1TbGJfZFRBZXB6Nmc1bm54dWt0Z0kxd21EUHZiSzFjUWM?oc=5",
+     "time": "2026-12-10T07:39+09:00"
+    },
+    {
+     "title": "뉴욕증시, 연준 금리 인상에 혼조 마감...엔비디아 2%대 상승",
+     "source": "조세일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pUE1KTkVaa2JiU1JaVHF4bzVCdHNvTzAtVjg4bVdYM0p6empkcnRPbjY0bVgxaFpSOTdUZEFYMEpWbGhMTjAxOTllVE9SR3dSTzcyUVIzOXAwdG50TENmOUFLLVBaRGg4bkRQZi04SQ?oc=5",
+     "time": "2026-12-10T07:35+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] 연준 금리 인상에 혼조세…마이크론 11%↑",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FUVNLQVJoWkMtcjBtRTA0VVdxYzJrNm9VZGNKcWpkUkIwd1l0SGI4VjhZSjBtRFBqY1dfbk1jTVQ4RHJReXE3RXV0MU9FV0xCdURZeVpUZ0YtQdIBWEFVX3lxTE04NzJqeGtDcnRvWVY3Z21kc2NTRVJLVnZmOXJxbHg4TWtaa0JDdF9jUlk4cUxhT0N1M0dFN3o3VTZLN2lPMlQ4b3hWU1pwZ0JmU3VUNl9yc2o?oc=5",
+     "time": "2026-12-10T07:22+09:00"
+    },
+    {
+     "title": "뉴욕증시, 연준 금리 인상에도 보합권 마감…엔비디아 2.3% 상승",
+     "source": "더팩트",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04MVdrcm9WX0VQOGdEcHlwbUNuV05NUGFaMGFSWF9DZTFpT2t1a3VZUVprS3ZmV2xaaV9iNHJDSk1yWG1ISmNyd2Q2N1J3djhoSHJSQkQ3MNIBUkFVX3lxTE1vbV9Nd3JnbnVrREZqSG90YTVESW5ta1dWTGxCbjI2MG44ZDA0YW50UHZGMWlMbWxEWXNVQkV0ZU1Rd2FTcVZRTG5ETHZnMGZIZ1E?oc=5",
+     "time": "2026-12-10T07:19+09:00"
+    },
+    {
+     "title": "뉴욕증시, ‘매파 연준’에도 보합 마감⋯반도체지수 3.3%↑·마이크론 11%↑[종합]",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UMXpwdkpIUmI1TS1zN1U2LUJWMGw2Z1E3bHhqYXRnN3M1NXQ0WmlKSkUteUZhcUdwUEpPR1IzY04xZ1JUMmJPX3ZiRFQ0T3h1UUJ1Vg?oc=5",
+     "time": "2026-12-10T07:18+09:00"
+    },
+    {
+     "title": "美 금리 인상에 급락하던 뉴욕증시…워시 '물가 진정' 발언에 혼조 마감",
+     "source": "데일리안",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOY1dMeUxfUDdOTUhXQjJyQnNBbWVXcTFZbzNSaWNkSTA3SmVoTEV5MFpyNGVwWkY3bWpjUE9UbnNEczMwNFZvSzJjWDh0U20zYnRRRmdlV2N5RG8zaXFzMnJoVUs1UFd1b000STNrd2xjaU9mYXNZaVZ4Tko5bTV2NC1OZWdYVmRlaEt3NF9zY29IMjJ3ejJ5WHMzdnVKMkItTWFzNUVJcUlENDQ2QlN6Mm5iNldoeU5DdmVKb0VDejJlR05ZV3Z4YU9LYlAwdDhWX240aTgzcGI0UnA2LVhLX1hhVEUyQWNTMUcxS0VxMUhPMmVJcHpsZ3NsdXFVMkVaRVR5ZE5nMU1NYXJQMzQ0VGVCY2w4cFU?oc=5",
+     "time": "2026-12-10T07:12+09:00"
+    },
+    {
+     "title": "[뉴욕증시]Fed, 기준금리 0.25%P 인상…혼조 마감",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBESjFvNU5LVUluaWx6emp3V1V2aDIydk9IcGkyQ0NxcjhDbzFVSzRjZFRoeVdlWjd2NTV0VkdWSmxUQkIxaC16dGh5VHNVT1BHc1BRR3NQaENKTnhIVGV1VA?oc=5",
+     "time": "2026-12-10T07:08+09:00"
+    },
+    {
+     "title": "[1210개장체크] 美 증시, 마이크론 자사주 매입 기대 및 엔비디아 반등 속 반도체주 강세",
+     "source": "인포스탁데일리",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBeEdlOEFxQ2xCWTYyUFlOMkFseDBlV19MRUE2R3NXZEV5V0pGOXpabGhjSlFIQVUxZUJEY01GNGZSTmFxemo1RzFMX1l5UU5ZekY0MEtEeEs5aUsyS0wxWEFqY2VkVUpFbzRmV0x1QnB3ZVo0Y0E?oc=5",
+     "time": "2026-12-10T07:07+09:00"
+    },
+    {
+     "title": "뉴욕증시, 연준 금리 인상에도 반등…나스닥 상승·S&P500 강보합 마감",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tWGJuci1raGE3aXE2TVZHQ1VyX2trSk9jNVBSQXRsSnNQOUtPZ3NOajJELXd2V3NaMGM3eVBadXRhS3lSNEo4VzluSDBjdlI5bjFwNDZtaF9MY2xpcjN5ZTQwUW9EZw?oc=5",
+     "time": "2026-12-10T06:22+09:00"
+    },
+    {
+     "title": "[뉴욕마감] 매파 연준에도 장 막판 대부분 반등…반도체지수 3.29% 급등",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCSUZrbzlQcEpRR0YzMGdkdVNSVHROMFdYQ0ItVldrckVXaHY0QTZGU0VxZXZfVG1pT183RzZSMWVod1FHYVc4R2VfZ3B0X3JWMDBmX2hnZnZFV2toOEM5allJRzBEaDg?oc=5",
+     "time": "2026-12-10T06:19+09:00"
+    }
+   ]
+  }
+ }
+}
