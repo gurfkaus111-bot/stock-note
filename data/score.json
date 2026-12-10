@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T08:00+09:00",
+ "updated": "2026-12-10T12:19+09:00",
  "summary": {
   "추천": {
    "n": 1,
    "hit": 0
   },
   "비추천": {
-   "n": 8,
+   "n": 9,
    "hit": 5
   }
  },
@@ -314,9 +314,9 @@
    "name": "삼성전자",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": 0.81,
+   "status": "끝",
+   "ret3": 0.75,
+   "max3": 3.01,
    "hit": null
   },
   {
@@ -325,9 +325,9 @@
    "name": "SK하이닉스",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": 3.75,
+   "status": "끝",
+   "ret3": 4.32,
+   "max3": 6.93,
    "hit": null
   },
   {
@@ -336,9 +336,9 @@
    "name": "삼성전기",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": 1.67,
+   "status": "끝",
+   "ret3": 1.46,
+   "max3": 5.43,
    "hit": null
   },
   {
@@ -347,9 +347,9 @@
    "name": "에이피알",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": -0.99,
+   "status": "끝",
+   "ret3": 0.17,
+   "max3": 0.5,
    "hit": null
   },
   {
@@ -358,9 +358,9 @@
    "name": "스피어",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": 5.53,
+   "status": "끝",
+   "ret3": 14.6,
+   "max3": 14.6,
    "hit": null
   },
   {
@@ -369,9 +369,9 @@
    "name": "비나텍",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": 1.52,
+   "status": "끝",
+   "ret3": -4.83,
+   "max3": 3.88,
    "hit": null
   },
   {
@@ -380,9 +380,9 @@
    "name": "대한광통신",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": 1.12,
+   "status": "끝",
+   "ret3": 10.43,
+   "max3": 10.56,
    "hit": null
   },
   {
@@ -391,9 +391,9 @@
    "name": "안랩",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": 8.2,
+   "status": "끝",
+   "ret3": 11.83,
+   "max3": 14.69,
    "hit": null
   },
   {
@@ -402,8 +402,8 @@
    "name": "파수AI",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
+   "status": "끝",
+   "ret3": -6.88,
    "max3": -2.03,
    "hit": null
   },
@@ -413,8 +413,8 @@
    "name": "고영",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
+   "status": "끝",
+   "ret3": 0.2,
    "max3": 1.84,
    "hit": null
   },
@@ -424,9 +424,9 @@
    "name": "레인보우로보틱스",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": 3.83,
+   "status": "끝",
+   "ret3": 3.07,
+   "max3": 11.49,
    "hit": null
   },
   {
@@ -435,8 +435,8 @@
    "name": "현대차",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
+   "status": "끝",
+   "ret3": 3.54,
    "max3": 5.6,
    "hit": null
   },
@@ -446,9 +446,9 @@
    "name": "한화에어로스페이스",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": 2.66,
+   "status": "끝",
+   "ret3": 2.24,
+   "max3": 3.22,
    "hit": null
   },
   {
@@ -457,10 +457,10 @@
    "name": "LG에너지솔루션",
    "rating": "비추천",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": 11.33,
-   "hit": null
+   "status": "끝",
+   "ret3": 12.15,
+   "max3": 13.3,
+   "hit": false
   },
   {
    "date": "2026-12-07",
@@ -468,9 +468,9 @@
    "name": "삼성SDI",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": 8.11,
+   "status": "끝",
+   "ret3": 7.09,
+   "max3": 9.8,
    "hit": null
   },
   {
@@ -479,9 +479,9 @@
    "name": "효성중공업",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
-   "max3": -0.67,
+   "status": "끝",
+   "ret3": -3.77,
+   "max3": -0.09,
    "hit": null
   },
   {
@@ -490,8 +490,8 @@
    "name": "HD현대일렉트릭",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "대기",
-   "ret3": null,
+   "status": "끝",
+   "ret3": -7.27,
    "max3": -1.95,
    "hit": null
   },
@@ -536,7 +536,7 @@
    "ref_date": "2026-12-07",
    "status": "대기",
    "ret3": null,
-   "max3": 1.6,
+   "max3": 1.61,
    "hit": null
   },
   {
@@ -558,7 +558,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": -1.07,
+   "max3": 2.95,
    "hit": null
   },
   {
@@ -569,7 +569,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": -0.48,
+   "max3": 4.04,
    "hit": null
   },
   {
@@ -580,7 +580,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": 1.04,
+   "max3": 4.77,
    "hit": null
   },
   {
@@ -591,7 +591,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": 0.51,
+   "max3": 3.58,
    "hit": null
   },
   {
@@ -602,7 +602,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": 5.07,
+   "max3": 14.1,
    "hit": null
   },
   {
@@ -613,7 +613,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": 1.23,
+   "max3": 3.59,
    "hit": null
   },
   {
@@ -624,7 +624,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": -0.19,
+   "max3": 9.42,
    "hit": null
   },
   {
@@ -635,7 +635,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": 4.77,
+   "max3": 11.06,
    "hit": null
   },
   {
@@ -657,7 +657,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": -0.61,
+   "max3": 0.81,
    "hit": null
   },
   {
@@ -668,7 +668,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": 4.43,
+   "max3": 12.14,
    "hit": null
   },
   {
@@ -690,7 +690,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": 2.52,
+   "max3": 3.08,
    "hit": null
   },
   {
@@ -701,7 +701,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": 4.47,
+   "max3": 6.32,
    "hit": null
   },
   {
@@ -712,7 +712,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": 1.59,
+   "max3": 3.17,
    "hit": null
   },
   {
@@ -723,7 +723,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": -1.14,
+   "max3": 1.78,
    "hit": null
   },
   {
@@ -734,7 +734,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": -2.76,
+   "max3": -0.18,
    "hit": null
   },
   {
@@ -778,7 +778,7 @@
    "ref_date": "2026-12-08",
    "status": "대기",
    "ret3": null,
-   "max3": 5.12,
+   "max3": 5.13,
    "hit": null
   },
   {
@@ -800,7 +800,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 5.1,
    "hit": null
   },
   {
@@ -811,7 +811,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 6.49,
    "hit": null
   },
   {
@@ -822,7 +822,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 6.88,
    "hit": null
   },
   {
@@ -833,7 +833,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 5.93,
    "hit": null
   },
   {
@@ -844,7 +844,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 12.12,
    "hit": null
   },
   {
@@ -855,7 +855,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 4.98,
    "hit": null
   },
   {
@@ -866,7 +866,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 9.63,
    "hit": null
   },
   {
@@ -877,7 +877,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 14.33,
    "hit": null
   },
   {
@@ -888,7 +888,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 5.31,
    "hit": null
   },
   {
@@ -899,7 +899,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 6.64,
    "hit": null
   },
   {
@@ -910,7 +910,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 10.02,
    "hit": null
   },
   {
@@ -921,7 +921,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 3.29,
    "hit": null
   },
   {
@@ -932,7 +932,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 3.08,
    "hit": null
   },
   {
@@ -943,7 +943,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 4.07,
    "hit": null
   },
   {
@@ -954,7 +954,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 5.75,
    "hit": null
   },
   {
@@ -965,7 +965,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 4.95,
    "hit": null
   },
   {
@@ -976,7 +976,7 @@
    "ref_date": "2026-12-09",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 7.1,
    "hit": null
   }
  ],

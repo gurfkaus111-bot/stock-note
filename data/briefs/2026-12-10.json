@@ -124,6 +124,100 @@
      "time": "2026-12-10T06:19+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-10T12:18+09:00",
+   "notes": [
+    "주도 업종·종목 못 받음: HTTPError: HTTP Error 404: Not Found"
+   ],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5363.69,
+     "chg": 1.95,
+     "date": "2026-12-10",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "코스닥",
+     "value": 730.56,
+     "chg": 0.82,
+     "date": "2026-12-10",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1319.38,
+     "chg": 0.16,
+     "date": "2026-12-10"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[장중수급포착] 쿠콘, 외국인/기관 동시 순매수… 주가 +7.22%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tVTFSNDZGYS03cHk3M3lTOXRtNDJ1ckJaUFlVdDduamszRlVQWUU2NmhSODRSN1RRY2xydkJMQUpJRGlDWEtsdVhIRlctaVZWTk9ucEF5WHFaNG1S?oc=5",
+     "time": "2026-12-10T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 케이엔더블유, 외국인/기관 동시 순매수… 주가 +10.02%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94NHZzcVUzOVozekZxZFN3blRTcWhQNEFwMU9DMzFmUExVRnJlb2RZdV9LeDdwY2lKVVBac0tKMi1hV052bm5LdlhIOGZHYjZIS2Uyb3VKTEFvaDJl?oc=5",
+     "time": "2026-12-10T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] NHN, 외국인/기관 동시 순매수… 주가 +7.68%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRWVExY2lxWUliRTI2LTUwaVV0ZW5CbDk0YjM2VUEwWHJRdk9YRGFZd09DZGJ4YnBhYlIybUtJaUVyMXJsWGFOR3o4YU1UT3l1TFhjb0tfaEk3ZDFn?oc=5",
+     "time": "2026-12-10T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 스피어, 외국인/기관 동시 순매수… 주가 +6.93%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GYmlrYlpwMWtJTHU4WE02SkVXQXk4OGhCN2RRSEFPQmFzS3JQNXd0TC12NVVyZDd3dTlYVThFYlRZRGNMR2Jicjk2R0F2dEJlX3VpRUwwNy1ZM2dE?oc=5",
+     "time": "2026-12-10T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 아주IB투자, 외국인/기관 동시 순매수… 주가 +7.02%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03U1JOLVdON25MV0xTc0hXVnVvaGppUjhXTmFwN0ZvWG1Wb00wTVNoejlabXgybmU5WER0clBnTkhkQ0RBVEJDSlR3NVZ3SzdxQkZDaGNqXzRNTjFv?oc=5",
+     "time": "2026-12-10T11:30+09:00"
+    },
+    {
+     "title": "11월 채권시장서 개인 3.2조원 순매수…외국인은 순매도 전환",
+     "source": "브릿지경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15SnBxNWxxTG9oOFlMZDBfUnVWWTEyaWJrUXJuWWJCMTg5S3lhSFJfOGFmVGlEMTNReEt1aUs4cE5GMUNsRi1SOWxQYVh0NjdwQVd5VGtBYThHQQ?oc=5",
+     "time": "2026-12-10T10:56+09:00"
+    },
+    {
+     "title": "[장중수급포착] 엑스게이트, 외국인/기관 동시 순매수… 주가 +2.81%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Kei05OFdUOHlvbmY4ckY4SktQdGdKdTZwNmhNV1AwRkxXMFFaR1VjanRmandfanBvek1zMmpiVmo5dTNuak5paGR1d1gzLXhiZklNTzZtQlhvVDhU?oc=5",
+     "time": "2026-12-10T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 에코프로머티, 외국인/기관 동시 순매수… 주가 +3.23%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5udHV2R252V2FYcURCUzdGcWVRTFpDSmR6XzYwOFQwOEJsWk5zaV92ZENPaTMyVVl6OFotWFkzR2FsYlRrbkY4UTIwSUdFVHEzVHZTX1BJQ3RNUFJz?oc=5",
+     "time": "2026-12-10T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 아이티센글로벌, 외국인/기관 동시 순매수… 주가 +10.25%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93TzFWLV9DQ2NMaVFxUU9GSC1GV0JUT3V0YTJYSHUwbjAwUWdMM0NvVG1MMzFvbTZ6R2hkcFlCU0hqSEJCcVZHZGNDVVNvVW1makFpRThZcmh2eUlH?oc=5",
+     "time": "2026-12-10T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 드림시큐리티, 외국인/기관 동시 순매수… 주가 +2.11%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0dElTUGNOdmNtUEhkMkZlQWhCTm44eDhSR2d2N3BpQnJkZ2FNa05QdXFLODVwLS1iUFRORGQ3YjlKaUMxYnNiQ0U1QkFKNU9vSmtscHVrQWswMjZ4?oc=5",
+     "time": "2026-12-10T10:17+09:00"
+    }
+   ]
   }
  }
 }
