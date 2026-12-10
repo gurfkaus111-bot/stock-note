@@ -218,6 +218,130 @@
      "time": "2026-12-10T10:17+09:00"
     }
    ]
+  },
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-10T19:42+09:00",
+   "notes": [
+    "주도 업종·종목 못 받음: KeyError: 'n'"
+   ],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5351.09,
+     "chg": 1.71,
+     "date": "2026-12-10",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 733.78,
+     "chg": 1.26,
+     "date": "2026-12-10",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1320.97,
+     "chg": 0.28,
+     "date": "2026-12-10"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[마감시황] 코스피, 美 반도체주 강세에 5351.09 마감…외국인 5거래일 연속 순매도",
+     "source": "폴리뉴스 Polinews",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaVB5VXFyZ0NNdDV5ZnpEQXRFUGpxS2ttelYtVC1nRFcwMnBWaUNoMndqRzBVaFBfYkZibEJYWXY3OGFzVmluRWpWd1VzUUNMZ29fUlc3ZVNYSDdpc0FOcWRYdldWRDVpRE5pVGd3?oc=5",
+     "time": "2026-12-10T19:30+09:00"
+    },
+    {
+     "title": "[특징주] 쓰리빌리언, 美 주요 소아병원에 진단 서비스 공급에 11%대 강세 마감",
+     "source": "바이오타임즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KeUlGdTl1NWpJUUtlYmFTZzVXWjhlaXd0djNqX2pnUGhWRlBWV2x0VmZUZjlfS1dETkpTVm8tOFhfQzN0UkRMSWkwdjEzLXlnMXVuQTExcUxuVjk2Yll2Sl9rbUN5R2M5YW1MRQ?oc=5",
+     "time": "2026-12-10T19:19+09:00"
+    },
+    {
+     "title": "코스피, 기관 매수세에 5350선 상승 마감...디앤디파마텍 14%대 ‘급락’도",
+     "source": "www.ksdaily.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90RW9IQ2drZzlyMDlYRjlTWTZaR2c0ZVZXS0c2SUJTSEI4M3hyci1YM050MDlENnVOVTY5aU1mVEZJTWJoSjlLVWpJMWYxN1R5TkFKNnVjM0MzVUlVdk9jTXhWbzJ3ZGtuYmlj?oc=5",
+     "time": "2026-12-10T19:08+09:00"
+    },
+    {
+     "title": "[글로벌 특징주] 엔스케일 \"'모나크 컴퓨트 캠퍼스' 개발 일시 중단… 자금 조달 문제 때문\"",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fc0RiWW5qTDJMWHQxRnJFTnhHV0pMSTNZY2FjUkU4TmRPSFVieVhsU0JiOFFTY2o3c1k5NWFacTZkV3paREhPV0U2LW5RVGZla0ZlX3NXUzgzVGdJ?oc=5",
+     "time": "2026-12-10T18:48+09:00"
+    },
+    {
+     "title": "코스피, 대내외 변수 넘었다…1%대 상승 속 5350선 마감",
+     "source": "더나은미래",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KUkxPMTNhc3VQUDBKVG1MbWtzU3lGWE9RTy04ODY0eFNzX3hwd05hWXVkZVpGUG5VTmdMeDBXWXRBSmF3eUg2ZzJYaTgxUVpYQWc?oc=5",
+     "time": "2026-12-10T17:54+09:00"
+    },
+    {
+     "title": "코스피, 반도체주 반등에 5350선 상승 마감",
+     "source": "한국금융경제신문",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55WGU5cEZTZTFRRUFPQmxTZm56MXJrOUEyc01LU3NTRzY0Wl83eG9vSUUtY2lkN0VSM19iVnZGUHdIMWlFLUZSNG1ZdGt5OWlUTU1ZRndBQkVmcXUyTGFOdHh6QkFvazFLTEkxR9IBcEFVX3lxTE1xSmRQb1VabHZ0U2tuamVtMlJLWFdUdU14b0NsRklZQm1wblFZM3ZXS2duUmZ5SUR2T3VJUm9TN0tocU5zVjRRVVViOTZCTjBHVnM2VlgzSVJYenlUTVo0dk1WMUluaG4wdDNUX3otSTc?oc=5",
+     "time": "2026-12-10T17:13+09:00"
+    },
+    {
+     "title": "코스피 1.7% 상승 마감…반도체주 강세에 5,350선 회복",
+     "source": "파이낸스투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85X3ppYV9DZUl5N1JtVkQweVo0eGxHcVgycWN4ZTFJaWFVN1F3ZDlTTEtONDBJcUF1WWRxTjFaN2Y4cTRfLWZoaExodDNUb05MZENZbFV0eDNvZ3dOUUJvRlJOOXhfd3dIYl9fMw?oc=5",
+     "time": "2026-12-10T17:06+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피 5351.09…LG이노텍 8.13%↑",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KajZ2ODB0WXdvSVJqTjBWdHZodzY3YzcydWpXdm96ZmdjYjBVdHdKaUtiV1JaMTI2MmlYZDBneGJKeFNMdkpsSUh4ckZhWHlVWnpmSTFDNWUzb0ZpOFBLVkpKUHhUV3c?oc=5",
+     "time": "2026-12-10T16:55+09:00"
+    },
+    {
+     "title": "개미·외인 '팔자'에도…코스피 5350선 상승 마감 [시황]",
+     "source": "데일리안",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWlI0VWVlVzJ6RjVBc0NlZm5LNmdNWkFuWHJmcHk0SXdybTlya3pESGt0R05TNXd5WEt1UmpBdG5KaDh2MldjZXJFMUZvNmtFYnlIOG95MkJNUzRBdjY5UzNHN3dqTWprRmgwNVFmdlI0SHhLMllfYTlXd0FESVpyQnFsajlqQnFBQVRTdlFJeWRXOHR2ZVNVX3JVUk5waExCWW83MWI5ZllweWtsVnR0ejZDYlFTUVFsN3RBeXo0X0FxWTBnYldvWG41UzlnZWtCY3ZBeERhSXBxeVNESTFVSVBnWFNJWTF5VWhwQ1BIb2NZNHg1X1Y2VlpLbjh5U1RYeV9B?oc=5",
+     "time": "2026-12-10T16:52+09:00"
+    },
+    {
+     "title": "[마감시황]코스피, 5,300선 웃돌며 1.71% 상승…5,351.09 마감",
+     "source": "남도일보",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40T3JFZk1ZOHBVdU5QXzlfekFxWVJ3cXlYeG9Wek5QUWRneHpTNUM3cnZOajNkZ2RURXVRU1M4aDlrRzJVQjhBQkRVYmhUeTFjUktpWjE0NDk4OGJuOTJYM2R2QWs1MFJFbmtNOdIBcEFVX3lxTFBWY3NWa0EyWnBSa2RERXJFYkt1UHlzcG1uMkFmYlYzZmJiLXRUMGRFbWI0akx4SUZJMk1xN1o3Q2lCNjZQd3lPVkRuWm0xVXQwbzhncXVWaTBkbTI1ZWNfYWtkMnVVVjNsWjM0bWZJVTM?oc=5",
+     "time": "2026-12-10T16:50+09:00"
+    },
+    {
+     "title": "[KDF 시황] 코스피, 미 반도체주 강세에 1.71% 올라 5351.09 마감… 외국인 5일째 순매도",
+     "source": "한국면세뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3d1FyLWYwZHF5TDA4UkxXT1dfY2tuR3dIZXJpLXJuTGptazdhMzlyT2UzN0lMNEdLZHl6dFljdFRQd0kwT0F3LTQ2c1RoNU5KUDNrQ19SNDNvZTZTS1otY2dJYXU3MFdSQmc?oc=5",
+     "time": "2026-12-10T16:47+09:00"
+    },
+    {
+     "title": "코스피, 미국 금리 인상 소화하며 5351 마감",
+     "source": "더리포트",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uMTVHM3pZTmRscHBkTWMtbU9ZU1BxT0pCQmUzaVViX0xjZERkdW9ldWY4TnRBRjlqeGtDSnBkVlg4ZWNNSnZ2ZDdEcnA3Z3R4TmVBRXh5QzI3NzhmT215LV9zZng2RmpsNlVQdDZn?oc=5",
+     "time": "2026-12-10T16:45+09:00"
+    },
+    {
+     "title": "[특징주] 디앤디파마텍, 비만치료제 기술이전 해지 소식에 급락(종합)",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xS0dBLWIxRVpLTFBkZ3dNLTNYa2lDYW1iaFVMZDRtOHVDODFTdkhCRVVjMXFYQkt1SGJVQWRRcjk4cEVLc0xRWHVSVGtzUi1uVmN6YlRDV21rQknSAWBBVV95cUxOX21GN01nRFhITmVlRzNaV0htQ3hIcjlva0tldWtfUlF2ZVhUVzJNT0VFay0tN2JWbnpzSmpVTDQ3cGFLaXdxWkhKZ1g1b0xHYTlSVmVJWWx4b0VEMnVma3c?oc=5",
+     "time": "2026-12-10T15:59+09:00"
+    },
+    {
+     "title": "[특징주] 반도체 강세에 기판주 상승…LG이노텍 8.1%↑(종합)",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KQlBRYk9BbUtURDY0ZG83VFVUaGU2dWR5RHUzVU5jVF95dXdlNDNJczV6ZUlKbk1zSUdjSHItY0JMVUdpNkpzdDRGQXFrRzRnVmc?oc=5",
+     "time": "2026-12-10T15:53+09:00"
+    },
+    {
+     "title": "[특징주] 美 금리인상에 부동산주 약세 마감…이자부담 우려(종합)",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rb3ZnNmhUU3dsSks0UVdwakNOSUlhYVVGbEVtNEZnT1FEQjVBX1VfQ1VVaUxabEdpWUdtbjQwbjRHWUxZZlRJWFFLRW94aWxWTDlhaUg5Z1VKSFnSAWBBVV95cUxOaU1TYk9VRnBuYmwtMmt3RGE0eFVoajRXazdBQ2RKR25tRG43SHM2WGZKOHEtVTlFbUVOSHVxdXV0NUR4TE1yNTN5cTV6OTJ4Q2xqVFgyRmxDeWJtakM2aS0?oc=5",
+     "time": "2026-12-10T15:51+09:00"
+    }
+   ]
   }
  }
 }
