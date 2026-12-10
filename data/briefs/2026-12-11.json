@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-11",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-11T08:04+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 23334.34,
+     "chg": -3.03,
+     "date": "2026-12-10"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7046.57,
+     "chg": -2.91,
+     "date": "2026-12-10"
+    },
+    {
+     "name": "다우존스",
+     "value": 49148.59,
+     "chg": -3.13,
+     "date": "2026-12-10"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1327.95,
+     "chg": 0.81,
+     "date": "2026-12-10"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "뉴욕증시 덮친 'AI 투자 경고등'…삼성전자·SK하이닉스는 어디로?",
+     "source": "ABC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvNkE5N1hjT1hwMWx4Nks1alRIaWwtWDh3S3I3MnM5b1ZxVFRLbnFscTFoZUZzd212eW4tN05EdUVKaDRkVFhpU2FyUzh3Q2NoMVRXa3RPeFVvU1VNUzRYWlZFSdIBZ0FVX3lxTFAxY2JPaVpkT09GLXI0Sk9nUzhoQ3pFbmpabzZGNlJnYmx2ZnVsalRXbUhsNkpOc2pUQU1scGUyWWRPMzNsT1B3TkF0SkREaW1sUnBhemZZTlV6dFRYQ1NHeEh0Ynl1V0k?oc=5",
+     "time": "2026-12-11T07:57+09:00"
+    },
+    {
+     "title": "씨티 \"美 경제, 시장 우려보다 견조…韓수출도 긍정적 신호\"",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTaUY0a1FGbmZtWXNaekVsekhLaERLRlJwdTZCRDVGN2U3Qmc3SWN4UDd1QXZCY2FMTFJJdDJJb09VMmtMN21OQjFDRU10WjJ6Q1d2RzZGVkFET3Jxa1N0VWNWQjhFLVgzaDMzVGctQm9kQQ?oc=5",
+     "time": "2026-12-11T07:44+09:00"
+    },
+    {
+     "title": "[1211개장체크] 美 증시, AI 투자 불안·추가 금리 인상 우려에 급락",
+     "source": "인포스탁데일리",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nR2ZCQ3pZX2xEY2ZCN2IwM25WX19FS2tCZUZQaHdvSVlOOFlDMHl3MTA4cHl2SU1wdjFVdERlM05Hcm5oSUVpc1RITXY0dlhjcWg4Wno2eXFRbzVJcEN6RUdaRzI4OXZoQlA0UUw5eFFfd1ZZMWc?oc=5",
+     "time": "2026-12-11T07:43+09:00"
+    },
+    {
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, 물가 부담에 AI 자금조달 우려까지...3대지수 3%↓",
+     "source": "오피니언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJd3FOX3JZYXVMbDVhZGhiemZPNEZ6LXRzZkhzcUhMUERsSkdqek44VDdUSFFpOGNLS0F6Y0hzTHpIMVhoSmJYMHdvamNnT1ZNaDU0SmVWckNnQ0pmc1JobTRUakI5WWRaa0NwSFhzZWZ2QQ?oc=5",
+     "time": "2026-12-11T07:42+09:00"
+    },
+    {
+     "title": "미국 증시 3% 급락·비트코인 4만7000달러…우리기술투자·한화투자증권 비상 걸리나",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tcWVXQjFCV3otWTZPWDZYa3BTVW9IUFFfRTVqcXd0Y2FhWjY1eGJpVnJtdnFqbF93RVZpd1J2Z2Y0dXk1QmFNRUtORkJtWlJKbW5GOGtheURpSnJzV2dUQTdiaVNtN0JIT3ZzRVJSVXBLdnfSAXdBVV95cUxNaGRJZ09XN2RYd1Z5NnF1UVoybUQzNy1TdW9hSU8wT2p0R1BYUzVCVk85b3FabVdqd1h3bl9HMC1jdFdKR3hJZWphYVlucUNPQk96MEg3MnNqcXVxMDhmZnlPb2wtekR3dThuWnB3ZFlCYVljN2xrWQ?oc=5",
+     "time": "2026-12-11T07:40+09:00"
+    },
+    {
+     "title": "[속보]미국 뉴욕증시 3% 안팎 급락…다우 1586포인트 추락, 나스닥도 '휘청'",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qdk93cHRTeHpGZmNJNzR2ZmFKLUUyNl9rYWpieFJCcTJsWnhkNHNVdE1sTi1yS1FyY0pnTnJ3TFlmdXBGOWFlbFhDZTkxZjFjOE1pVmprSVpON0Z6OU9GcUZybV9PbWE2?oc=5",
+     "time": "2026-12-11T07:35+09:00"
+    },
+    {
+     "title": "미국 vs 한국, 어디 주식 사야할까…\"분산 효과 높이려면 '미국'\"",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnZ0RGMURET180RUxaeTg1aUVqcGJ5NG54ZS0yMTE5OU5yTHNGcElndFVGMVlsTVRKNVA3NEg1U25PeWxJVFY0VUNBSTZ0LWdyNklnbndrV0pEQQ?oc=5",
+     "time": "2026-12-11T07:32+09:00"
+    },
+    {
+     "title": "[굿모닝 美 증시] 뉴욕증시, 물가 우려에 급락…다우 1600포인트 가까이 하락",
+     "source": "아시아투데이",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WWnpTcWpPNEFjcFFIUG9TQ3VDMzdZcDVSMmVhcnRfNm94T0xQUVFibExXeW43bTNfX1FTVDlkR3hLM2tfMlJneGM0QzhuOTdyelFWVmhhdjREeWhJcHFnU1BWNE9XZXA0dzFQNHln?oc=5",
+     "time": "2026-12-11T07:27+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] AI 투자 불안·연준 추가 긴축 우려에 급락…나스닥 3.03%↓",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DS0puZFNwODJOdVR2SzhsbTVhX19EQUV3T2xJZ0prTzJfSjFiaEpvOS1xd3BCY3pRVFQ2RjVNZW9GR0VUaW5zcXBEQ0U4Rkp4SGw3Yk5BSjN0QdIBWEFVX3lxTE1vc0dHd2FXWGp4VFRZZ3Z0RmhqSlItcGRiVU9nVU16VHJxdVdqemxncktOSDlfb0hLcWc5S3hWTlFZNllFUkgteVE0UlR1b2N1b1BZbWVxNXY?oc=5",
+     "time": "2026-12-11T07:20+09:00"
+    },
+    {
+     "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감]",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLXNpVzFaa2lJVWQ2V3RnWElwU2F1WEhxc1VxRUxNb2ZXdGxkUzNubEtaZjRqU2M3alltUTNqdzZHNTV6bFhPbGdMQ1pQZ2RPSlh0TTJqUkZWeXVHMFU4NnNLYTNET3Ny0gFuQVVfeXFMTVBmQ1QySzRiZDVoZjhDTDJYN0hKSXhXLWFpTkZTcGhJM0xUckxCd0FyT2UzdUdHa1JNdjJuY2ltNV9PeHJWSE56Sk5ucUE4ZDlNZTlYQTc0WlRoY0V3dVdWblozRXZlLXNxS2I1eHc?oc=5",
+     "time": "2026-12-11T07:09+09:00"
+    },
+    {
+     "title": "증시 '최악 시나리오'…전쟁·한미 금리차·반도체 낙수효과",
+     "source": "데일리안",
+     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQaF9Ta3JSWk85OXhNdzU2UVh2Q2w0aVhMMkJEdERDNk16ZndQM05jRVdHM0dZYUJELXV1dXEtdWhBUW12VVROcTEycml3ZUU4VHhkdWhyclBNXzFncjMzX1RwdV81azNhVTZZSFc1V2FCYTFpNThPSFRIbUhMLW9vYkxiS0FPTmV5MkNTWlVsaUlTakZJb2QzZXJETW9md3EtaVhUWjdPNWJnMGNuODFuSTB3SFFnWkw1bzBnZW1CYTVpUS1aS3lvRmRPYnJwNWZieGpHUGNYOW5UUjlxdTd4anB0QmhCT2xmU2FDYTU1WnV6bEhrVHlZVFMxUVptaFRqMWRBajVvU0s4WXo2V1d4YnFWNlJ2MEpoUTRINDlaODBFSVk5WENQV0VUREQ3dw?oc=5",
+     "time": "2026-12-11T07:02+09:00"
+    },
+    {
+     "title": "해외주식 거래대금 ‘뚝’…증권사, 브로커리지 수익성 회복은 언제",
+     "source": "CEO스코어데일리",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5abUJKbDh6MFNvNWZEVnExT2taaW5HOEFraFlnd2VGWHNYT1RST1QwRmNGdlRiTWUzdHZWVC1iM1ROS29TaENRbVRwZG5iUGxub3l6ellSRlFIb29MNTl4dTBUamoxbDl3?oc=5",
+     "time": "2026-12-11T07:00+09:00"
+    },
+    {
+     "title": "[오늘 증시 전망] 코스피 5,350선 회복했지만 뉴욕증시 급락…11일 외국인 수급·반도체주 시험대",
+     "source": "업코리아",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95R2tNb0xZWnIyN1hDSzNtMVRIN0twVDN6MkkxNWdKN1BQSXptMWxKc1F2dUxsbWNMaTFmZVpmSFl3UGhEMklxdG5xQ2w1a0ZyQUQ3U1BoSFlGX2l5RFNWaFNETzJHTTVkVlFiR3pn?oc=5",
+     "time": "2026-12-11T07:00+09:00"
+    },
+    {
+     "title": "뉴욕증시, AI 자금난·인플레 공포에 급락…다우 3.13%↓",
+     "source": "증권일보",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NRHdHV1hkSXhkc1hVU2VsQ0F1SC1Eb3M5aFhsZHNueUJNWjhpWWhMTWFRRzloaVdCSjF1U0x0NnByZDloQ2U1S1ozcXZqckN1c0FPV2lhUnYxRTJfekZFWg?oc=5",
+     "time": "2026-12-11T06:55+09:00"
+    },
+    {
+     "title": "[속보] 뉴욕증시 3%대 급락 마감…AI 투자 불안, 금리 인상 우려까지",
+     "source": "대구MBC",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JVE1DU1VNdFhRWUtEWEotUDY4ZXNLeUdoLU1GVEpCU2xyWElDbWJmTUJ1c1p6NlNIMFVLZFJJdFlIX2dSVkx3X1c3Ynk?oc=5",
+     "time": "2026-12-11T06:48+09:00"
+    }
+   ]
+  }
+ }
+}
