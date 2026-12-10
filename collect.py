@@ -379,14 +379,51 @@ KR_IDX = [("KS11", "코스피"), ("KQ11", "코스닥"), ("USD/KRW", "달러 환�
 
 
 # ── 시간대 브리핑 ─────────────────────────────────────────
+NV = "https://m.stock.naver.com/api"
+NV_H = {"User-Agent": "Mozilla/5.0"}
+
+
+def _nv(path):
+    r = requests.get(f"{NV}/{path}", headers=NV_H, timeout=15)
+    r.raise_for_status()
+    return r.json()
+
+
+def naver_market():
+    """네이버 업종(79개)별 종목 시세 → 표 한 장. FinanceDataReader 업종 칸이 비어서 바꿈."""
+    groups = _nv("stocks/industry?page=1&pageSize=100")["groups"]
+
+    def one(g):
+        rows, page = [], 1
+        while True:
+            st = _nv(f"stocks/industry/{g['no']}?page={page}&pageSize=100").get("stocks") or []
+            for x in st:
+                if x.get("stockEndType") != "stock":   # ETF·ETN 빼기
+                    continue
+                rows.append({"Code": x["itemCode"], "Name": x["stockName"], "Industry": g["name"],
+                             "Market": (x.get("stockExchangeType") or {}).get("code"),
+                             "Close": float(x["closePriceRaw"]), "ChagesRatio": float(x["fluctuationsRatio"]),
+                             "amt": float(x["accumulatedTradingValueRaw"]) / 1e8})
+            if len(st) < 100:
+                return rows
+            page += 1
+
+    with ThreadPoolExecutor(8) as ex:
+        rows = [r for rs in ex.map(one, groups) for r in rs]
+    return pd.DataFrame(rows).drop_duplicates("Code")
+
+
+def _ohlc(code):
+    """핫종목 후보만 시가·고가·저가를 따로 받는다 (업종 목록엔 없어서)."""
+    info = {x["code"]: x["value"] for x in _nv(f"stock/{code}/integration").get("totalInfos", [])}
+    num = lambda k: float(str(info[k]).replace(",", ""))
+    return num("openPrice"), num("highPrice"), num("lowPrice")
+
+
 def kr_leaders():
-    """한국장 주도 업종·종목, 핫종목(장대양봉 + 거래대금 쏠림). 한국거래소 현재 시세 기준."""
-    snap = fdr.StockListing("KRX")
-    desc = fdr.StockListing("KRX-DESC")[["Code", "Industry"]]
-    s = snap.merge(desc, on="Code", how="left")
-    s = s[s["Market"].isin(["KOSPI", "KOSDAQ", "KOSDAQ GLOBAL"])]
-    s = s[s["Code"].str.endswith("0") & ~s["Name"].str.contains("스팩")].copy()
-    s["amt"] = s["Amount"] / 1e8   # 억원
+    """한국장 주도 업종·종목, 핫종목(장대양봉 + 거래대금 쏠림). 네이버 업종별 시세 기준."""
+    s = naver_market()
+    s = s[s["Market"].isin(["KS", "KQ"]) & s["Code"].str.endswith("0") & ~s["Name"].str.contains("스팩")].copy()
     liquid = s[s["amt"] >= 50]
 
     g = liquid.groupby("Industry").apply(
@@ -401,18 +438,24 @@ def kr_leaders():
         return [{"name": k, "chg": r1(r["chg"]), "amt": int(r["amt"]), "top": r["top"]} for k, r in df.iterrows()]
 
     leaders = s[s["ChagesRatio"] > 0].sort_values("amt", ascending=False).head(10)
-    rng = (s["High"] - s["Low"]).replace(0, np.nan)
-    s["pos"] = (s["Close"] - s["Low"]) / rng
-    s["body"] = (s["Close"] / s["Open"] - 1) * 100
-    hot = s[(s["ChagesRatio"] >= 5) & (s["amt"] >= 300) & (s["pos"] >= 0.7) & (s["body"] >= 4)]
-    hot = hot.sort_values("amt", ascending=False).head(8)
+    cand = s[(s["ChagesRatio"] >= 5) & (s["amt"] >= 300)].copy()
+    hot = []
+    for _, r in cand.iterrows():
+        try:
+            o, h, l = _ohlc(r["Code"])
+        except Exception:
+            continue
+        pos = (r["Close"] - l) / (h - l) if h > l else 0
+        if pos >= 0.7 and (r["Close"] / o - 1) * 100 >= 4:
+            hot.append(r)
+    hot = pd.DataFrame(hot).sort_values("amt", ascending=False).head(8) if hot else s.head(0)
 
     def st_rows(df):
         return [{"name": r["Name"], "code": r["Code"], "chg": r1(r["ChagesRatio"]), "amt": int(r["amt"]),
-                 "industry": r["Industry"] if isinstance(r["Industry"], str) else ""} for _, r in df.iterrows()]
+                 "industry": r["Industry"]} for _, r in df.iterrows()]
 
     return {"strong_sectors": sec_rows(strong), "weak_sectors": sec_rows(weak),
-            "leaders": st_rows(leaders), "hot": st_rows(hot),
+            "leaders": st_rows(leaders), "hot": st_rows(hot), "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
             "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"}
 
 
