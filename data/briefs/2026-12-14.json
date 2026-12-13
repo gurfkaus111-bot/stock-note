@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-14",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-14T07:56+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 23587.96,
+     "chg": 1.09,
+     "date": "2026-12-11"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7066.17,
+     "chg": 0.28,
+     "date": "2026-12-11"
+    },
+    {
+     "name": "다우존스",
+     "value": 48993.88,
+     "chg": -0.31,
+     "date": "2026-12-11"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1324.86,
+     "chg": -0.08,
+     "date": "2026-12-13"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "뉴욕증시 2026년 조정장, 2027년 반등 기회 될까…배런스가 주목한 월가의 변화",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtN0VEZ3JDZXlfS3hOR1pVN24xV3NnSmFGUXZNUjk2X2Yyc3J6dDItMXNqR0NHNTZwVFV4QjNMR0V4YWdid1VaMlBDX2ZXMTVFaWY4THI0UF9Ga2ZvM2lFajJ6V3lBX3c?oc=5",
+     "time": "2026-12-14T07:50+09:00"
+    },
+    {
+     "title": "[주간증시전망] 미국 반도체 반등…코스피 5000선 지키기",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qUk84SXNWUzFVTHlYOGVKTEZqa3dyck1xNzM1bXhtck4zR2pRZUtpa3FxR1JoNFNlWVJZTGZkUHpiNjRuY0ZCbDh0aHZkcVZKblA3eGhwSnB1MDZFVUZVMVZJS1MxY255?oc=5",
+     "time": "2026-12-14T07:30+09:00"
+    },
+    {
+     "title": "“아직 덜 떨어졌다”…30년 데이터로 살펴본 미국 증시의 바닥｜Global Money Club",
+     "source": "중앙일보",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQM2t5bExzQmFXR3A1LVA0bTNOSEs0UTFKdGstT0JZYTJQUTlYanAxT2QzcWdQTzByLVFzclBZenZuSmhDWmZ6bW9IWk1rZmhTYmY2d1NNZU1Oa00?oc=5",
+     "time": "2026-12-14T07:25+09:00"
+    },
+    {
+     "title": "오라클·마이크론 실적→미국 선물·옵션 동시 만기…이번주 증시 변동성 확대 주목",
+     "source": "싱글리스트",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HWVBrc0pxdmtLM1YzTmlPWE9OdlpyUDVOMzE3SjRRLUR5enNUWExTbWp6cmRlX3B4a3ViOHVFR3l1b1N2WXNQQ0tsWFJUUnB5aWdFNmZqRVRoZzNpU19TX1lyeERrQQ?oc=5",
+     "time": "2026-12-14T07:14+09:00"
+    },
+    {
+     "title": "오진석 “증시 반등 기대 속… AI 산업 자금조달 위기 확산”",
+     "source": "천지일보",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LNnVOQkFqVVZoU1ZKdnpkYWxDQ0U0cUZUNzRUU2JwVEw3ZEduQk1lMnNiYnFBekpBTXVvdE9tY2ZEcTZHd3BjZWZrSVlCZWFpemE2MXFqSmVBRkhPQ01zWnRTUzVDVkFlZHc?oc=5",
+     "time": "2026-12-14T07:13+09:00"
+    },
+    {
+     "title": "[뉴욕은 지금] 강달러의 두 엔진이 충돌한다",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tN3dXamhLT0xNZkdxZG9odUctcExJeWY5b0sxU01pc19sYmhxZldvYzI3amFyb3AwX1RPMzFITXVLdEhOM01uMW1EWHIyQ2EwN3Z5RGN6UGFkZEdFSFBLb3RSSkZ1ZTl1Zy1wWmhnZWVuUQ?oc=5",
+     "time": "2026-12-14T07:00+09:00"
+    },
+    {
+     "title": "산타 랠리를 기다리며…PPI, 오라클·마이크론 실적, 러트닉 청문회[이번주 美 증시는]",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpLWE0Z0RrRFduSG5vWnZXaGZzVDQ2UWVMNUVUNVJkQ2FSbU1fTkFEV2RMV2d2RDFHMjAya3VjZ3dkSGJsVUM4dU9qdk42TzJ5SkluSkNZSDBEeUlEbzNfakRjekt2Vm9P0gFuQVVfeXFMTlAzREN4OC1TU0NCUmtQanllSjRicmMzWVNnS0pwSzZUOWF5X0ZqM2VSa19nY2NxM3JnZEJYOWlGeDBXa2tTdFg1UkdmM1B6YUM4NWdDMzJITlBrTjcyVHZROVlPQjlFVUpIWWhSM1E?oc=5",
+     "time": "2026-12-14T05:35+09:00"
+    },
+    {
+     "title": "AI주 급락에 美 가치주 질주…성장주와 격차 26년 만에 최대",
+     "source": "글로벌이코노믹",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmoyVVJBalRrSWJEOFgtX0drTkxsdHBCS0w4RmFXUnpuM1dHblRVVTVpZWdEUlIwMmU5N3BTeEZqbGl0MmRrYmlKSDBsaVg2WF9xV25YY1dMdzRmQUwxM0xoQjl2LV9xSmFkQjVOWjBBLS1CdnZ6N2g2MUFDbTJkcHJn?oc=5",
+     "time": "2026-12-14T03:00+09:00"
+    },
+    {
+     "title": "[심층분석] 이번주 국내 증시 전망…대외 매크로 소화속 ‘하단 지지력 시험대’",
+     "source": "더페어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FVWFPWnoxM3NfZURVWEVVbF9nVDRiWTRUNUVqTDBPMzF6Q3A2MlBRWGlSdm5URzE2aFBmMXZXem5nWnZoU3E3T2lVUFJ3Y0wxaXh4ODk3OFNHZzBoNm5kdERNNjBzUGRXOHYzeHhzTW_SAXRBVV95cUxPTHFEaVNjT2sybTNmcEo5QUhWSzhRVm1MQVF3WjZURGhUWGNvZ2xoaGVMc1hPbGprTzBmc0s1MFlickFsRUs0ZlBkS1V6a0Jxd2FmYWNra0R0STVYR0R5bVVkVlVtZW9iZm02d2RrTTFrWmpXWg?oc=5",
+     "time": "2026-12-14T00:00+09:00"
+    },
+    {
+     "title": "[중국증시 주간 포인트] G20 미중 정상 회동, 中 11월 실물경제 지표, 해광정보 차세대 GPU 공개, 마이크론·오라클 실적, 엔비디아 청문회, AI·반도체·자동차 관련 이벤트",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hU01fTFM5MVFnZFNscDVGOVdtdnlBUUlBRmkxcHVtd2tnRnQtWWQxNnI3UmNyT2loc21EOWxWV1hDYklYS0FuZkEzZU9qNTRkZ0RSRWYyR0txdWRqYTRwdHh1TV96aXRKYVZhS095R2dfWmJvalBfOTFPWQ?oc=5",
+     "time": "2026-12-13T22:39+09:00"
+    }
+   ]
+  }
+ }
+}
