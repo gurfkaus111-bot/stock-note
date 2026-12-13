@@ -424,7 +424,8 @@ def kr_leaders():
     """한국장 주도 업종·종목, 핫종목(장대양봉 + 거래대금 쏠림). 네이버 업종별 시세 기준."""
     s = naver_market()
     s = s[s["Market"].isin(["KS", "KQ"]) & s["Code"].str.endswith("0") & ~s["Name"].str.contains("스팩")].copy()
-    liquid = s[s["amt"] >= 50]
+    # 가격제한폭(±30%)을 넘는 종목 = 상장 첫날(공모가 대비). 업종 평균을 왜곡하므로 업종 계산에서만 뺀다
+    liquid = s[(s["amt"] >= 50) & (s["ChagesRatio"].abs() <= 30.5)]
 
     g = liquid.groupby("Industry").apply(
         lambda x: pd.Series({"chg": np.average(x["ChagesRatio"], weights=x["amt"]), "amt": x["amt"].sum(),
