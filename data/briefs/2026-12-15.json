@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-15",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-15T08:09+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 23308.75,
+     "chg": -1.18,
+     "date": "2026-12-14"
+    },
+    {
+     "name": "S&P 500",
+     "value": 6984.58,
+     "chg": -1.15,
+     "date": "2026-12-14"
+    },
+    {
+     "name": "다우존스",
+     "value": 48499.55,
+     "chg": -1.01,
+     "date": "2026-12-14"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1324.03,
+     "chg": -0.14,
+     "date": "2026-12-14"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "韓 증시 경계심 우위…비반도체 순환매 장세 전망[굿모닝 증시]",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXOEVLWExtdG9QRkNrazBfZm42c1FLTjhuUER3UzhMSHZOeFpvUGZIc091UFBiZlFVLXRCUjJlTGJUTW5oSVoybHE0RFkzeng3S0JHRDlLaGlDOTBsZk1sdw?oc=5",
+     "time": "2026-12-15T08:03+09:00"
+    },
+    {
+     "title": "뉴욕증시, 기술주 부진에 하락⋯유가, 공급차질 불안에 상승 [글로벌마켓 모닝 브리핑]",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16RER0OU9YQkJoQXFPYzNIU3Qwa3VJSmhRVWVXYmVhZUI0b1pCRGtFY0UzNHl2SE5ha05adEVaWFl0ZThJYTVlQ19DeXVGZV9Bcm9nY3lPUmNrQVlaWjlfaDJDZHlLdVk1NHEyOA?oc=5",
+     "time": "2026-12-15T07:57+09:00"
+    },
+    {
+     "title": "뉴욕증시, AI 투자·고금리 우려에 하락 마감...오라클 '호실적' 시간외 상승",
+     "source": "조세일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkS0RxS19jYzRnWl9rdDhETFg5Vk1jdzJJMmgxQnJUOF9PbUVCdE9tVGZOeDV5Z2NCTEdsOGh1ZWVzWXBvMFFRYXVwNTRoV2s4TXotTS1JbnhXdUNMVXFKQWNlRzFOOTVBbEtsV2hDUQ?oc=5",
+     "time": "2026-12-15T07:56+09:00"
+    },
+    {
+     "title": "뉴욕증시 1%대 하락…오라클 장 마감 후 강세 [월가 업&다운]",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lWHluMzFrSFhmcUdoZWlRSzlEZjl0R0VkekszMzljR2R2YnljVkdxSnlDZlBiSEk1R0RTemh2ME9LQUw1MnBzdFpYUUFGaVNQZUR5Zy1VSlBnQQ?oc=5",
+     "time": "2026-12-15T07:53+09:00"
+    },
+    {
+     "title": "[오늘 증시 전망] 코스피 5,130선 회복에도 외국인 매도 지속…미국 생산자물가 발표 주목",
+     "source": "업코리아",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xeEJWbXRpYWJ6VHhhck5mb0FpVWpmdENEOVJHTUpPSjJrV1A5aFk0dTJHNm1XeEJvM01ha2xkaTZPamlrQzBDcGhpTFAtenI5UXZoMDhKQlJUcEc3UU1qM1prc0V0alJXODVYRU13?oc=5",
+     "time": "2026-12-15T07:53+09:00"
+    },
+    {
+     "title": "스티펠 \"내년 美증시 상고하저…연말 S&P500 7,000 전망\"",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UaW1qeFlqd00yNUZ3VGRvamJSazJyZzAtU1p2SW5JaGlHNTk1eDI4dG1RT3NMdjUwRWN6THZQNUVCdEJKSUVxeExnX0FIcWhJT2RlTktQc0dJMXhYZFhVNFRqYWs5UW5ma1lzM0xaUU53Zw?oc=5",
+     "time": "2026-12-15T07:45+09:00"
+    },
+    {
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 관련 부담 여전...3대지수 1%대 하락세",
+     "source": "오피니언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CaTNvSEdUdlczaFFwa0RQMzB5dEo4UmhGVHpReXlCRThHQVlzaS1Ha25QY2dLNkJpMzh2YUZCa29QYjFZak8yQkE4dDN1c0NPOTRmQlZmTGlUdi1pdW1jNWJ6RlZ4X0xGdHZnSVBTNHkxQQ?oc=5",
+     "time": "2026-12-15T07:44+09:00"
+    },
+    {
+     "title": "[오늘의 증시]美 기술주 급락에 코스피도 하락 출발하나…오라클 호실적은 긍정적",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtaXBBRFRzcW9FeFlhQWlMeHppZXNFZlcwSVlRSUdRMmY1VkZReGMxYlhBVlQ3WTNqQVNYMHdCcVY1MXdTNG5jUmY1QVFuZkNfNHozbFFncHFScVZ4SFRCQ9IBeEFVX3lxTE85elphT1lkNjZHRHlOMk9WbktwSVhBUVFuX1NDQTNvcl9UeS10UE8zMEEwampxTVJrRFpQMlBtbnBIeG1GWldmSmVnNFhXTV9MbFBqS3VyRm1sQ3BlQmJycVNrWEVNYjVvbTBUOVBTeWkzclc1cngzTg?oc=5",
+     "time": "2026-12-15T07:42+09:00"
+    },
+    {
+     "title": "[개장] 뉴욕증시 하락, 기술주에 이어 은행주도 '휘청'..엔비디아 3%↓",
+     "source": "알파경제",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BYTdoLWdMaDhFS0NhTnprNUV3NWxaakwyeGcyd2lsendSVXdLdFB3dHkzYzd2X2ZTb2hfajJrcEhaeDFzNXhITWl3YkUtY1lUcUQ2UUdvMzhKQlhxbVV1cmpvSWlXLW1mejdaSkxB?oc=5",
+     "time": "2026-12-15T07:39+09:00"
+    },
+    {
+     "title": "뉴욕증시, AI 투자 불안·고금리 부담에 급락…3대 지수 1%대 하락",
+     "source": "산경투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xUHd0QzhBa1FDUmVrNURtS0puOXhCcGI1dHlQaU9FVWgxZGJ2T1hDRTNhSV9IcGQyb1BPOUs4OHlVdHhieFBoajYxd3pBa1JPV2dNYmdCQWJlcmk0TlhDaXlnRkRFcGtpMmJfSVFKbkzSAXRBVV95cUxQSk12S3lXQ1g1WnRydFhLcHlaWDRobnIwSnJ0V1JIN3hKLWR5WkJKNkFHMlc4NFBOUzFmU2ZPTFJ5OFllOUtTQkh6dWNzTnlKS09WaHJxRnRYM1czSlc4aHB1eUJ6RWVtM281cndnRWxxR0cxUQ?oc=5",
+     "time": "2026-12-15T07:38+09:00"
+    },
+    {
+     "title": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVE4NHNvNDdzSXo5S0F3R0xqalVTS3RfTmp0ekNQODAxNkV0cTctTk9TSU1LS3FxRVo5eGFPcWFScmxBaV9tOTIxWjlmVjJGN25DbW1GVGZTanpfbFcwS1B1QmhXVERVM1h6OTRuWkx2VWxxempQdHgyTzdHNVZRV3hzZlpGbjVq?oc=5",
+     "time": "2026-12-15T07:31+09:00"
+    },
+    {
+     "title": "뉴욕증시 3대지수 1%대 하락…AI·고금리 우려 지속",
+     "source": "스페셜타임스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95ZVVkZEZkX3loTmdXOGh4MGFlYXhIWjVxQkRmbEU3VVY4X2ppSlpraGpjNVdqeEhmVjd6S0NJWVNOMi1DNzMzSDdWZ2d3NHNTU1c2akxINlRzZmpqa0VuVlE0aF8wcjZwcTdiTzhnR05IRms?oc=5",
+     "time": "2026-12-15T07:22+09:00"
+    },
+    {
+     "title": "서학개미 숨통 트이나…월가 \"내년 S&P500 8500 뛴다\"",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdk9XRXlYWHFWd2h0V08yRl9XMEpydkl0X280NzJIWEdfdm9PUDB0U1JaQm1wcGhlSFhWUnNaekQwOGRTVHZBcHhPVDdKeExNRFktNkY0V3ZOZ2tFUkN3bWpCc3NqaGc0TFJ1Q05maUZzWmZYZGg5QXdCTmxCd21FWQ?oc=5",
+     "time": "2026-12-15T07:22+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] AI 투자·고금리 장기화 우려에 일제히 하락…나스닥 1.2%↓",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91VUVMWmZRUUdmdE04SUFNN0R6VDlxMWktcXFoa1ZmbzI4d0hoZ1J3V0JWSEhha3F3ejB6aFBTMWRVNHg5d1piLXB0MkhuWndDYWZGMV81bXlqUdIBWEFVX3lxTFBQNXo1UnQwdEJRTGNqeGhmQWJ0Nm9GamtLRXBxc3AtNEVNQVRKRUxJdEtaNm1nQ3FqZ29ZZGNCemJIc2kyMjBId3FEdmVOMDFtenNLV2FfVVg?oc=5",
+     "time": "2026-12-15T07:20+09:00"
+    },
+    {
+     "title": "비트코인 시세·리플 하락…미국증시 나스닥 반등 실패, 오늘 밤 PPI 발표",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wT0Fid2RZWVFpVFowdGItbEFCLUpJV2dTOTJKemUwaWVtOHQ5TU9jdlh3WnEyZV9zY1J0ZEU3Z2N2ZXdDamV3MWw5T2NPalZWWGRjb0J6am5BbmtEMDQxc1BldVlabmNEVGlUNml3eUlrUQ?oc=5",
+     "time": "2026-12-15T07:16+09:00"
+    }
+   ]
+  }
+ }
+}
