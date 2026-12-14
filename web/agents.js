@@ -334,15 +334,38 @@ function setupUI() {
 // ── 신호 성적표 (data/agents/score.json, score_signals.py 가 만듦) ──
 let SCORE = null;
 const ST_CLS = { 익절: "up", 손절: "dn", 시간: "", 진행중: "" };
+// 접힌 상태가 기본. 누르면 펼쳐지고, 신호 한 줄을 다시 누르면 그 신호의 가격·주의·원인이 보인다.
+// 2초마다 다시 그려도 펼친 칸이 닫히지 않게 열린 칸을 기억한다.
+const SCORE_OPEN = new Set();
+function scoreToggle(el) { el.open ? SCORE_OPEN.add(el.dataset.k) : SCORE_OPEN.delete(el.dataset.k); }
+const won0 = v => v == null ? "—" : Math.round(v).toLocaleString("ko-KR") + "원";
+function scoreItem(x) {
+  const k = "sig:" + x.id, end = x.status !== "진행중";
+  const kv = [
+    ["산 값", x.entry != null ? `${won0(x.entry)} <span class="sub2">(갭 ${pct(x["gap%"])})</span>` : `<span class="sub2">${esc(x.why_wait || "다음날 시가 기다리는 중")}</span>`],
+    ["익절선", won0(x.tgt_px)], ["손절선", won0(x.stop_px)],
+    ["3일 안 최고·최저", x["hi%"] != null ? `<span class="up">${pct(x["hi%"])}</span> / <span class="dn">${pct(x["lo%"])}</span>` : "—"],
+    ["지난 1년", esc(x.past || "—")],
+  ].map(([a, b]) => `<div><span>${a}</span><b>${b}</b></div>`).join("");
+  return `<details class="sig-it" data-k="${esc(k)}" ontoggle="scoreToggle(this)" ${SCORE_OPEN.has(k) ? "open" : ""}>
+    <summary><span class="d">${esc(x.date.slice(5).replace("-", "/"))}</span><span class="n"><b>${esc(x.name)}</b> <span class="sub2">${esc(SETUP_NAME[x.setup] || x.setup)}</span></span>
+      <span class="st ${ST_CLS[x.status] || ""}">${esc(x.status)}${!end && x.days ? ` ${x.days}일째` : ""}</span><span class="r ${cls(x["ret%"])}">${x["ret%"] == null ? "—" : pct(x["ret%"])}</span></summary>
+    <div class="sig-body"><div class="kv">${kv}</div>
+      ${x.cause ? `<div class="cause">🔍 <b>원인</b> ${esc(x.cause.text)}</div>` : ""}
+      ${(x.cautions || []).length ? `<div class="sub2" style="margin-top:6px">분석 때 적어 둔 걱정</div><ul>${x.cautions.map(c => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}
+    </div></details>`;
+}
 function scoreHTML() {
   if (!SCORE || !(SCORE.signals || []).length) return "";
-  const m = SCORE.summary || {};
-  const rows = SCORE.signals.slice(0, 12).map(x => `<tr><td class="num">${esc(x.date.slice(5))}</td><td><b>${esc(x.name)}</b><div class="sub2">${esc(SETUP_NAME[x.setup] || x.setup)}</div></td>
-    <td><span class="st ${ST_CLS[x.status] || ""}">${esc(x.status)}</span></td><td class="num ${cls(x["ret%"])}">${x["ret%"] == null ? "—" : pct(x["ret%"])}</td></tr>
-    ${x.cause ? `<tr class="sub"><td colspan="4">🔍 원인: ${esc(x.cause.text)}</td></tr>` : ""}`).join("");
-  return `<div class="card score"><h3>📊 신호 성적표 <span class="ref">다음날 시가에 샀다고 보고 3일 채점 · ${esc(SCORE.updated || "")}</span></h3>
-    <div class="total">신호 ${m.신호 || 0}번 · 끝남 ${m.끝남 || 0} → <b class="up">익절 ${m.익절 || 0}</b> · <b class="dn">손절 ${m.손절 || 0}</b> · 시간 ${m.시간 || 0}${m["평균%"] != null ? ` · 평균 <b class="${cls(m["평균%"])}">${pct(m["평균%"])}</b>` : ""}</div>
-    <table>${rows}</table></div>`;
+  const m = SCORE.summary || {}, all = SCORE.signals;
+  const going = all.filter(x => x.status === "진행중"), done = all.filter(x => x.status !== "진행중");
+  const group = (t, xs) => xs.length ? `<div class="sig-g">${t} <span class="sub2">${xs.length}개</span></div>${xs.map(scoreItem).join("")}` : "";
+  return `<details class="card score" data-k="score" ontoggle="scoreToggle(this)" ${SCORE_OPEN.has("score") ? "open" : ""}>
+    <summary><h3>📊 신호 성적표</h3>
+      <div class="total">끝난 ${m.끝남 || 0}번 → <b class="up">익절 ${m.익절 || 0}</b> · <b class="dn">손절 ${m.손절 || 0}</b> · 시간 ${m.시간 || 0}${m["평균%"] != null ? ` · 평균 <b class="${cls(m["평균%"])}">${pct(m["평균%"])}</b>` : ""} · 진행 중 ${going.length}</div>
+      <span class="more">눌러서 자세히</span></summary>
+    <div class="sub2" style="margin:6px 0 2px">다음날 시가에 샀다고 보고 3거래일 동안 익절선(+1.5×ATR)·손절선(−1×ATR) 중 먼저 닿은 쪽으로 채점 · ${esc(SCORE.updated || "")}. 종목을 누르면 가격·걱정·원인이 보여요.</div>
+    ${group("⏳ 진행 중", going)}${group("✅ 끝남", done)}</details>`;
 }
 getJSON("../data/agents/score.json").then(d => { SCORE = d; st.cardsHTML = null; if (st.view) drawCards(st.view); });
 
