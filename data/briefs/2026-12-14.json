@@ -94,6 +94,326 @@
      "time": "2026-12-13T22:39+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-14T12:14+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5159.14,
+     "chg": 1.87,
+     "date": "2026-12-14",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "코스닥",
+     "value": 732.76,
+     "chg": 3.51,
+     "date": "2026-12-14",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1320.66,
+     "chg": -0.4,
+     "date": "2026-12-14"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[오전시황] 코스피 5100선 회복…항공·보안株 '급등'",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rT3pBclFvNUN5OWVOOG5HZ2N0Mk00THlwTUotUDFXVWdNTXZhWUUxOFVXNUQ5MEVORVZWdFhjazZLQlZwTFJpdWUxRFBIRHdNTjJBY0pFU1NMZw?oc=5",
+     "time": "2026-12-14T11:13+09:00"
+    },
+    {
+     "title": "증시 조정에도 저PBR 지주株 담은 기관…외국인은 순매도",
+     "source": "브릿지경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNaVlldWF0bklUOU92VGczSU1pUlNNenZsQkV3cGdEd2dhZkxyWEw5OUVfN0lfTHNwYWs4cGx3S0NhR213ZjVMSHFqRnBuT3R4TndrVjVBeW1Zdw?oc=5",
+     "time": "2026-12-14T11:06+09:00"
+    },
+    {
+     "title": "[장중수급포착] 세미파이브, 외국인/기관 동시 순매수… 주가 +5.86%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93a0o2c21ISE14V3dDV0pDaHNBb2Y1cVpEZFJZREh6cnRERW1YQXc0aWJBLW5Lc213ZndEMVZZaGtmWm5xcXhlUDdwWDNGb2tlNlhxbWl5MjQ4YWN6?oc=5",
+     "time": "2026-12-14T10:20+09:00"
+    },
+    {
+     "title": "[장중수급포착] SK하이닉스, 외국인/기관 동시 순매수… 주가 +4.46%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mTGVHN1JKSFhtWmIyM3J4RkVpa1lDZGpRYTQ0NjluUzRZVjNKcEk3VlJIOExDRXFVWFNid3poS05ldjZDS0d3YTZjSkdUZXZFM1pjSXhlanRGLVRi?oc=5",
+     "time": "2026-12-14T10:19+09:00"
+    },
+    {
+     "title": "[장중수급포착] 네오오토, 외국인/기관 동시 순매수… 주가 +4.34%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IX0NVU0ZScVlJU1lWZ1R5X21fbHRoMTRfWnJzY1RHeDhSenctaVlmM1FON01nMTZtNDM5UzducGROMWpOQWxYUEVkUTBtMFl4YVNsaUNqaWRQQjZD?oc=5",
+     "time": "2026-12-14T10:19+09:00"
+    },
+    {
+     "title": "[장중수급포착] 카페24, 외국인/기관 동시 순매수… 주가 +2.85%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LanQ0Wk5zWDBGcWd4R2tvdWhLZ0VuLXB6VHdOM0lMMC1RSEl2Wno3QnZNM2p5ZnNfdlhZSE9QNjg5eHRDbDU2NGFKYUdZZnNRYUR0dzRCUVZucXNR?oc=5",
+     "time": "2026-12-14T10:19+09:00"
+    },
+    {
+     "title": "[장중수급포착] 폴라리스AI핸디, 외국인/기관 동시 순매수… 주가 +4.68%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Na0E1SE94UldtbVFpVG5NamU5N0dwZnE5a2VRUFpHU0tpYnRXXzd3b0REMDhiejFFYjhGcTNHLWx2TEptUjJSVl9XdUt5SXBKbmpXZkVROXlpaElV?oc=5",
+     "time": "2026-12-14T10:19+09:00"
+    },
+    {
+     "title": "[장중수급포착] 지아이이노베이션, 외국인/기관 동시 순매수… 주가 +7.53%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43dHdKelNXNHllQkVYSWRWU1Q2czFqeGVDYnRmeEV2cDlHcDRUNmowQ1ZteFYwWWE1TzhiSXhOVkhQdVpFMDJZazFpSndONlI5cTBJclk3RnBFaXJu?oc=5",
+     "time": "2026-12-14T10:19+09:00"
+    },
+    {
+     "title": "[장중수급포착] 루닛, 외국인/기관 동시 순매수… 주가 +4.41%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MWEczV0NBT19UTnZ4cTZZVWJzLWVQZ2dWV3VqcXlCZzR4ZDZST3dsQW95MFNhTkFrZWhvNVNpanE4Nm5mN1JLNWlLOGNKekdNUC1IN185LXBBeDVK?oc=5",
+     "time": "2026-12-14T10:19+09:00"
+    },
+    {
+     "title": "[장중수급포착] 오로라, 외국인/기관 동시 순매수… 주가 +17.50%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SUlZkR2JrcVUydFk3ZkNkLW5obTk3T3BsRmwwSmZrM2ZlUVRrZFZrWG5fOHVvaENiWWhvY1FnTkpWaGMtYTFsQjhib1pLM3BnUDRTaTAybzlndURE?oc=5",
+     "time": "2026-12-14T10:19+09:00"
+    },
+    {
+     "title": "[장중수급포착] 에이치브이엠, 외국인/기관 동시 순매수… 주가 +4.66%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRTW1SQUNtaEJRNGowRmwtbHB0dWtoTzF2LUdMYUlOWDFlU0NxMW13UzhabnhGdWdjLUM2Sm1IVGRFSm1uQmlzbHp3bk8zLW9veDY4cnZGbmlnWEZI?oc=5",
+     "time": "2026-12-14T10:19+09:00"
+    },
+    {
+     "title": "유가 급락에 美 AI반도체 반등…코스피 2% 상승, 5100선 회복[개장시황]",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HX0FsaWt4OHl6Q0FEMnJKNnpCa1ZwUFlRSG9GSTVnVlBKcksxZGlMYWp5Q3lscmdtMUZ2bzd6dTlXcUNlWWExYjBHVU83ODhGSW5lU1l2RC1DZGs?oc=5",
+     "time": "2026-12-14T09:21+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "소프트웨어",
+     "chg": 20.44,
+     "amt": 10650,
+     "top": [
+      "엔키화이트햇",
+      "안랩",
+      "지니언스"
+     ]
+    },
+    {
+     "name": "창업투자",
+     "chg": 15.81,
+     "amt": 2001,
+     "top": [
+      "미래에셋벤처투자",
+      "SV인베스트먼트",
+      "아주IB투자"
+     ]
+    },
+    {
+     "name": "생물공학",
+     "chg": 12.7,
+     "amt": 2469,
+     "top": [
+      "디앤디파마텍",
+      "알테오젠",
+      "에이비엘바이오"
+     ]
+    },
+    {
+     "name": "자동차부품",
+     "chg": 7.82,
+     "amt": 3970,
+     "top": [
+      "화신정공",
+      "현대모비스",
+      "삼현"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": 6.57,
+     "amt": 7068,
+     "top": [
+      "한국전자인증",
+      "한국정보통신",
+      "LG씨엔에스"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "전기장비",
+     "chg": -0.68,
+     "amt": 1674,
+     "top": [
+      "효성중공업",
+      "HD현대일렉트릭",
+      "LS ELECTRIC"
+     ]
+    },
+    {
+     "name": "은행",
+     "chg": 0.48,
+     "amt": 1662,
+     "top": [
+      "KB금융",
+      "신한지주",
+      "하나금융지주"
+     ]
+    },
+    {
+     "name": "기계",
+     "chg": 1.49,
+     "amt": 3596,
+     "top": [
+      "레인보우로보틱스",
+      "로보티즈",
+      "두산에너빌리티"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 4.29,
+     "amt": 16588,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "삼성전자",
+     "code": "005930",
+     "chg": 0.68,
+     "amt": 14293,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 30.0,
+     "amt": 3956,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 22.33,
+     "amt": 2198,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "삼성SDI",
+     "code": "006400",
+     "chg": 7.06,
+     "amt": 1836,
+     "industry": "전기제품"
+    },
+    {
+     "name": "삼성전기",
+     "code": "009150",
+     "chg": 1.9,
+     "amt": 1393,
+     "industry": "전자장비와기기"
+    },
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 9.99,
+     "amt": 1370,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "대한항공",
+     "code": "003490",
+     "chg": 5.75,
+     "amt": 1346,
+     "industry": "항공사"
+    },
+    {
+     "name": "한국전자인증",
+     "code": "041460",
+     "chg": 21.96,
+     "amt": 1279,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "엑스게이트",
+     "code": "356680",
+     "chg": 9.17,
+     "amt": 1214,
+     "industry": "소프트웨어"
+    }
+   ],
+   "hot": [
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 30.0,
+     "amt": 3956,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "삼성SDI",
+     "code": "006400",
+     "chg": 7.06,
+     "amt": 1836,
+     "industry": "전기제품"
+    },
+    {
+     "name": "한국전자인증",
+     "code": "041460",
+     "chg": 21.96,
+     "amt": 1279,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "화신정공",
+     "code": "126640",
+     "chg": 20.08,
+     "amt": 1065,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "SV인베스트먼트",
+     "code": "289080",
+     "chg": 25.2,
+     "amt": 621,
+     "industry": "창업투자"
+    },
+    {
+     "name": "라온시큐어",
+     "code": "042510",
+     "chg": 17.14,
+     "amt": 502,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "디앤디파마텍",
+     "code": "347850",
+     "chg": 14.54,
+     "amt": 497,
+     "industry": "생물공학"
+    },
+    {
+     "name": "알테오젠",
+     "code": "196170",
+     "chg": 7.53,
+     "amt": 480,
+     "industry": "생물공학"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
