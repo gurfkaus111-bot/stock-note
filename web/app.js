@@ -491,8 +491,20 @@ function drawScore() {
   const sc = state.score;
   if (!sc || !sc.rows?.length) { $("score").innerHTML = `<div class="sub" style="margin:10px 0 0">아직 채점할 평가가 없어요. 평가하고 3거래일이 지나면 자동으로 채점돼요.</div>`; return; }
   const box = k => { const x = sc.summary[k] || { n: 0, hit: 0 }; return `<div>${k} 적중<b>${x.n ? Math.round(x.hit / x.n * 100) + "%" : "—"}</b>${x.hit}/${x.n}건</div>`; };
+  // 날짜 → 종목 순. 끝난 것만 결과를 보여 주고, 기다리는 건 이름만 한 줄로 묶는다.
+  const rows = sc.rows.filter(r => r.rating !== "보류").sort((a, b) => b.ref_date.localeCompare(a.ref_date) || a.name.localeCompare(b.name));
+  const done = rows.filter(r => r.status === "끝"), wait = rows.filter(r => r.status !== "끝");
+  const d5 = s => s.slice(5).replace("-", "/");
+  const row = r => `<div class="sc-row"><span class="d">${d5(r.ref_date)}</span><span class="n">${esc(r.name)}</span>
+    <span class="rt ${r.rating === "추천" ? "up" : "dn"}">${esc(r.rating)}</span><span class="${cls(r.ret3)} v">${pct(r.ret3, 1)}</span>
+    <span class="h ${r.hit ? "ok" : "no"}">${r.hit ? "맞음" : "틀림"}</span></div>`;
+  const byDay = {};
+  wait.forEach(r => (byDay[r.ref_date] ||= []).push(r.name));
   $("score").innerHTML = `<div class="score-big">${box("추천")}${box("비추천")}</div><div class="sub">${esc(sc.rule)}</div>` +
-    sc.rows.filter(r => r.rating !== "보류").reverse().slice(0, 12).map(r => `<div class="srow"><span>${esc(r.name)} <span class="sub">${esc(r.rating)}</span></span><span>${r.status === "끝" ? `<span class="${cls(r.ret3)}">${pct(r.ret3, 1)}</span> ${r.hit == null ? "" : r.hit ? "✓" : "✗"}` : `<span class="sub">채점 대기</span>`}</span></div>`).join("");
+    (done.length ? `<div class="sc-h">채점 끝난 평가 <span class="sub">${done.length}건 · 최근 순</span></div>${done.slice(0, 8).map(row).join("")}
+      ${done.length > 8 ? `<details class="sc-more"><summary>나머지 ${done.length - 8}건 더 보기</summary>${done.slice(8).map(row).join("")}</details>` : ""}` : "") +
+    (wait.length ? `<details class="sc-more"><summary>채점 기다리는 평가 ${wait.length}건 (평가하고 3거래일 뒤 채점)</summary>
+      ${Object.entries(byDay).map(([d, ns]) => `<div class="sc-wait"><span class="d">${d5(d)}</span> ${ns.map(esc).join(" · ")}</div>`).join("")}</details>` : "");
 }
 function drawNotes() {
   const ns = [...(state.latest?.notes || [])];
