@@ -124,6 +124,323 @@
      "time": "2026-12-15T07:16+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-15T12:13+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 4955.19,
+     "chg": -3.43,
+     "date": "2026-12-15",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "코스닥",
+     "value": 724.42,
+     "chg": -1.33,
+     "date": "2026-12-15",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1334.25,
+     "chg": 0.83,
+     "date": "2026-12-15"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[장중수급포착] 앱클론, 외국인/기관 동시 순매수… 주가 +6.42%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LcUt6Mll5amZVMUZvYXBXS1dEZkpZMUd0Y2JTYzc5RkVWdFQ5UGl4WWZDQzhvaWx0ZW14elFGdllwR0RBSXRYNDVPNG1GamtacXZrQUhMM1hrX1hR?oc=5",
+     "time": "2026-12-15T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 쏘닉스, 외국인/기관 동시 순매수… 주가 +10.80%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EYWg5Q2pOb0tGdllTZWcya3h1MlZsTTNKTVBPSWl5TkZSLTJFcHFyblRyOUh5TWtaSnFQcGIxaDZvTzIwbkkzM3J6Q2dtVXpwMDRTOVc3dDdvZnpL?oc=5",
+     "time": "2026-12-15T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 에이치브이엠, 외국인/기관 동시 순매수… 주가 +6.73%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GbVEwX1FCUE1jcmRDS25BNDBYeERKWVFBMlhQRWdwTWh4SEZjejZzY2lXZlp4QUk0akpJVzEySjIwZEpIUHdBVHNabVdNYnJtaHhYeWRGbnl2MnBB?oc=5",
+     "time": "2026-12-15T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 디에스엠, 외국인/기관 동시 순매수… 주가 +8.03%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrMzNpMzQ0NEtTUFZLcjdUZDJtTnpZRDdDSFdoUU5oQ1ZKRWZscFlXSXh5STctck9RVnlnNW5aT2pYc3FEcDZBbnk4YW1NS1hVd3VXOU5FZUo5Zm12?oc=5",
+     "time": "2026-12-15T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 오픈놀, 외국인 6일 연속 순매수행진... 주가 +5.96%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGZTdBTlFZamxxT0tjdTFRRmcwZ1lsTHdkMnZocGJIRWNVVVdQbm5hY0xyejY1WHhDSjNYYktWaHBEMUhuMTJGVFBiQnBSWVBJZ3VXTUZ2d3lBZXNz?oc=5",
+     "time": "2026-12-15T11:30+09:00"
+    },
+    {
+     "title": "[특징주] 신한·하나 7%대 급락…시장금리 하락이 원인",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaXFhUkp0THd6OGxad05MUzFnZGg0SC11SlJrZUFKZjh5dzlZd2lWZzdyeVVtUGFVLXJkODRyN005cmw1MEN3RDIzRzFqbXdVUkcwN2hIZU9hNUtiWlREYWRVOTFDMjZf?oc=5",
+     "time": "2026-12-15T11:19+09:00"
+    },
+    {
+     "title": "코스피 오전 장중 5000선 하회…외국인 1조원대 순매도",
+     "source": "제주교통복지신문",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpMVNuazVPb0g2S3JrWGE4ckdsMk83VWxCdEtlSGhxLUd3Wk00U2J4SHdEcUh5aGs4TlNJMU1LMnpBeHl6QXg3R2U4Sl81bGRGV1BsZHFCTjFjbnZ5ekZwRw?oc=5",
+     "time": "2026-12-15T11:17+09:00"
+    },
+    {
+     "title": "[오전시황]코스피 5000선 붕괴…SK하이닉스 4%·하나금융지주 8% 급락",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iZUl0dTZuSGRTWEFoNTN4RElVU1hwVFlJa1RWYk8tMzljaVNCMlRtR29jTXdqYjY5dS0wY2lkQU9lUU1HVHRIelhOcHN2UGRKeVRNUWRmdmFFUQ?oc=5",
+     "time": "2026-12-15T10:29+09:00"
+    },
+    {
+     "title": "코스피, 외국인 1조 매도에 2%대 하락…5000 붕괴 [fn오전시황]",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqRzR3UWxvRmJlWkgtSUY2VDdzUzdTWWpzeDhScWdEMEhDNXozV0RWcGJIR283NTRSMGJhVzVOMG9XSUdsRFJQTE10MXFOTzJMbnE0WnJnUHNGZw?oc=5",
+     "time": "2026-12-15T10:16+09:00"
+    },
+    {
+     "title": "[장중수급포착] RF머트리얼즈, 외국인/기관 동시 순매수… 주가 +1.64%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13dGxTTWwwS19BbkRKOTZNbUFvWjZ3MEo1VGVETlYyWk5sYW94ZjZsOExZZ1dqa0Q4NGN3WURKNjczUUdsT2luRGpmankyQTNuM1NFY2JFVGljX2tt?oc=5",
+     "time": "2026-12-15T10:15+09:00"
+    },
+    {
+     "title": "[장중수급포착] 큐리언트, 외국인/기관 동시 순매수… 주가 +8.20%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tNEwwcnNOQ3dwYXBEZzZkYmR2dm5QanoyazNucXU0UTNPVWROek1ZbnF6cnRPNXpUVk9IVGlqVUNKN3lIaDhJZ1paRlhfZjlLTk8tRW1tMXZfUFUz?oc=5",
+     "time": "2026-12-15T10:15+09:00"
+    },
+    {
+     "title": "[장중수급포착] 케이씨텍, 외국인/기관 동시 순매수… 주가 +5.44%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuVm9lUGZXeFE2QVR0SUEwZTFYS0wyek9JdXk2amh1bzZPeWQ3SHlSYlBBWlI1Wi1JXzhaZU9RYVBvS3Y3MjhxSFFlSWZYQ3IwbzBjVU5BNF9XTDNN?oc=5",
+     "time": "2026-12-15T10:15+09:00"
+    },
+    {
+     "title": "[장중수급포착] HD현대에너지솔루션, 외국인/기관 동시 순매수… 주가 +2.07%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hdjNoRVVEWEJmTHFtTnNIaldCb0syYTNDdDNzYmpGRWsxTFNQem5yS05aaU9EQzhzTVRwdTFhaVpqLS1xM1hUVkFSX3l3X2ZvV3pRYVoxazhhOGRW?oc=5",
+     "time": "2026-12-15T10:15+09:00"
+    },
+    {
+     "title": "[장중수급포착] 루닛, 외국인/기관 동시 순매수… 주가 +6.22%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VV3pLSFlLbS1SU3lweWJPekxTUXR6c2h5eUNHQWVWZXJDRU9kNUJVdW1WTzB2d0syUUQ0QXBlVUV5ZFcwMnMwQXMwTFRuNEVsYkE5aTdTaGVPVmZs?oc=5",
+     "time": "2026-12-15T10:15+09:00"
+    },
+    {
+     "title": "오전에 팔아라? 뒷심 부족한 코스피",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wUzRrYy13MlBuX0JsM3VYYnZsdnVwTERWQmFaek1vclFna25LQUlBNUlNRy1SODR5dmV0MlFBSmZtUWlHT2JqU2JtNDdCY0JPTWR2OEllbHIwZw?oc=5",
+     "time": "2026-12-14T18:17+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "소프트웨어",
+     "chg": 3.24,
+     "amt": 10902,
+     "top": [
+      "엔키화이트햇",
+      "안랩",
+      "인텔리빅스"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": 2.59,
+     "amt": 6159,
+     "top": [
+      "삼성에스디에스",
+      "빅웨이브로보틱스",
+      "LG씨엔에스"
+     ]
+    },
+    {
+     "name": "기계",
+     "chg": 2.0,
+     "amt": 3497,
+     "top": [
+      "레인보우로보틱스",
+      "에이엘로봇",
+      "두산에너빌리티"
+     ]
+    },
+    {
+     "name": "통신장비",
+     "chg": 1.67,
+     "amt": 1888,
+     "top": [
+      "RFHIC",
+      "아이씨티케이",
+      "대한광통신"
+     ]
+    },
+    {
+     "name": "우주항공과국방",
+     "chg": 1.09,
+     "amt": 2290,
+     "top": [
+      "하나에어로",
+      "한화에어로스페이스",
+      "한화시스템"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "은행",
+     "chg": -8.61,
+     "amt": 5153,
+     "top": [
+      "하나금융지주",
+      "KB금융",
+      "신한지주"
+     ]
+    },
+    {
+     "name": "석유와가스",
+     "chg": -3.72,
+     "amt": 1766,
+     "top": [
+      "S-Oil",
+      "SK",
+      "GS"
+     ]
+    },
+    {
+     "name": "생물공학",
+     "chg": -3.43,
+     "amt": 1645,
+     "top": [
+      "에이비엘바이오",
+      "알테오젠",
+      "디앤디파마텍"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 4.53,
+     "amt": 5893,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "매드업",
+     "code": "0039P0",
+     "chg": 22.91,
+     "amt": 1339,
+     "industry": "광고"
+    },
+    {
+     "name": "에스피지",
+     "code": "058610",
+     "chg": 5.91,
+     "amt": 865,
+     "industry": "전기제품"
+    },
+    {
+     "name": "삼현",
+     "code": "437730",
+     "chg": 1.34,
+     "amt": 821,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 1.26,
+     "amt": 808,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "인텔리빅스",
+     "code": "420610",
+     "chg": 20.85,
+     "amt": 794,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "빅웨이브로보틱스",
+     "code": "0035S0",
+     "chg": 0.68,
+     "amt": 790,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "레인보우로보틱스",
+     "code": "277810",
+     "chg": 3.72,
+     "amt": 717,
+     "industry": "기계"
+    },
+    {
+     "name": "주성엔지니어링",
+     "code": "036930",
+     "chg": 0.14,
+     "amt": 673,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "하나에어로",
+     "code": "271160",
+     "chg": 10.62,
+     "amt": 615,
+     "industry": "우주항공과국방"
+    }
+   ],
+   "hot": [
+    {
+     "name": "매드업",
+     "code": "0039P0",
+     "chg": 22.91,
+     "amt": 1339,
+     "industry": "광고"
+    },
+    {
+     "name": "인텔리빅스",
+     "code": "420610",
+     "chg": 20.85,
+     "amt": 794,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "RFHIC",
+     "code": "218410",
+     "chg": 5.46,
+     "amt": 520,
+     "industry": "통신장비"
+    },
+    {
+     "name": "쿠콘",
+     "code": "294570",
+     "chg": 20.77,
+     "amt": 435,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "루닛",
+     "code": "328130",
+     "chg": 7.18,
+     "amt": 345,
+     "industry": "건강관리기술"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
