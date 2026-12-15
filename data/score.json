@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:39+09:00",
+ "updated": "2026-12-16T08:03+09:00",
  "summary": {
   "추천": {
    "n": 4,
@@ -1052,7 +1052,7 @@
    "rating": "보류",
    "ref_date": "2026-12-10",
    "status": "끝",
-   "ret3": -8.3,
+   "ret3": -8.22,
    "max3": -2.39,
    "hit": null
   },
@@ -1063,7 +1063,7 @@
    "rating": "보류",
    "ref_date": "2026-12-10",
    "status": "끝",
-   "ret3": -6.22,
+   "ret3": -6.01,
    "max3": -4.15,
    "hit": null
   },
@@ -1074,7 +1074,7 @@
    "rating": "보류",
    "ref_date": "2026-12-10",
    "status": "끝",
-   "ret3": -0.66,
+   "ret3": -0.17,
    "max3": 2.64,
    "hit": null
   },
@@ -1096,7 +1096,7 @@
    "rating": "보류",
    "ref_date": "2026-12-10",
    "status": "끝",
-   "ret3": 1.07,
+   "ret3": 0.98,
    "max3": 5.66,
    "hit": null
   },
@@ -1107,7 +1107,7 @@
    "rating": "보류",
    "ref_date": "2026-12-10",
    "status": "끝",
-   "ret3": -6.5,
+   "ret3": -6.62,
    "max3": -2.86,
    "hit": null
   },
@@ -1140,7 +1140,7 @@
    "rating": "보류",
    "ref_date": "2026-12-10",
    "status": "끝",
-   "ret3": 1.41,
+   "ret3": 1.61,
    "max3": 3.02,
    "hit": null
   },
@@ -1151,7 +1151,7 @@
    "rating": "추천",
    "ref_date": "2026-12-10",
    "status": "끝",
-   "ret3": 9.73,
+   "ret3": 9.91,
    "max3": 10.63,
    "hit": true
   },
@@ -1173,7 +1173,7 @@
    "rating": "보류",
    "ref_date": "2026-12-10",
    "status": "끝",
-   "ret3": -7.16,
+   "ret3": -7.02,
    "max3": 0.83,
    "hit": null
   },
@@ -1206,7 +1206,7 @@
    "rating": "보류",
    "ref_date": "2026-12-10",
    "status": "끝",
-   "ret3": -5.67,
+   "ret3": -5.21,
    "max3": -2.1,
    "hit": null
   },
@@ -1217,7 +1217,7 @@
    "rating": "보류",
    "ref_date": "2026-12-10",
    "status": "끝",
-   "ret3": -3.77,
+   "ret3": -3.95,
    "max3": 0.75,
    "hit": null
   },
@@ -1229,7 +1229,7 @@
    "ref_date": "2026-12-11",
    "status": "대기",
    "ret3": null,
-   "max3": 7.84,
+   "max3": 8.39,
    "hit": null
   },
   {
@@ -1240,7 +1240,7 @@
    "ref_date": "2026-12-11",
    "status": "대기",
    "ret3": null,
-   "max3": 2.81,
+   "max3": 3.88,
    "hit": null
   },
   {
@@ -1273,7 +1273,7 @@
    "ref_date": "2026-12-11",
    "status": "대기",
    "ret3": null,
-   "max3": 6.68,
+   "max3": 8.3,
    "hit": null
   },
   {
@@ -1648,6 +1648,248 @@
    "status": "대기",
    "ret3": null,
    "max3": 1.38,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "ANT",
+   "name": "앤트로픽",
+   "rating": "보류",
+   "ref_date": "2026-12-14",
+   "status": "대기",
+   "ret3": null,
+   "max3": 7.0,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "SPCX",
+   "name": "스페이스X",
+   "rating": "추천",
+   "ref_date": "2026-12-14",
+   "status": "대기",
+   "ret3": null,
+   "max3": 2.33,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "NVDA",
+   "name": "엔비디아",
+   "rating": "비추천",
+   "ref_date": "2026-12-14",
+   "status": "대기",
+   "ret3": null,
+   "max3": -0.04,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "BE",
+   "name": "블룸에너지",
+   "rating": "비추천",
+   "ref_date": "2026-12-14",
+   "status": "대기",
+   "ret3": null,
+   "max3": 4.47,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "NBIS",
+   "name": "네비우스",
+   "rating": "비추천",
+   "ref_date": "2026-12-14",
+   "status": "대기",
+   "ret3": null,
+   "max3": 8.16,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "rating": "비추천",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "000660",
+   "name": "SK하이닉스",
+   "rating": "비추천",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "009150",
+   "name": "삼성전기",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "278470",
+   "name": "에이피알",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "347700",
+   "name": "스피어",
+   "rating": "추천",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "126340",
+   "name": "비나텍",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "010170",
+   "name": "대한광통신",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "053800",
+   "name": "안랩",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "150900",
+   "name": "파수AI",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "098460",
+   "name": "고영",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "277810",
+   "name": "레인보우로보틱스",
+   "rating": "추천",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "005380",
+   "name": "현대차",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "012450",
+   "name": "한화에어로스페이스",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "373220",
+   "name": "LG에너지솔루션",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "006400",
+   "name": "삼성SDI",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "298040",
+   "name": "효성중공업",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "267260",
+   "name": "HD현대일렉트릭",
+   "rating": "보류",
+   "ref_date": "2026-12-15",
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   }
  ],
