@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-17",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-17T07:26+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 23448.5,
+     "chg": 1.48,
+     "date": "2026-12-16"
+    },
+    {
+     "name": "S&P 500",
+     "value": 6974.08,
+     "chg": 1.17,
+     "date": "2026-12-16"
+    },
+    {
+     "name": "다우존스",
+     "value": 47916.42,
+     "chg": 0.43,
+     "date": "2026-12-16"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1354.8,
+     "chg": 2.39,
+     "date": "2026-12-16"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "뉴욕증시, 반도체주 급반등에 일제히 상승…나스닥 1.48%↑",
+     "source": "산경투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wdjdiWXVJS1RYM3BnelNOUVhLaURHZFlhbTVpaHdnakhOd1lDR1FSOUZERTFpME5iVWR0MFRvZ21fTDZEeTlvSWI2Z1loX0UtOGVUbmJreG1FNHNKWlpQS1NKeFpOWWNlUGtnMzBpdEfSAXRBVV95cUxQVk5qQ3pwcThMNzJRWmh1Q2VFS3UtYmFOOFQ1S2dxellEN1NtaURObjVGbTBSVXZaNlBGYnU3TXhQR1FEZjQ0Wlc5Y3VOdGhpSGdGUW41Sl9ZOWtLeDFWZDhEOVc0enZ5b2xVU1MtMWttV2Nybg?oc=5",
+     "time": "2026-12-17T07:15+09:00"
+    },
+    {
+     "title": "뉴욕 3대 지수 일제히 상승…나스닥 1.48%↑ 반도체 주도",
+     "source": "스페셜타임스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mRk51eGx0TGFDeXgwREtUYkROSUlZcFJaZ2xwbnlXNUtUNWhFTUdGOWlZT2dPQzN1SERIdW9veFoxSFNYSkdpRmpsdk5oSDhNMEhLbC1JcjFZZ0lQUHFtMFp0NGVITmh1U3lDNzlraWx1R3c?oc=5",
+     "time": "2026-12-17T07:10+09:00"
+    },
+    {
+     "title": "AI 반도체 훈풍에 뉴욕증시 반등…나스닥 1.48% 상승",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54N2p6VmJ4YzQtanhqVTdDWUZjYzVOaFlEbXpJOXdJeDgybk1BZ3RjSjd3bkNfVkc1X0hBSXpGQ2JDQm9vSERSQXo3RQ?oc=5",
+     "time": "2026-12-17T07:10+09:00"
+    },
+    {
+     "title": "반도체 훈풍에 사흘만에 반등…나스닥 1.5%↑[뉴욕마감]",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16ZFR0MTR3MEF4NzVWbk83QkthWkVhUUpYejhiQTJicDIzWG1wdVk0VndJWURrYnFkZ1VJZW14MjB6VDh5ckVmUzBsZGxrZW9zSDZVdllQN3pXVXQxTWQwbGhwR1BpMW9h0gFuQVVfeXFMTkMxdTlGUlRhUmJLdDA4NHFWdGRBRzhabEdvcEpFaHp1SzZVNW0tOE54S3NJTUxpak9uOWxfV1hvU1VkdjY2MWFpbEpBYkFhdU02eHpQOERDRTllRDA1VTdBbE5naTJjWXJKaHdsTGc?oc=5",
+     "time": "2026-12-17T07:06+09:00"
+    },
+    {
+     "title": "미·중 반도체 협력 기대에 뉴욕증시 반등",
+     "source": "경북매일",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xVWNWcUEwbjZwaGEyaEVhRlhfX2M3aVNacVhueVlZbzloci1FeTNqUDJLS05pT2JwOFV5Uk5LUVU2VFFTYzVyS1VWdEg4eGFySDdiOGlFVlE1Zw?oc=5",
+     "time": "2026-12-17T07:03+09:00"
+    },
+    {
+     "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑(종합)",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Rjgtd1dYWVdXTW9DOXRmOEx4U3NoNVpmQUNfYXFUTDJtTTJqLVpmcFcydXlVM3NoQXVCRktkTlpfR1pmSlBjdkZUUHJ0cVRVN2ZUdGZEYU5qMlk?oc=5",
+     "time": "2026-12-17T07:00+09:00"
+    },
+    {
+     "title": "뉴욕증시, 반도체주 강세에 3대 지수 상승 마감…나스닥 1.48%↑",
+     "source": "증권일보",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZbTlkVWlUTVAyS1ZDaDczQVc1cUNUNVFxTnJsR1JpWHdoLW1BSUF5ZmNkaXBVekswVk03ZTJjM3hnSDQtZ0p6Z3Nic3d2QjcyZ2ZqMTRDNXFNOGpSS2VyUQ?oc=5",
+     "time": "2026-12-17T06:56+09:00"
+    },
+    {
+     "title": "[뉴욕증시]기술주 급등에 일제히 상승 마감…나스닥 1.48% ↑",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMRUVyaUgxa1NXR3BNUy14enFGVDhLN2N6VG9ELVZYVTJXbUdzTWdSNGZBdEVYRTUxcTRVQ1ZOZVlzb001Ry12enlZb0FNLXN3cG1mUldHbWNBVVlpM3FTNQ?oc=5",
+     "time": "2026-12-17T06:49+09:00"
+    },
+    {
+     "title": "반도체 반등에 뉴욕증시 모처럼 웃었다…나스닥 1.48%↑",
+     "source": "뉴시안",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XNXJkYXpxeURnMk1vUF9HY0ttTjZ4dGMtZ09XR3U1TWJvcHB4dmdrbGdVaVp6VkNhaGM2bzZNTkpMdkNKMnYxbzFZUm5fRzBLT1BTcF9GaW94djBBd2lFNXdyZ2RZLXIzd2FVMQ?oc=5",
+     "time": "2026-12-17T06:48+09:00"
+    },
+    {
+     "title": "[뉴욕증시] 美·中 반도체 훈풍 상승 마감, 필리 6% 급등···은행주 반등",
+     "source": "서울파이낸스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tVUZINElqWXNEU1dPN3NiWXdNSnltR0xTYTJEdy1kMkFHSDgwcVJqUkxrN0hpTzFfWVBxTHphelBlRVowalg2RURLWEI2YS14Q1RjNk5HODJEb29vdmZfb3FOdkJzX3FEdnc?oc=5",
+     "time": "2026-12-17T06:44+09:00"
+    },
+    {
+     "title": "마이크론-애플 계약·中 협력설 훈풍...나스닥 급등[데일리국제금융]",
+     "source": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fVnBnaXFUVGdDb3VZWHpYY3JONG5ja3BmekVTZkF6WXJ5TTJvU0VxQUcxVER2M0lpdnVwLXFBSDh4OFB2VGgwUFA2bmVDSl90aVHSAVNBVV95cUxOY21fZDVxVXhBZHZVRVg5Nzd1UUZfUTJSNWM5dWJmQjA1eENSR2tsRk5PckhqQ2RqMjhPNEVrNmdoQ0dVeVFPVmtQRzhldzljd0JSaw?oc=5",
+     "time": "2026-12-17T06:43+09:00"
+    },
+    {
+     "title": "“너무 떨어졌나” 반도체 반등에 모처럼 웃은 美증시 [월가월부]",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Tc3pvd2JxMEI0NW5QM3VjT2RWZGFyVXBNT19Bck0wQzZGR3hmcnptcExfaEt2SWVrVGJTOHR4SXZWVkdnMHlqX2ZfelpEcldTVFE?oc=5",
+     "time": "2026-12-17T06:42+09:00"
+    },
+    {
+     "title": "[속보] 뉴욕증시, AI 반도체주 강세에 반등⋯마이크론, 애플 계약 훈풍에 7.87%↑",
+     "source": "데일리안",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSnRuSThuR3RpZDN4U01yNzRQTHJJOGIyNHlqLWR6TzZOUHRoNlRWNXFacUN6M25NNkxVbmdyRDdKZWVVRlQyRlBmb2JuMDluRE1vazFDYmFaVXdUd0lfREREcFBTRFdseGJjYzRVQmphbE5FSXM3T2xELVJuWTlwanRXYkFYdkhsa1hRX18yNTM5S2h3T3NoUDh1c3J2NExDaEJfOV9teVRCelZtVUgyTEw0ZDVKa01KaFEteVN5dTBYVDhJdkVfeWJGVHJtNTUxY2tfcXJxMXNGaGtJTmpaOFYyNHhHaDFhLUktWndNSXRUUmpLZFJOYTNrRHRQUEpCOUFr?oc=5",
+     "time": "2026-12-17T06:40+09:00"
+    },
+    {
+     "title": "업스타트 홀딩스 뉴욕 증시서 5% 넘게 반등 마감",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81WFFPbkY2UmtCQm91TlZweTlEbXVvNk5BUi1YNG1nc09UQm15WGRwOUw5NUJjenJYMG9lZXRvM29FeUduamlUeEh2WQ?oc=5",
+     "time": "2026-12-17T06:36+09:00"
+    },
+    {
+     "title": "뉴욕증시, 美·中 반도체 훈풍에 상승 마감",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd0Ezck1OMjhKTm5STHlsZi16UVVqa2FMVjNvbnlYakFRTThyckVOWFA3bnRldE55Q3M3M2NGWXJWcndOd1ltX1dMZ3dVQkJyOTBSc2t6ZnVuWGpuVV9LQURtS1ZCQldPQ3Z3WEs3NVJGb0M4T2JYTUlTQ3F6TXctOXVIUGU5MkFTRXYxalNMaXBPWVNaVjhsT2FYTXR0d9IBsgFBVV95cUxPZnpialVyRTQxSTFpTUYwQktqdlctUE4yVGUtZ3E4TUtubXlMTmtqTEdVQWw1ZG1KdmxQeFY1UFE3QlE4ZU5vU2Z1LUdySjhpUEhoVFJubE5iSzRQSkpSMmxxckJQeUZXamtpcXBGMEl5RUVOY1Zkc3pGaER6X0FuWVR4bFJ0NnFwRjY2djU0OEZqT010dEJ6YkQ1VTd3WDI1d2xxY0pfdDd1bUVsOEhiVEJB?oc=5",
+     "time": "2026-12-17T06:32+09:00"
+    }
+   ]
+  }
+ }
+}
