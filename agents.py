@@ -12,6 +12,8 @@
 판정은 기계적으로 정한다 (에이전트 의견은 agent_verdict·cautions 로 남김):
   - 그 종목 진입법 중 '통한 것'(1년 5번 이상, 익절먼저 > 손절먼저, 규칙수익 +)이 없으면 → 관망
   - 고른 진입법(통한 것 중)이 오늘 신호 → 진입 조건 충족 (signal 칸에 채점용 값 저장)
+  - 단, 그 진입법이 '5일선지지'이고 급등일(그날 +15%↑ 또는 종가가 5일선보다 15%↑ 위)이면 → 대기 (급등일)
+    (신호는 excluded 표시로 남겨 score_signals.py 가 따로 채점)
   - 아니면 → 대기.   에이전트가 '계획 폐기'라고 하면 그대로 둔다
 
 단계: 대기, 자료, 뉴스, 공시, 수급, 평단, 가격대, 정리, 완료, 오류
@@ -120,6 +122,10 @@ def judge(code, c):
         c["signal"] = {"setup": picked, "date": deep["date"], "price": deep["price"], "atr": atr,
                        "past": f"익절 {v['익절먼저']} · 손절 {v['손절먼저']} · 평균 {v['규칙수익평균%']}%",
                        "rule": "다음날 시가에 산다고 보고 3거래일 동안 +1.5×ATR(익절) / −1×ATR(손절) 먼저 닿는 쪽으로 채점"}
+        surge = _surge(deep) if picked == "5일선지지" else None
+        if surge:  # 급등일 규칙: 판정만 대기로 바꾸고, 신호는 따로 채점해 규칙이 맞는지 계속 확인한다
+            c["verdict"] = "대기 (급등일)"
+            c["signal"]["excluded"] = surge
     else:
         c["verdict"] = "대기"
     if c["verdict"] != c.get("agent_verdict"):
@@ -128,7 +134,29 @@ def judge(code, c):
         c["cautions"] = [note] + cs
         if c["verdict"] == "진입 조건 충족":
             c["one_liner"] = f"🔔 오늘 '{picked}' 신호 — 다음날 프리·시초가 기준 진입 조건 충족"
+    if c["verdict"] == "대기 (급등일)":
+        msg = f"급등일 규칙: '{picked}' 신호가 떴지만 {c['signal']['excluded']} → 진입 조건에서 뺌 (2026-12-16 추가, 따로 채점)"
+        c["cautions"] = [msg] + [x for x in (c.get("cautions") or []) if not str(x).startswith("급등일 규칙")]
+        c["one_liner"] = f"⏸ '{picked}' 신호지만 급등일이라 대기 — {c['signal']['excluded']}"
     return c
+
+
+SURGE_CHG, SURGE_GAP = 15.0, 15.0
+
+
+def _surge(deep):
+    """5일선지지 신호를 급등일에서 빼는 규칙. 해당하면 이유 문자열, 아니면 None.
+    급등일 = 그날 +15% 이상 상승, 또는 종가가 5일선보다 15% 넘게 위.
+    (12/14 보안주 +24~+29% 날 켜진 5일선지지 3개가 모두 다음날 손절된 뒤 추가)"""
+    chg = deep.get("chg") or 0
+    closes = [x["종가"] for x in (deep.get("최근20일") or [])][-5:]
+    gap = (deep["price"] / (sum(closes) / len(closes)) - 1) * 100 if len(closes) == 5 else 0
+    why = []
+    if chg >= SURGE_CHG:
+        why.append(f"그날 {chg:+.1f}%")
+    if gap >= SURGE_GAP:
+        why.append(f"5일선보다 {gap:+.1f}% 위")
+    return ", ".join(why) or None
 
 
 def card(run, code, path):

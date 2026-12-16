@@ -209,6 +209,7 @@ function drawCards(view) {
       <details class="legend"><summary>판정 뜻</summary><ul>
         <li><b class="v-go">진입 조건 충족</b> 1년간 통한 진입법의 신호가 오늘 켜짐 → 다음날 프리·시초가(또는 장중 눌림) 기준. 성적표로 채점</li>
         <li><b class="v-wait">대기</b> 통한 진입법이 있는데 오늘은 신호가 안 켜짐</li>
+        <li><b class="v-wait">대기 (급등일)</b> '5일선지지' 신호가 켜졌지만 그날 +15%↑ 또는 5일선보다 15%↑ 위라 뺌 (따로 채점)</li>
         <li><b class="v-no">관망</b> 1년 성적으로 통한 진입법이 없음</li>
         <li>판정은 신호대로 기계적으로 정해요. 에이전트의 걱정은 카드의 ⚠️ 주의 칸에 있어요</li>
         <li><b class="v-no">계획 폐기</b> 메모에 정한 손절선·박스가 깨짐</li></ul></details>

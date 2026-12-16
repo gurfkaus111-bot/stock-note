@@ -34,8 +34,8 @@ def signals():
         r = load(p, None) or {}
         c = r.get("card") or {}
         sg = c.get("signal")
-        if c.get("verdict") != "진입 조건 충족" or not sg:
-            continue
+        if c.get("verdict") not in ("진입 조건 충족", "대기 (급등일)") or not sg:
+            continue   # '대기 (급등일)'은 규칙으로 뺀 신호 — 규칙이 맞는지 보려고 따로 채점
         sid = f"{sg['date']}-{r['ticker']}"
         seen[sid] = {"id": sid, "run": p.parent.name, "ticker": r["ticker"], "name": r["name"], **sg,
                      "agent_verdict": c.get("agent_verdict"), "cautions": c.get("cautions") or []}
@@ -78,14 +78,20 @@ def run():
         g = prev if prev.get("status") in ("익절", "손절", "시간") else grade(s)   # 끝난 건 다시 안 받음
         rows.append({**s, **{k: v for k, v in g.items() if k not in s}, "cause": prev.get("cause")})
     rows.sort(key=lambda x: (x["date"], x["ticker"]), reverse=True)
-    done = [x for x in rows if x["status"] in ("익절", "손절", "시간")]
-    summ = {"신호": len(rows), "끝남": len(done), "익절": sum(x["status"] == "익절" for x in done),
-            "손절": sum(x["status"] == "손절" for x in done), "시간": sum(x["status"] == "시간" for x in done),
-            "평균%": r1(sum(x["ret%"] for x in done) / len(done), 1) if done else None}
+    def summary(rs):
+        done = [x for x in rs if x["status"] in ("익절", "손절", "시간")]
+        return {"신호": len(rs), "끝남": len(done), "익절": sum(x["status"] == "익절" for x in done),
+                "손절": sum(x["status"] == "손절" for x in done), "시간": sum(x["status"] == "시간" for x in done),
+                "평균%": r1(sum(x["ret%"] for x in done) / len(done), 1) if done else None}
+    main = [x for x in rows if not x.get("excluded")]
+    cut = [x for x in rows if x.get("excluded")]
+    summ = summary(main)
     save(OUT, {"updated": now().isoformat(timespec="minutes"), "rule": __doc__.split("채점 규칙")[1].split("가격은")[0].strip(),
-               "summary": summ, "signals": rows})
+               "summary": summ, "summary_excluded": summary(cut), "signals": rows})
     print("성적:", summ)
-    need = [x for x in rows if (x["status"] == "손절" or (x["status"] == "시간" and (x.get("ret%") or 0) < 0)) and not x.get("cause")]
+    if cut:
+        print("급등일 규칙으로 뺀 신호 성적:", summary(cut))
+    need = [x for x in main if (x["status"] == "손절" or (x["status"] == "시간" and (x.get("ret%") or 0) < 0)) and not x.get("cause")]
     for x in need:
         print(f"원인 분석 필요: {x['id']} {x['name']} {x['setup']} → {x['status']} {x.get('ret%')}%")
     for x in rows:
