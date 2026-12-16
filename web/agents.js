@@ -374,9 +374,10 @@ let HOLD = null;
 function holdHTML(a) {
   const h = HOLD?.stocks?.[a.ticker], c = a.card || {};
   if (!h) return "";
-  const cost = h.avg * h.qty, now = c.ref_price, r = now ? (now / h.avg - 1) * 100 : null;
-  const pl = now ? (now - h.avg) * h.qty : null;
-  return `<div class="hold">💼 <b>내 보유</b> 평단 ${won(h.avg)} × ${h.qty.toLocaleString("ko-KR")}주 = ${won(cost)}
-    ${now ? `<div class="how">${esc(c.ref_date || "")} 종가 ${won(now)} 기준 <b class="${cls(r)}">${pct(r)}</b> (${pl > 0 ? "+" : ""}${won(pl)}) · ${esc(h.since)}부터 보유</div>` : ""}</div>`;
+  const now = c.ref_price, r = now ? (now / h.avg - 1) * 100 : null;
+  const q = h.qty || 0;  // 수량을 모르면 평단·수익률만 보여 준다
+  const pl = now && q ? (now - h.avg) * q : null;
+  return `<div class="hold">💼 <b>내 보유</b> 평단 ${won(h.avg)}${q ? ` × ${q.toLocaleString("ko-KR")}주 = ${won(h.avg * q)}` : ""}
+    ${now ? `<div class="how">${esc(c.ref_date || "")} 종가 ${won(now)} 기준 <b class="${cls(r)}">${pct(r)}</b>${pl != null ? ` (${pl > 0 ? "+" : ""}${won(pl)})` : ""} · ${esc(h.since)}부터 보유</div>` : ""}</div>`;
 }
 getJSON("../data/holdings.json").then(d => { HOLD = d; st.cardsHTML = null; if (st.view) drawCards(st.view); });
