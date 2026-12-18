@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-19",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-19T07:24+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24888.18,
+     "chg": 1.92,
+     "date": "2026-12-18"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7301.33,
+     "chg": 1.46,
+     "date": "2026-12-18"
+    },
+    {
+     "name": "다우존스",
+     "value": 49574.63,
+     "chg": 1.23,
+     "date": "2026-12-18"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1344.02,
+     "chg": -0.68,
+     "date": "2026-12-18"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "뉴욕증시, 마이크론 급락에도 사흘째 상승...나스닥 1.92%↑",
+     "source": "뉴스톱",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pMjAzR25tbURGYXBWaDVlbjlzbGUzX3hkN05PNWgtSVB2XzQ2N21QcXpVMGN4R3F3SHlIOTFKQWVjMVk2SWlKUl9qd0dtQ1RLVUhESHZKQWxISHJqYmc?oc=5",
+     "time": "2026-12-19T07:07+09:00"
+    },
+    {
+     "title": "'산타 랠리' 시동 걸었나…나스닥 주간 5.5%↑[월스트리트in]",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd25SbEZMY3ZZYXdmb1ZBeERVX1k0TlBoWUhWdktCSHRNTTd3eHdqRHBteVJHTXlsTGwwT2M2blM2V0lqRXhvbE9XM0dNUzdxUUZIOUZKaGVJZnJuOXF2cHJUNE52bFhrSzJlVjYtZFh4TDRCVGVBWmtwSDQxNmlINw?oc=5",
+     "time": "2026-12-19T06:48+09:00"
+    },
+    {
+     "title": "AI 해킹 공포에 사이버보안주 급등…뉴욕증시 사흘 연속 반등",
+     "source": "www.theconnectmoney.com",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05N25BWDVVSUNJQURLWUk0UVE2cXowZkpJckJjUHZMbUZpa1VJRjBUTnRiaHVXRjZqMDJUMFhXUmJxM3JNdXludlZxQVVaZGphcVV5TTJBZUhHaGR2ZXNVdw?oc=5",
+     "time": "2026-12-19T06:35+09:00"
+    },
+    {
+     "title": "뉴욕증시, 사흘 연속 상승 마감…나스닥 주간 5.5%↑",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5reGlYa05aT2t5NjZlWVVkM0hxWjBwcG9rbjlKLVVVZGQtQzFNemczVzlwbUxmaUl5a29NZ3FGU0lWTnhxbUpZX3RoVnRoZUEtR0l0YTBrdG9qYldV?oc=5",
+     "time": "2026-12-19T06:25+09:00"
+    },
+    {
+     "title": "마이크론 6.19% 하락에도 뉴욕증시 사흘째 상승 마감",
+     "source": "국제뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjd0JvMVNyS2E4SnhySXF5RnNWTlV4Zjd3ZWhSN0NrRUhzSGhhTlJJNGQzMXdaR3JmSjZjZDJLcVNDOU1taktteThSWXJKVE94NGhHclh6Q2kzdGVrc0QwR21yM3Q3dERoWkphUXJB?oc=5",
+     "time": "2026-12-19T06:22+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] 미 소비심리 개선 속 3대 지수 사흘째 상승…보안주 강세",
+     "source": "블록미디어",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82c2hrUkJNeFlrTFNfektIRXB5UWhBRU9WVWlLRFY3bEZtN1c5bEVkNXBaSi1MNU5EczFTLVhwMnlmVjBteHNXR0ZSbUUwV2pSSGpCSnNoWjk?oc=5",
+     "time": "2026-12-19T06:11+09:00"
+    },
+    {
+     "title": "뉴욕 증시 상승 마감 주요 지수 주간·연간 상승세 전환",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rdFJrRGVzQkJpNmw0YUhfdGdmTHpZakxmNnA0N2FlZDRxM3k0Mk1OejY3b3NMMERrMGZsRDRNVnE5MGo3WjItNE9JX3VGcDBOaTAyajVXYmg5b0hhVVJXQdIBeEFVX3lxTE4zMEtVT1plN0piT1llb0FDQ3hSampITi1ibmJSaW94a0dRQWZMTjZOMmtZQ3lhMy1GMEIxNjlrdFRUNkRPVGRNMkxmNURZRjZvalJzbGpBUWlTalVIM2FHQk1Ma3ZfaFpyYXB4RHFGb0lJNlFzYkUxcA?oc=5",
+     "time": "2026-12-19T06:09+09:00"
+    },
+    {
+     "title": "뉴욕증시, 3거래일 연속 상승 마감…나스닥 1.92%↑",
+     "source": "블루밍비트",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsREF0RFo3Z3lwNkRwYnBDeEc0RFo3WThnRDhzQ0tocURfNHRwTFRNSzY3U1lucmJ3Nl9UR2FfOThmUjhOODVuY0dVSmhBZEct?oc=5",
+     "time": "2026-12-19T06:09+09:00"
+    },
+    {
+     "title": "\"반도체 다음은 2차전지? 상승 동력 약해\"…내년 증시 가를 핵심 지표는",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KYjBQS3JKVS1sXzEwaEk3WFJMMzdyczFkeXdkWnVBM2drZk5JY1dkRTRMclI5M2paQTRMRTlzcEdMRnc0NWxxTGZrLVJtbkZJbWgxT3BlZGxlMlJMdEJmTNIBeEFVX3lxTE9HQS16QmphMkhGZ2x5MzA5NHliT2ctekVsckdWT3diVlpmRGlpTDUwS255NUNXbDZoZU1GOXJwUmx5Y0hnOTNnQlk2YTRTWXpXX205ZjhxUExaTFZIU3N4aWVwRjZCQzE1Rk9pZHlzeUt5NjZTSXVEUg?oc=5",
+     "time": "2026-12-19T00:25+09:00"
+    },
+    {
+     "title": "미국 '공포지수' VIX, 장중 20선 하회…지난 10일 이후 처음",
+     "source": "블루밍비트",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MQWxFN21CaVpLNWh1NW0zS2RxaksyZEc5RlpKZm03cHF5c0VrcUxsa1J2TXJxS1pFOWROOGtxOUNvRnhraUFNeFF4MWJSWW5W?oc=5",
+     "time": "2026-12-19T00:04+09:00"
+    },
+    {
+     "title": "미국증시 장초반 혼조…다우 0.25% 상승·나스닥 0.05% 하락",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ncC1OeGlVVkVndkNqOTRzbm5adDBSQU1JS05HNERqT1kxamVDRks2Q3A5Tkk2UGx6UWJfMnJNNXhINGZ1T196WFhYUFQ4TnJuempsWXQwem1CdVFNNVJ2U3F1NnlBYlhnQXJTYTFHMTJMQQ?oc=5",
+     "time": "2026-12-18T23:41+09:00"
+    },
+    {
+     "title": "거래소, 22일 AI·반도체·채권 ETF 상장…나스닥100 상품도",
+     "source": "비즈월드",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DckNFQXFrNXJoUHR3MndqMmNuTlk1cWw0ZzQ4VEJ2MlhMSVotQVc4TVVuSkRpSi1raThpT2Q0ZllYeVg3YlFEa2RLV0JTTWtzZ1pGLUNJUFVoOFJiQlVHcjBBQUY0NmwyMHc?oc=5",
+     "time": "2026-12-18T23:06+09:00"
+    },
+    {
+     "title": "반도체 주식들이 흔들리고 있습니다",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZDBScGczZmtNTXYtN05GSV9CZUVpRnN6UnZIczc4Z3hWSDMtOV9tSUhrUWh5YmVyVmxHOWdQMkFURGVJeUJTdEVLVzVIX1FSMW1fSjZfUENmQUdiVnl6UDdOandsLXF2dVhfTDNwZ1JRbF8zdHMySUF6RVdnV3dJQ3QwVXdyTEk3alhr?oc=5",
+     "time": "2026-12-18T22:53+09:00"
+    },
+    {
+     "title": "SOXL 33달러 단가, 2일만에 주가 46% 상승 : 반도체 주도로 증시 바닥 탈출할까?",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0I2Z01uTFVpMldJN0xfaXczWkpPZi1GMUVnc1M2U3ViZjdIWnZFWXlIVWJ3MjQycWJQVFIxempFZkx5MF9XbjZoT3JDb0o3Y3VjbllORXZBNERjcE94X25QcGZ1cWpKdEFteUQ4UG93T1pnSkhVNnB6dXUxaW1aSGtpUQ?oc=5",
+     "time": "2026-12-18T21:58+09:00"
+    },
+    {
+     "title": "[미국증시] 나스닥 선물 하락…마이크론 실적 충격에 엔비디아도 약세",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VcWNDRFVwbVpjbzY2TzVuRDZEeFFJcUxQeElmZy1hSWhaanBRdERKNnhNM1VNTnBMM0M5SEdHdmcxcnQ1THZTa0t0T2h5NURGT1B5M3FBM09PbVdtZFZoczk5NV93TnllMGNwS2xkRV90dw?oc=5",
+     "time": "2026-12-18T20:33+09:00"
+    }
+   ]
+  }
+ }
+}
