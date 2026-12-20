@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-21",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-21T07:34+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24888.18,
+     "chg": 1.92,
+     "date": "2026-12-18"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7301.33,
+     "chg": 1.46,
+     "date": "2026-12-18"
+    },
+    {
+     "name": "다우존스",
+     "value": 49574.63,
+     "chg": 1.23,
+     "date": "2026-12-18"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1344.27,
+     "chg": 0.41,
+     "date": "2026-12-20"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[한국증시 전망] 코스피 산타랠리 가능할까…야간선물 상승, 삼성전자·SK하이닉스 외국인 수급 관건",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Fb0hEZGZwMjZkZzBXOW9LaURsTFgtZUFuY25Va3pTLU5Sc3lua182UmxRcFhENFFMUkJ4NF9ueVBHMzFIaGlEUkhOYTVlZVltQmdVcVRNMHZTdXBBUWRObDV2NEFDa194RUNYNF9qWjVnZw?oc=5",
+     "time": "2026-12-21T07:02+09:00"
+    },
+    {
+     "title": "코스피, 외국인 매도세에 반등 제한…美 물가·연말 수급이 변수",
+     "source": "산경투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxc19DWGl4NE02VmxqN0lOMXhadmFRZ3JmeW0zUzhaUHFSUGJ2REJQMlRPWTJfLXpmNEp5WHVwalFyTUQzN3dNcE8wN1RYVnhaR1BXSllaeDdYNmt2Q1Z2azQ0YUE3Z1IzWVV6M2pXRjTSAXRBVV95cUxNWFZpcnBsZVNvRGNMR0JOWlRaUF8wMUg0cndCUUo2UENSRGI4NmFwZVFVV255eG81MVI3V3UyMFJ2ZGNlUFY4Y0lYWEJFNUMtdEEyblctZ0E2aTdUM3plcWFXdU13Wkp5OC1HbWJsdG90ZWVMTw?oc=5",
+     "time": "2026-12-21T06:30+09:00"
+    },
+    {
+     "title": "[뉴욕증시 전망] 연말 산타 랠리 기대…美 물가·AI 투자 변수",
+     "source": "산경투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94MXYwbXoxQW1JSVoxR3A3dThTLXkyeHEtb3J6S28zV3JndnBmTWV4TE5qbnBzOUhFVTFWLVF2eU55VVhOUW1Ub3lCamhfTlFUZlBQZjA5ZGhzUWx3cDBwSWZGdFR3THFPZDh5dE9aYW3SAXRBVV95cUxOcnNjcjB4bi11NDFDa1dzQlRNT1hNUTh2SUNwZlV0c05jYTdnUFRpb1BURkQ4ZTRrS3JFR3REcmlQblJjbDZPUl9FTXd2Sm8yU3E0ZnNyRVpsRWhSdTZSeG1DaE0tM0lUalcyVGROVnRWVEpUVQ?oc=5",
+     "time": "2026-12-21T06:02+09:00"
+    },
+    {
+     "title": "[이번주 관전 포인트] 외국인 11일째 매도, 미국 PCE 뒤엔 멈출까",
+     "source": "센트럴경제",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Qdkk2YlJZUkdMLWRRWDBKZmZ1Z3B0ZWk1OVVYa2RkZWZnZjZhNUNQM09UZFhoQXZsdFpYMkJtMnM5TmZiYmFwU1M5QmFkUkExeEtuQURxa2Q0eWJlM1hDZlBXaU5KQdIBakFVX3lxTE05WldINHJwMTFhbE9OUlRrUjFiN3FBWmhlSm5ack1waEJKV2NxR0VWQnNoQU1JOWN3Yi1UXy16eEdENGswSTBBeUx3NURCNkJIQ3NaSzJtMC0xaUxyY1FNNnR2cWJIOGVrV0E?oc=5",
+     "time": "2026-12-21T05:50+09:00"
+    },
+    {
+     "title": "미국 은퇴자산, 주식 쏠림 심화…Apollo의 Slok “분산 부족 우려”",
+     "source": "Investing.com 한국어",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42OUlGQm0yOHQ1RkxYQVg5NmJCaWxvcjJrMWtYcWJmMlByVWxJLTVPLWdoa0djcnlaNTRWQndSQnRxa0h1dTlmRHZ1b3h6QXRTQ3ZjREl5amdpalpxNTZwU05OZnk2OEZ5dnc?oc=5",
+     "time": "2026-12-21T05:48+09:00"
+    },
+    {
+     "title": "3년 연속 실패한 산타 랠리 올해는?…숏 감마 랠리 이어질까[이번주 美 증시는]",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqTkN2M0FiNlBhWWlkZjlEVVp0VWQtUHJ6RTJkT2Njc2RpaTN4a3dlSW9iU2NOMTBlTE8wb0tfa2dwOFpnZWh2bWpHTUJFcTRYSWJZNWlndWVzckJwUG1jb0pGNWpNeFFu0gFuQVVfeXFMTVptTzJiVVhEQnFsVmNMcFRjd2NyS2JHQVBwVERYbXlSY1lOR2ZVN1U4TmlXbGwtQ1JodWU5UG1OdVVJN3h6NkF2NkNsTkJVcjVMbm4zWHJiMzJQQjdWdEFiVW1LejdreTJCcnc4QWc?oc=5",
+     "time": "2026-12-21T05:35+09:00"
+    },
+    {
+     "title": "수급 좌우할 앤트로픽 나스닥100 편입 … 산타랠리 운명 쥔 미국 물가",
+     "source": "매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41WWJxSFoyTVpqU2w5SVJDb3luTHRjOUxObGpRWnV0ZVd6QjZ2UXJudWtKc09QZGItdDNlSVI1OUFWUFY3cmgwT2hTUVhPZktrZlE?oc=5",
+     "time": "2026-12-21T05:00+09:00"
+    },
+    {
+     "title": "YXT닷컴 30% 급등…미국 교육주에서 찾는 성장 기회",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMUWZ5Mmx3MGRsWG5tTmtXMjFpWnEycE1jbkJRcm5xLXcyZzJYSlNCZWdWSkxPZVVHT3N1QTJ4S1ZpbFZHNENURmlwMkxTNk5ZZm1Va0FMcER3YWFGQ2dfT0h0d3VVdE5Td19VQm81WDh0VjTSAXdBVV95cUxPamc2a3k5VXNNQ0FYYUxFNzlVaHctQlpoWjJnSURoaXl0OVIwOEJpREh4cnp0eXFQMm9BMkNMdThVM19EYnF0Z2dmVGE0dHJuUkFfbUpSRERpaDVfWE4xU3RweW90ZTNEODlFbFR1RWdJUGtUMk5qcw?oc=5",
+     "time": "2026-12-21T04:49+09:00"
+    },
+    {
+     "title": "Investing.com 선정 12월 21~25일 주목할 종목 7선 By Investing.com",
+     "source": "Investing.com 한국어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfcy10QXREdFpsVGJ1Q19uM2xTdy1yUUVrdmJyaXNiNWoxakdSUXNMUTcxekRqc1hvbk5vN1p5WnlfVUYyQkVTam5pdGVuN2ZoQS05R1drSVNpdUE1VEp5UFNkYUFXVG82MTcyOWZvSWw?oc=5",
+     "time": "2026-12-21T00:48+09:00"
+    },
+    {
+     "title": "미국 증시, 4년 만에 산타랠리 올까?",
+     "source": "데일리바이트",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QVzc0ZFpaQ1hidldWME5INHZPRVNwZmszNFE5LVIxaTNRN0dHMk84SWwzM2hDbzFDZ1Q0OUlXNEVtX0QyUXZyeVZ4WS00cFdER3ZPQmE5OUlfVFNJRHdnT2pWcHNwUkFLU1gxcFEzV2tIVWotRThwdlM0b2tLcWc?oc=5",
+     "time": "2026-12-21T00:01+09:00"
+    },
+    {
+     "title": "[중국증시 주간 포인트] 美 물가지수 발표, 美 반도체 수출통제 법안, 中 12월 LPR, 앤스로픽 나스닥100 편입, 스페이스X 스타십 16차 비행, 텐센트 AI 서비스 종료 등",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RajhfcVc2RFRyTW1MRXZxc2tKZnh0cGZlbnRMSzYtTGs2R1RRNWFFMGt5TS1LQVVKWTM5SnMzQUkwVW03OFZPSUlSaTNNaVJrZDhSTW0wNnZOTF9T?oc=5",
+     "time": "2026-12-21T00:01+09:00"
+    }
+   ]
+  }
+ }
+}
