@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-22",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-22T12:00+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 25017.28,
+     "chg": 0.52,
+     "date": "2026-12-21"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7349.16,
+     "chg": 0.66,
+     "date": "2026-12-21"
+    },
+    {
+     "name": "다우존스",
+     "value": 49799.83,
+     "chg": 0.45,
+     "date": "2026-12-21"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1339.24,
+     "chg": -0.24,
+     "date": "2026-12-22"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "美 반도체 규제에 신중한 亞 증시…일단 보합세[Asia오전]",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wUVFjTndlTDVQVl9EOXBPYVEtMWRST0d6N3p2RzZxTTJHYUItOTQwS1lvZW00VkVzWlFWN1NDMFVnLTVYVW1iU2pOakpTbXR3R3RNUHVQVVNrUnFCNWx1dHJTSlRleGk40gFuQVVfeXFMTXVKWUxCWTFteGtWRjhSeXplMnRhMEdOUHlBNEVDNE42dGFYQTFlZDM3NE1fMkMzYmdwYUZZcmJpenM5YmdBMWtMZzREOTM0SlJOdk1nUjRxWF9jOGo0czFqemJoS19ERFAtekNEYUE?oc=5",
+     "time": "2026-12-22T11:45+09:00"
+    },
+    {
+     "title": "[오늘증시] 연말까지 속 태우는 반도체株…코스피 5200선 등락",
+     "source": "오늘경제",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tZ04yQ2N3aGZnbnBsMTd1YUpMX1RKVFZORllnMlpQQmtDRDhLcmxGZmZ5MDI0T3hHUjlaRzBGN2pVZmtpM29mNDVSMzdvYmJfMlFWSXV2X2ZjWHUyMklCbDdtVE1DdmhiWjYyMHNIQjFpWFE?oc=5",
+     "time": "2026-12-22T11:00+09:00"
+    },
+    {
+     "title": "“앤트로픽·메타·마이크론, 내년 美증시 주도주” [오늘 나온 보고서]",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzOGN1eDlYOGJYeU9qNHlwdUxleDBNOEo3dmo1NEZVWjl6ZFdqZWN4ZWt2RXFrWEtLREdpVld4SDJGcUtkQXF4a0RlYXl5elJ5SVE?oc=5",
+     "time": "2026-12-22T10:50+09:00"
+    },
+    {
+     "title": "야데니 \"산타 랠리 진행 중\"…S&P500 1만 전망 유지",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpM0U2VGpXM0RjTVhGWnpkNzhseUQ3b09TeDJuYWxZbFhxc1NjZW9KeVNpbGppdXZpSWkzNDd0cVpaelJLX2tSdDlOSzZtSWkzR1prRURRNjZSRHVjQzhiMThVSDFnZXlW?oc=5",
+     "time": "2026-12-22T10:45+09:00"
+    },
+    {
+     "title": "[증권톡톡] 삼성운용 '코스닥150커버드콜액티브 ETF'·미래에셋운용 '글로벌 메모리반도체 ETF'·KB운용 '코리아AI 데이터센터 ETF'·한화운용 '나스닥100 ETF' 출시",
+     "source": "뉴스웍스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iME5zMHRRUVBISlpRY212WkhDVzg5MElQS1J2TjIyMWo0SmhIN1FJdnJuRjJNWTUtWUhacThmaGx6S0ZXOFZhN1JHWk9ua1JsaGFESkRseEZ2YTYtM3lRWHlNZjlwVU9mMzNHazlBd9IBc0FVX3lxTFA4Vkduem5ia1VhR2lUNDZxTWJtQnpqWUZMTlE1eVhaR3pmTjJVc2x2dC1raVBrUFN4cHNqWGJybnczLUNmcHpsa3dVT0NNZUpjTVdGcVVWcFVOa21ObjN3Y2FQMXFXMDVmRVY5eHU1OERGQm8?oc=5",
+     "time": "2026-12-22T10:40+09:00"
+    },
+    {
+     "title": "연말 수급 장세 본격화…반도체 혼조 속 순환매 주목",
+     "source": "네이버페이 머니스토리",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5obGNUSFJJWklDX2s1c2dxWlVsbWRRdGR2V0FTLUZ0RENfekw3c3RPVEc4d0FLSzc1TkFoSnc0alBWTW91cEZhVW1oZTdOSUMzR2E0eDREV24wZw?oc=5",
+     "time": "2026-12-22T10:39+09:00"
+    },
+    {
+     "title": "미국 증시 동향(12월 22일): 미증시 연속 4일 양장에 나스닥 지수 재차 2만5000포인트 회복, CHIPS법 여파로 필라델피아 반도체 지수 하락 마감, Anthropic 나스닥 상장 첫날 4.2% 하락",
+     "source": "深潮TechFlow",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1JiRUlTbDZOMHlNcW5QVmstb2tvNUo0bWhaRnlaMkF2YkdCRHJMd2hFSTl0VlFPR09ob1ZmbVVXeV9jaXRiOVptQk5kRU1OQ3gzMUtCd1BvZzF6Z2FRMm1GSVFsZEV4bG8wVTQtVm90Y1dXR3VzUFlPN1R5VmswbzFiWmplMEVCSTNYTmNWNk1xdjNUYjJ5V1pMWDdOaEdhM0h0eVpWOG52TWxrVkN5LVhqeXphbDhNdjhQQVFnc1BGM3FYT2c?oc=5",
+     "time": "2026-12-22T10:12+09:00"
+    },
+    {
+     "title": "[뉴욕 증시] 기술주 나흘 연속 상승에 ‘산타랠리’ 기대 ↑…3대 지수 일제히 상승",
+     "source": "한양경제",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GeDYySmw1cTBRSGZMZjdUWU5xNzU4TG5IUzdSdVFvRXlSMkN6TFZteWpBdHNqdzhZbElkUnZVVFNQSmN6X0RZRVVjU0hiVlBzaXVEQU1pRllEU2VhRDBDUmFKZHM5bTJ6RFFDSHd4Q0VHZw?oc=5",
+     "time": "2026-12-22T09:55+09:00"
+    },
+    {
+     "title": "미국 증시 산타랠리, 3년 연속 부진 끊을까···중간선거 해 통계는 반등 시사",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPRWFlV2tyUld6SnlhY0ZibHVyV1NqNnJRN3p0azJsSWFYM2pWR2ZVb2x1Y3BXN0IzUnd0amR4ajMycFJfTGtIaGZRTFhTU09ILW9FVTMyQ1pLZmYzZ1dHcjFZbkNsdldQdmVENWoxSWlUMHVRWG5lMmtPMTg5MWxuaHduWWxod1V4SmFONFFrU1VqQ0E1LUdxUnZRS2VaeUpoeV9zczVzS3pwS2tvVnpCc0REdnRfWE9CaVNHZDdSOVRQOUxIRzY4bkZiWFJIemQtcjZjdkRCZXcyRnZZUERKNGZiREJtTTJPUUdaYlVobTJfSDlwZWxaOXJMOElRSHNWZW9NNFptTzZFdmRXTWNlS0c1b2x4bkxueFRYQ2JMdmNFcDVwR0NwZEl4Rk1SZnRneGFrY2JjOW9BYUxlUHJfQWtR?oc=5",
+     "time": "2026-12-22T09:27+09:00"
+    },
+    {
+     "title": "日 증시, 美 AI 관련주 희비 교차에 혼조",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZSTNyVlU3OTB3azlpUnpERUR5djVyakh4ekI3Z2daY241XzVDZmhlUDZ5X3E0UmRZa0RqWGhFV01odHBad09nNUNjRjAtcnZPWWljd2pWQ1MzckYzMjYwZVBVb2dKN2pjOWt3T094cTR0UQ?oc=5",
+     "time": "2026-12-22T09:26+09:00"
+    },
+    {
+     "title": "日 증시, 반도체주 약세에 혼조 출발…수출 규제 여파 주목",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hTnNiOFhQYXEwdWhjdkZMUll4c1VPOGZwV2VqTTRMd2ptU255R3ZGLUR3SkJqOTZDOUdnQVVoV0xMamZlallvemRSTVh4eXVOWm1VTWxCektlX2dBc1JlWtIBeEFVX3lxTE5sMy1XLXdSc0t5SzhVMVJjRWxvMjlyUDF4VTJHZmswVWhPc2hVREJWcllNTUJPZFlsN0JLdjk4MmJkTWl0bFpVTmpEQ3RJanZFX2ZVWTQtREZGZk90WTNFYTlXZ2pKYi0ySGl0VlZuVDdpZDJsREFlRg?oc=5",
+     "time": "2026-12-22T09:25+09:00"
+    },
+    {
+     "title": "3년 연속 실패한 산타 랠리 올해는?…숏 감마 랠리 이어질까[이번주 美 증시는]",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqTkN2M0FiNlBhWWlkZjlEVVp0VWQtUHJ6RTJkT2Njc2RpaTN4a3dlSW9iU2NOMTBlTE8wb0tfa2dwOFpnZWh2bWpHTUJFcTRYSWJZNWlndWVzckJwUG1jb0pGNWpNeFFu0gFuQVVfeXFMTVptTzJiVVhEQnFsVmNMcFRjd2NyS2JHQVBwVERYbXlSY1lOR2ZVN1U4TmlXbGwtQ1JodWU5UG1OdVVJN3h6NkF2NkNsTkJVcjVMbm4zWHJiMzJQQjdWdEFiVW1LejdreTJCcnc4QWc?oc=5",
+     "time": "2026-12-22T09:20+09:00"
+    },
+    {
+     "title": "미국 나스닥 25,000 돌파·S&P500 나흘째 상승에도 반도체 0.67% 하락…미 10년물 금리 5.02% 재돌파",
+     "source": "https://www.newscenterkorea.com/",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ISmNldHdiNkJJOWk4M2RMRDhXaWl4OVdPSjhKMlFKM0kzczdaVDNfX2kwTS11VVZoalhSbC12SDY0d0V3NmFxTnpOX1RQelB4QVNxX0ZuZDN3TFZSclRkc3RkaUNLS2t1N3l0MWNJcmhjZw?oc=5",
+     "time": "2026-12-22T09:02+09:00"
+    },
+    {
+     "title": "나스닥 2만5000선 회복했는데 반도체주는 약세…삼성전자·SK하이닉스 오늘도 오를까",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PSmU2R1kyWXZqNnYwakFESVBkX3ZJNlljb2k3UDJaZk9YbUtaekd3bFhmWDR0RkpXM055akxZQUtJdmQ4WXRYWWxZc0k2Z2N5LTg5dm9lVDJmYXhPRmw0bTJxZXl3aDY4Z3NQb2R3?oc=5",
+     "time": "2026-12-22T08:54+09:00"
+    },
+    {
+     "title": "빅테크가 끌어올린 뉴욕증시 나흘째 상승…미국채 10년물 금리는 다시 5%대",
+     "source": "콕스뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xZElPQlNmUW5SY1Z1cFEwWkJRS1VsTDhlU2wwRE5ZX0RUZ3E2T01qdnR6R1V4Ulh0UFI3TDNCRWZuQmxNMGxkTVczMFBxN3dMeklEWE5VVXlaaWN3cFJCWDFtdnNHZThNekE?oc=5",
+     "time": "2026-12-22T08:49+09:00"
+    }
+   ]
+  }
+ }
+}
