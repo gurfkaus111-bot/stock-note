@@ -124,6 +124,314 @@
      "time": "2026-12-22T08:49+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-22T16:52+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5173.41,
+     "chg": -2.21,
+     "date": "2026-12-22",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 744.27,
+     "chg": -1.97,
+     "date": "2026-12-22",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1340.45,
+     "chg": -0.15,
+     "date": "2026-12-22"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "외국인 매물 절반 받아낸 ETF…금융투자 일주일 새 3.5조 순매수",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PS0dRUEV4aXUwSGRzWWZQWm1sRnRWc1lzc2xDYU9mRzBRVi1jSnJsc2tSUGZkcnotOWRvSFFwSll5aDBJWldQc3Y5Q0JYdG5GWFpvcS14UUpJd0NFV2xzUC1LRVl5U1kw0gFuQVVfeXFMT1ZuRzJmeWkwOXlUMlVkc1JfZHNqRGVBZTljMEdpQ1dmUWMxQjVjdUZCcE4xdTNUWlVrcjNmMHJWdW5oUWw3enNzeG5uZ1J5d0FvRW1zXzN0TWp3X0NFZ0l2VEdXa19YX3J5UjV1d0E?oc=5",
+     "time": "2026-12-22T16:47+09:00"
+    },
+    {
+     "title": "[거래소 외국인] 삼성전자·SK하이닉스 팔고 셀트리온·바이오주 집중 매수",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TUzhfTmFlemJZTUE1akt2QXBzUEQ1UmZZV1JOa3B5OXNXa1R6bjk0R1ZMUmZZT3drZGhCS3pNZDVrRHItNUpjeXo1b1FZam9qTjNTS1dHVk11aXRsXzVzeHVjLVJPU2NtSkNPSWFYSEtYWUnSAXdBVV95cUxQbXVxanc2MjZJeFhzQXVDZ1FKZG1YZEtQSWZGZEdFVVdMTXphQ0dXXzhValpVcTQzamtrNmhIOTRTOXlvLV9Zck5McnpSQ1c2UE5RQTBDWVhvTFVTRmJsbmtvaDBPMkpOeFFzbC0tbE13M2laOTAzWQ?oc=5",
+     "time": "2026-12-22T15:56+09:00"
+    },
+    {
+     "title": "[코스닥 외국인] 에코프로 집중 매수…주성엔지니어링은 팔았다",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yOXcxakxlUk5UaUJmNHlLMUhqTXFUUk01bDBhSG9UYjlkbnFnMEtWRzBXMVJYQ2VmQjRMdGJsdXl1dzA1S18yc3QxeFN5M0Jla29QSGJ5QUJ5SmNHeGZJM3BtV0JYMkNSUmtiaW8yS3R5VlHSAXdBVV95cUxNMUU4NDF1c09LUnJBbzNtWDk5RHZyblRCbkdMRW1kVmVDNU8wMFAyWUhUTWJON2tkVDlZVndRSGpFZUtnUnZEcV9PcHYyMVRSU1h1Q2xsckd3QlUxVDRnY2lrSm1HUFpNZzhMZlhuRUs3VWk2ZW5Scw?oc=5",
+     "time": "2026-12-22T15:51+09:00"
+    },
+    {
+     "title": "[특징주]삼성에피스홀딩스, 美 바이오시밀러 규제 완화 기대에 14.16% 올라…외국인 순매수 4위",
+     "source": "남도일보",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RYmNWcEp1RjdrczFObmM5MllNQ1BNVGkzUnJrc21BZDY4UUlSM2pDaDRVZmhYaGduaFRJamF4bURCdVZBNGhqci1MTy1hakZOcjlEaldIclVHMTZGNVJaUEo3b2JEeDkzc08wVdIBcEFVX3lxTFBlNEtTTDE2ZmN6dDhWaVpUa3BrbkQ0Ym5nOHVacDZOWVI4Z1ZOUndldXZYd01tS3BWZDRuR0hSaTdQZldQUEhjb3FpZW1SdHJvcE5WUFc3eDBEQ3R6eFpVaU0zUWdRbjhLQVZ5QVhzckw?oc=5",
+     "time": "2026-12-22T15:50+09:00"
+    },
+    {
+     "title": "[장중수급포착] 사피엔반도체, 외국인/기관 동시 순매수… 주가 +15.38%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKQTFUWGt1NEFoX2hDX3hOR2RPdlp6eTZCX1kwcmNvWjZqRjVxTUhFeklSUjA0TE9HUElPMXYweXh3WTFVajlnMk41eFhhamF6WGNhSm14VTlNM1Fh?oc=5",
+     "time": "2026-12-22T13:30+09:00"
+    },
+    {
+     "title": "[특징주] 브리핑] 외국인 DB·기관 엠비디 순매수…기아 동반 매수",
+     "source": "뉴스티앤티",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00SXhFd3FRQzVyYW02ZVVqXzdxUVV5NTBITkR0cXlUXzB6WTdRSHYxZWFjM1hvQjRmVEJoUFdnYXJ6RGRVSjZEbE0xUC03MDE0cUJQRk16eVVHLVJqUzVkQVZjVkF1d0lmTkE?oc=5",
+     "time": "2026-12-22T11:32+09:00"
+    },
+    {
+     "title": "[장중수급포착] 넥스아이, 외국인/기관 동시 순매수… 주가 +6.95%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14WUd6Rndiemo5RHhmZ1ExOXpudkhSZE9mdm5qeXNqSkNmVi1pYnhlcHdnaDFXRm8xUE9VUnh2cUVoUzZvM2lQNVk3X1JsckRGM2NLZzl6YU9va1Rw?oc=5",
+     "time": "2026-12-22T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 카페24, 외국인/기관 동시 순매수… 주가 +6.82%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nOXozdlRpeThLRm5mZ0tSc0lPQXp5SG5OOHFVMHJkUzd5YzFySm5NWC1IU21QeUtwOF9jcVBsdFlJeS1HX3dfTmVfQThzX2ZtdmlWOG1FTlc2Y1RJ?oc=5",
+     "time": "2026-12-22T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 코나아이, 외국인/기관 동시 순매수… 주가 +5.66%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lQUdMQ1NKVjdONDhKeW1UUG5zUEwxRjFJZzNWVEhEd0s3enEyTk5zODNnTTQzMlRBM3VKWTdiQmRTWTFmZjR0Y3hEbFphcVUtOHdYVklCaXRGRjdm?oc=5",
+     "time": "2026-12-22T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 롯데케미칼, 외국인/기관 동시 순매수… 주가 +7.09%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1peFB2N3doLVY2MjNDWHJUWHgyOXp3aTBDa05vTlRwOENacjNQWGd3TEl1M2JiQmFhcmJzRU5vLXdWLW03bDkwMWlRa2g2VXZVYmJWMk93b0lYYWhs?oc=5",
+     "time": "2026-12-22T11:30+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "비철금속",
+     "chg": 25.69,
+     "amt": 2874,
+     "top": [
+      "한컴위드",
+      "에이치브이엠",
+      "고려아연"
+     ]
+    },
+    {
+     "name": "통신장비",
+     "chg": 10.63,
+     "amt": 4203,
+     "top": [
+      "AP위성",
+      "대한광통신",
+      "자화전자"
+     ]
+    },
+    {
+     "name": "우주항공과국방",
+     "chg": 9.01,
+     "amt": 6620,
+     "top": [
+      "하나에어로",
+      "LIG디펜스앤에어로스페이스",
+      "한화에어로스페이스"
+     ]
+    },
+    {
+     "name": "생명과학도구및서비스",
+     "chg": 7.49,
+     "amt": 2826,
+     "top": [
+      "지씨지놈",
+      "마크로젠",
+      "엠비디"
+     ]
+    },
+    {
+     "name": "생물공학",
+     "chg": 3.86,
+     "amt": 3207,
+     "top": [
+      "넥스아이",
+      "프로티나",
+      "알테오젠"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "전자장비와기기",
+     "chg": -5.26,
+     "amt": 5197,
+     "top": [
+      "삼성전기",
+      "대덕전자",
+      "LG이노텍"
+     ]
+    },
+    {
+     "name": "전기제품",
+     "chg": -5.11,
+     "amt": 4097,
+     "top": [
+      "삼성SDI",
+      "LG에너지솔루션",
+      "에스피지"
+     ]
+    },
+    {
+     "name": "반도체와반도체장비",
+     "chg": -4.87,
+     "amt": 57031,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "SK스퀘어"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 38.33,
+     "amt": 10482,
+     "industry": "전기장비"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 6.01,
+     "amt": 5493,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 28.35,
+     "amt": 2594,
+     "industry": "비철금속"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 5.15,
+     "amt": 2320,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "하나에어로",
+     "code": "271160",
+     "chg": 22.44,
+     "amt": 1828,
+     "industry": "우주항공과국방"
+    },
+    {
+     "name": "AP위성",
+     "code": "211270",
+     "chg": 29.97,
+     "amt": 1418,
+     "industry": "통신장비"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 0.69,
+     "amt": 1273,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "기아",
+     "code": "000270",
+     "chg": 2.71,
+     "amt": 1223,
+     "industry": "자동차"
+    },
+    {
+     "name": "LIG디펜스앤에어로스페이스",
+     "code": "079550",
+     "chg": 2.99,
+     "amt": 1039,
+     "industry": "우주항공과국방"
+    },
+    {
+     "name": "한화에어로스페이스",
+     "code": "012450",
+     "chg": 3.72,
+     "amt": 1013,
+     "industry": "우주항공과국방"
+    }
+   ],
+   "hot": [
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 28.35,
+     "amt": 2594,
+     "industry": "비철금속"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 5.15,
+     "amt": 2320,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "하나에어로",
+     "code": "271160",
+     "chg": 22.44,
+     "amt": 1828,
+     "industry": "우주항공과국방"
+    },
+    {
+     "name": "AP위성",
+     "code": "211270",
+     "chg": 29.97,
+     "amt": 1418,
+     "industry": "통신장비"
+    },
+    {
+     "name": "삼성에피스홀딩스",
+     "code": "0126Z0",
+     "chg": 13.17,
+     "amt": 928,
+     "industry": "제약"
+    },
+    {
+     "name": "미래에셋벤처투자",
+     "code": "100790",
+     "chg": 7.84,
+     "amt": 494,
+     "industry": "창업투자"
+    },
+    {
+     "name": "한국정보인증",
+     "code": "053300",
+     "chg": 6.68,
+     "amt": 394,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "펩트론",
+     "code": "087010",
+     "chg": 10.61,
+     "amt": 361,
+     "industry": "생물공학"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
