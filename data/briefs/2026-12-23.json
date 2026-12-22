@@ -1,0 +1,343 @@
+{
+ "date": "2026-12-23",
+ "slots": {
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-23T01:31+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5173.41,
+     "chg": -2.21,
+     "date": "2026-12-22",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 744.27,
+     "chg": -1.97,
+     "date": "2026-12-22",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1336.9,
+     "chg": -0.41,
+     "date": "2026-12-22"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[美특징주]희토류 관련株, 대중국 AI 반도체 수출 규제 강화에 동반 '강세'",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQm5FcXJLS0J0UnVqQXlranBNRVFkejgxNkMtdzhvSUZWUU5aeFdFcGN3cVZ1XzhRX0JwVEktcDFzT0I1RGNYcnZDTmdmZHV0c2t6ZUZSYWxQMzRUTWEtRHFQU09PWlNBOGg2bDQ0UWxXN0JHVXBYYTRVUV9nWVpEZA?oc=5",
+     "time": "2026-12-23T01:06+09:00"
+    },
+    {
+     "title": "뉴욕증시 개장 전 특징주...대중 반도체 수출 규제 강화에 엔비디아·AMD 급락…희토류株 강세",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZDJCQnl2RE9obkoxRTJvRERnY1J3SGM2YWc5WHJMUlA3bmJGd3R3a0lRdTJzT3BERHZHMGN0NjZqWXNqRGRyMEgzbUR2anVhWU1JaGZHejgyQUZW?oc=5",
+     "time": "2026-12-22T23:28+09:00"
+    },
+    {
+     "title": "[영국 특징주] 英 증시, 2년 연속 월가 앞질러…AI·크루즈주 '웃고' 건설주 '울고'",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZcEpsaUhYMWtJUzRnc2RJLTcwM2hCVG1pVjhfdklTU2ZEMVkxWVplV3ZqRDg1T0Z0V2xDOEs3S3VmWGY1WndXTHp0WFlvd0FjR2o4WjItOWpaTzlO?oc=5",
+     "time": "2026-12-22T23:10+09:00"
+    },
+    {
+     "title": "[특징주] 한컴위드 낙폭 딛고 급반등…양자내성암호 특허",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XbW5JdDJVNTZWS0dnOEp3dmVaZDdseGJvOHZPc0E4cDNFT2F0akdOYWZWMU4tLVNNU2Y2a3hSNUdaaTk0ZF9FTTZIcTJlTmtvREw0TlZtREl4WDNBYUFNSEdiYmpyV2NR?oc=5",
+     "time": "2026-12-22T22:55+09:00"
+    },
+    {
+     "title": "[미국 특징주] 인텔, 中서 AI 칩 200만개 구매 약정 확보…엔비디아 빈자리 파고든다",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pT3dkREVBR0NZSVRacGU4dnBhdU9vQkUtVXZ1S0tUcHhFeGFzNUVtNGRURlFkU3U5cmZ5V1dLcV9odE1QVTRDcE93QjdBVE9xeUlIWlhhaWo1TklD?oc=5",
+     "time": "2026-12-22T22:51+09:00"
+    },
+    {
+     "title": "[특징주] 데스틴파워 상장일 널뛰기…44.5% 올라 마감",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVYmFHU3I2TDcyZDBWbHk2Yi10Ui1fOW13ZThWTzlCMFQzUEpaVmFGVzRIVkJsRU5PV1Yxb0pWempqS05GRHJ6ZUlhdXllQU9hMkdFVTdxTXE3VU5CU1lPQ20tQ0RWY0dj?oc=5",
+     "time": "2026-12-22T22:44+09:00"
+    },
+    {
+     "title": "[개장전특징주]엔비디아, 인텔, 길리어드 사이언스 外",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb3VYSDFYUEg1YWZSLWFNVEhYLURYZ2RBLVROR3o1NFAycExHR0FjRkgwRUJEdUJxbWFBajBxcVZ2dWNVZWlpaFNsRkJhOEpCVHpyUHplR1lrdGwyT3NqbnItRnhYLXpaM0p4aGNHbENsTU9OOTRPXzhEdTBQeVllNg?oc=5",
+     "time": "2026-12-22T22:34+09:00"
+    },
+    {
+     "title": "[美특징주]길리어드, 개장전 강세…다발성 골수종 치료제 '젠드미야' FDA 가속 승인",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTDZ3QXc3MlJjYTRYN3JVeVQ2QlhRQTlLMFg4QlR3SVNoN2dtOFkxdnB5MWNDaWZsbDJfcGNLbnVOWGxHMlFNd2wzMGlUWlliUDdNYWZtMDlJc3dXNml5UkpFTi1sb1JaVkp4a3ItUzluNFZ5RUZPWTRlRV95azJuNA?oc=5",
+     "time": "2026-12-22T22:27+09:00"
+    },
+    {
+     "title": "[美특징주]수전해 수주 80% 계약 전환한 플러그파워, 호재에도 개장전↓",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRVljSzVUbXQ2Yk5xN3JOQkZfZFF6Y0l6YjdxSTJnVlpRM0tSRkw4MENZajlfZU1ibkZwQkNFY3BQRFhtbXdrVWUwWi1sWDFJa2d2bFRLd3BjZVRsbFBocHk4RTZWUmo0bzNkck94cmxCLTRjMmxzc3UyRFNGTFlYWg?oc=5",
+     "time": "2026-12-22T21:55+09:00"
+    },
+    {
+     "title": "코스피 2.21% 하락 5천173선 마감…외국인 13일 연속 ‘팔자’",
+     "source": "공감신문",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wUTBVRU0teFBtYnAxdWJIWHVBMVJYNFBSTGwwcjYwNEpUVjBSY2VUemUydVV3UEMwVzhWTW1MUklUcms4OGJCNk1MSElSVzU3Nzl4cFhlU24wMWRmU3JJOTl1Uk9wb3JC?oc=5",
+     "time": "2026-12-22T21:51+09:00"
+    },
+    {
+     "title": "[美특징주]코스트코, 개장전 '반등'…관세 환급금 재투자로 판매 증가 지속",
+     "source": "www.edaily.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2Zab09yQmV1bUpIZHZPVzZFZEpFbFAxOW5CZzNhdnVybnRIVmIzTVNyenVkRkluNU12ZDltaEVHLTVmcHVobG9ES1dabnZ1dTYxRXVwSW5sLXg2WGNZMlBJOE1xTEh5STBDRGZJWi1ZV0N4dElQcFRsVTI5X3g5Sw?oc=5",
+     "time": "2026-12-22T21:12+09:00"
+    },
+    {
+     "title": "코스피, 美 반도체 규제 강화 여파 2%대 하락 5170선 마감",
+     "source": "www.ksdaily.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IMXh3U1BRNU5QMVM0aWQ4US1uelY0Zy05cnlNVnB2dkR6b2Nrdzh3bTVpa1VUdDc5eGZiODZxR282RWZId2VnamFTMUFPRzZOQmNyVWxUaUxLRXBRdHVYY3VVMlg5cTFySFhr?oc=5",
+     "time": "2026-12-22T18:56+09:00"
+    },
+    {
+     "title": "[마켓뷰] 美 반도체 수출 규제 우려에…코스피, 2% 하락 마감",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUtGbTZ5WEdGRnlvUVUwdGpfNXFtZHZ6ZnQtTG1CdC1rekstNHBlcXdRN0pwa3A4ejhXbkJ2dDRiUEloWG04eFVMa0F6NWFndnBLeThYS0I0RE5aMkNvRGx1NUMwbHZTSTNpaGZIOVJfaldxUk41SFRCQTRuVXNGY2pmZHFJdzFw0gGcAUFVX3lxTE1QS3ZTX0xYN1ZVdmVEQ1FqdXBfMGFzTHowaTBGSko0d3VYai1CRGc1NkxtWlFrWDYyaXZkRVVpTjI1SWZ2NUV4OENyUlNQNTF1SUpiSUVVY251ci0tY1drZ2tJSFh6WnhCV2ZxTTdUVEJVSlpQbFZTQWFDNk1jYnZSSlN0WnBxNHFQaUxWVjlUbDRIZXRKaDlRNmhYdw?oc=5",
+     "time": "2026-12-22T18:51+09:00"
+    },
+    {
+     "title": "코스피, 5,170선 마감…코스닥 동반 하락",
+     "source": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzZnFTdWlncHRVck5aZmhSMXllWkdDb0lBSDFDZjR6eUpmZVIzeVhHdU9qcmdYdFQwb3R2Ykg2SmhBQzVMOHhCSXVmX1NOd0FVNVNKVXBQZXotUmQ4eTIwUjRuc0FXbFU?oc=5",
+     "time": "2026-12-22T18:32+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피 5200선 내줬다…美 수출통제 직격탄",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vVWthSVFyaUhhX3ZiSTctaVJqTm5jVXBtMkg0bGw1Qkctc1pmWDNDcDByVHVfSVhGZnl1TTRqYnlwcGVJaVN4S0xHMlljbmk2VVA3WnVLWmdYMEZLczBtQ2UzTHlxcmNl?oc=5",
+     "time": "2026-12-22T18:00+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "비철금속",
+     "chg": 24.88,
+     "amt": 3114,
+     "top": [
+      "한컴위드",
+      "에이치브이엠",
+      "고려아연"
+     ]
+    },
+    {
+     "name": "통신장비",
+     "chg": 10.22,
+     "amt": 4347,
+     "top": [
+      "AP위성",
+      "대한광통신",
+      "자화전자"
+     ]
+    },
+    {
+     "name": "우주항공과국방",
+     "chg": 9.07,
+     "amt": 6879,
+     "top": [
+      "하나에어로",
+      "LIG디펜스앤에어로스페이스",
+      "한화에어로스페이스"
+     ]
+    },
+    {
+     "name": "제약",
+     "chg": 3.93,
+     "amt": 5342,
+     "top": [
+      "삼성에피스홀딩스",
+      "셀트리온",
+      "삼성바이오로직스"
+     ]
+    },
+    {
+     "name": "생물공학",
+     "chg": 3.52,
+     "amt": 3317,
+     "top": [
+      "넥스아이",
+      "프로티나",
+      "알테오젠"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "전자장비와기기",
+     "chg": -6.17,
+     "amt": 5618,
+     "top": [
+      "삼성전기",
+      "대덕전자",
+      "LG이노텍"
+     ]
+    },
+    {
+     "name": "전기제품",
+     "chg": -5.54,
+     "amt": 4231,
+     "top": [
+      "삼성SDI",
+      "LG에너지솔루션",
+      "에스피지"
+     ]
+    },
+    {
+     "name": "반도체와반도체장비",
+     "chg": -5.53,
+     "amt": 59198,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "SK스퀘어"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 32.0,
+     "amt": 10688,
+     "industry": "전기장비"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 5.77,
+     "amt": 5663,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 27.88,
+     "amt": 2775,
+     "industry": "비철금속"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 6.52,
+     "amt": 2476,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "하나에어로",
+     "code": "271160",
+     "chg": 22.44,
+     "amt": 1986,
+     "industry": "우주항공과국방"
+    },
+    {
+     "name": "AP위성",
+     "code": "211270",
+     "chg": 29.97,
+     "amt": 1420,
+     "industry": "통신장비"
+    },
+    {
+     "name": "기아",
+     "code": "000270",
+     "chg": 2.42,
+     "amt": 1232,
+     "industry": "자동차"
+    },
+    {
+     "name": "두산에너빌리티",
+     "code": "034020",
+     "chg": 0.39,
+     "amt": 1078,
+     "industry": "기계"
+    },
+    {
+     "name": "LIG디펜스앤에어로스페이스",
+     "code": "079550",
+     "chg": 2.27,
+     "amt": 1053,
+     "industry": "우주항공과국방"
+    },
+    {
+     "name": "한화에어로스페이스",
+     "code": "012450",
+     "chg": 3.86,
+     "amt": 1026,
+     "industry": "우주항공과국방"
+    }
+   ],
+   "hot": [
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 27.88,
+     "amt": 2775,
+     "industry": "비철금속"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 6.52,
+     "amt": 2476,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "하나에어로",
+     "code": "271160",
+     "chg": 22.44,
+     "amt": 1986,
+     "industry": "우주항공과국방"
+    },
+    {
+     "name": "AP위성",
+     "code": "211270",
+     "chg": 29.97,
+     "amt": 1420,
+     "industry": "통신장비"
+    },
+    {
+     "name": "삼성에피스홀딩스",
+     "code": "0126Z0",
+     "chg": 14.87,
+     "amt": 1008,
+     "industry": "제약"
+    },
+    {
+     "name": "미래에셋벤처투자",
+     "code": "100790",
+     "chg": 6.62,
+     "amt": 528,
+     "industry": "창업투자"
+    },
+    {
+     "name": "한국정보인증",
+     "code": "053300",
+     "chg": 6.68,
+     "amt": 394,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "펩트론",
+     "code": "087010",
+     "chg": 10.5,
+     "amt": 369,
+     "industry": "생물공학"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  }
+ }
+}
