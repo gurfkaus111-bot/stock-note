@@ -462,6 +462,314 @@
      "time": "2026-12-23T08:10+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-23T16:44+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5223.44,
+     "chg": 0.97,
+     "date": "2026-12-23",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 740.53,
+     "chg": -0.5,
+     "date": "2026-12-23",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1339.56,
+     "chg": 0.6,
+     "date": "2026-12-23"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "코스피, 美 반도체주 급락에도 '상승'...외국인 14일 만에 '순매수'",
+     "source": "금융소비자뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WLUVJdjNzVVRkREk0dmlGU2cxeDlBay1ZMk01WG15YS1nQWVNb01abXFnX0pVLTRUREFkSlh0RWl4YU94TFpkM3Jmb0VkbmV5MWhDWWg5ZDFHNnBhVmt1T2Uzd3lEdHhubGc?oc=5",
+     "time": "2026-12-23T16:31+09:00"
+    },
+    {
+     "title": "[KDF 시황] 코스피 0.97%↑ 5223.44 마감… 미래대응기금 운용 첫날, 외국인 14거래일 만에 순매수",
+     "source": "한국면세뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54NlAzbnY5RzR3ZDRkcExCUWdibElHN1Etb1B2c1pxQXRCX2ozdHNoN3FPV1RNXzFvRkZnRjBWeHZ2Q1V4RDhreVlzVGc1ZXVuS1JuN09KaGcyeW9VYWxnSmlEOHM5UzBqR2c?oc=5",
+     "time": "2026-12-23T16:27+09:00"
+    },
+    {
+     "title": "[증시분석] 외국인 14거래일 만에 돌아섰다…코스피 5,223, 반등의 시작인가",
+     "source": "강릉뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0R2RBVTRLeHYwcjhCdmFJTWo1QVRiVkVvQXJ4QmZkZmNOUE5RSGw5My1MZkU2b0FzZkxNUzFSWFF2c293NmZKMlJad3lPTnZseEJtY3ROS3ZJRmFvTFBBWFZ4bnpEWl9KWkkydDdkVQ?oc=5",
+     "time": "2026-12-23T16:20+09:00"
+    },
+    {
+     "title": "외국인 14거래일 만에 '사자'…코스피 5220선 반등",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUN2tDWC1KSFd1b1ZnazhIU0pBQktaMzExc0Rfa1dDYm5ndmdmMXI0S3pGcnkwU2ZXVkxoa0NqT0ptbG1VQ1MyTEJBUklsRzF0VXpwUGpHU1RET3RzenBTSmROcnhjSEVv0gFuQVVfeXFMTnZ6eDBaVWhhaDRVbkt3bjhwbmRoMFl2N2pfRlh3enc2QkEwLVNEc3pkbEVHY1MyRWhTbVV1enRMLUEyeTR3T0Z4UWZqY2hjMElQQ3gzVlpzcng4Z3JzNF9seVJMUEU0UE95a0xBUmc?oc=5",
+     "time": "2026-12-23T16:17+09:00"
+    },
+    {
+     "title": "미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합)",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43dVRHdFZ4MWoyNHM2a0pRUU9RU2pLX2w2UmVfV2ZnTEFPMHk0VnNOMU1mTmQ3eWhfUDg3Y3dpT052aERCQXpJTFEwTGtsZnh3Smc?oc=5",
+     "time": "2026-12-23T16:16+09:00"
+    },
+    {
+     "title": "코스피, 외국인 14일 연속 '팔자'에도 5200선 탈환…기관, ‘1조 순매수’ 반등 주도",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WS0hWd0Q2MGIwMnQyRnJCZWFRM2o0WlNBMl8zV1lsaVBZY0VjYXFJdjFEYUMwclVvcHFUbmdJclJyWnZlUlgxLTJGZEllN3pDS0VBZw?oc=5",
+     "time": "2026-12-23T16:02+09:00"
+    },
+    {
+     "title": "[코스닥 외국인] 레인보우로보틱스·메지온 사고 에코프로 아이씨티케이 팔았다",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91U2xsNDRKbHFUSm9UOG9SSlZDODFJeU1EckpjSlAzUWVZc0l5TmxISjNUZzYxUWdtLTl1OXZadnBfaHE5Y0ZadENEQ1FOZVpqNWc5MGhCbGlzNjRKSHZQR0NLRjBaOGhfMmZ5Q3FtYUdrVEHSAXdBVV95cUxPZ1c0MjVlSmpxdnRRUjNKZ1VrNWl5SHIzckFELVpUSWFfNHhmSTZmNy05SS1nX1hyQ0FMaXVxR0hnQV9Tc1lGWnZiRXhqRTFGdVduZ1ZkT1lIQW83S2s5X01VYkVkaFV6YkRjR0JJMzNPeEF1MUpjQQ?oc=5",
+     "time": "2026-12-23T15:57+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피, 기관 순매수에 5200선 회복…원전주 강세",
+     "source": "블록미디어",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tTlVmcjVrX0VWWWY5Y04weTRQcl9PWGdITm5KOVhGM0pLbWxNOVotMHdzZDdMWWl2UHQ4a05za2NFRWtFcm40YUpTQS1CYWdwRmpLb1FFNkM?oc=5",
+     "time": "2026-12-23T15:41+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피, 기관 순매수에 5220선 회복…코스닥은 하락",
+     "source": "브릿지경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yQ19JUkdyS3AzTnJkTkNKLW1rb1FSS2dtck80dlhxYjBmYWx5a3IyejhMbnIzTGVwNjdFY2ZZekRJbDcwRmdISDhJTVZfcjF2RzN2SGRaY0RoUQ?oc=5",
+     "time": "2026-12-23T15:37+09:00"
+    },
+    {
+     "title": "“삼전닉스 팔고 셀트리온·대한항공 샀다”… 외국인 골라 담은 주식은",
+     "source": "인사이트코리아",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzeFlfSExQV1BLM3RjODc4S1R0ajItLUF1ZXBZUnkwMFFkWFMwd1h0a0JrcnVBaTlZSUhIS1FpZkZtclFiNUtEU2F5VU52T1Nael9YT0lHWEVDaEtiemJ1NVUwV3R1c1kxMkxYR0VFdTN4UzjSAXdBVV95cUxQcHQ0ZmtJNTRFWVdPN1JqelhWVmRzT29qX1h6N1pja0pXWnd0UUZFdTNMY1dpZGhnZGYyR2hVT3VBMDZCN19TUDVDWjF3T2V3MmNxeGlDbTNodUpLT0lhUy1lZi1hQjI5VF9zaU83S1Y3WXQzcXJ5cw?oc=5",
+     "time": "2026-12-23T13:41+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "건축자재",
+     "chg": 22.85,
+     "amt": 1707,
+     "top": [
+      "삼표시멘트",
+      "유니온",
+      "KCC"
+     ]
+    },
+    {
+     "name": "식품",
+     "chg": 22.46,
+     "amt": 9540,
+     "top": [
+      "엠디에스코리아",
+      "삼양식품",
+      "메지온"
+     ]
+    },
+    {
+     "name": "소프트웨어",
+     "chg": 9.88,
+     "amt": 19320,
+     "top": [
+      "엔키화이트햇",
+      "다비오",
+      "안랩"
+     ]
+    },
+    {
+     "name": "에너지장비및서비스",
+     "chg": 6.67,
+     "amt": 1506,
+     "top": [
+      "비에이치아이",
+      "오르비텍",
+      "한화솔루션"
+     ]
+    },
+    {
+     "name": "전기장비",
+     "chg": 5.57,
+     "amt": 6450,
+     "top": [
+      "데스틴파워",
+      "LS에코에너지",
+      "효성중공업"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "화학",
+     "chg": -2.68,
+     "amt": 2199,
+     "top": [
+      "포스코퓨처엠",
+      "후성",
+      "LG화학"
+     ]
+    },
+    {
+     "name": "전기제품",
+     "chg": -2.13,
+     "amt": 3661,
+     "top": [
+      "삼성SDI",
+      "LG에너지솔루션",
+      "에코프로비엠"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": -1.97,
+     "amt": 4306,
+     "top": [
+      "삼성에스디에스",
+      "LG씨엔에스",
+      "현대오토에버"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "삼성전자",
+     "code": "005930",
+     "chg": 1.62,
+     "amt": 28232,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 0.42,
+     "amt": 19569,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 14.17,
+     "amt": 8828,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "엠디에스코리아",
+     "code": "0159M0",
+     "chg": 24.7,
+     "amt": 8482,
+     "industry": "식품"
+    },
+    {
+     "name": "두산에너빌리티",
+     "code": "034020",
+     "chg": 8.67,
+     "amt": 3367,
+     "industry": "기계"
+    },
+    {
+     "name": "현대차",
+     "code": "005380",
+     "chg": 0.16,
+     "amt": 2978,
+     "industry": "자동차"
+    },
+    {
+     "name": "SK스퀘어",
+     "code": "402340",
+     "chg": 0.87,
+     "amt": 2496,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 3.86,
+     "amt": 2468,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 2.34,
+     "amt": 2265,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 4.15,
+     "amt": 2151,
+     "industry": "전기장비"
+    }
+   ],
+   "hot": [
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 14.17,
+     "amt": 8828,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "두산에너빌리티",
+     "code": "034020",
+     "chg": 8.67,
+     "amt": 3367,
+     "industry": "기계"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 29.91,
+     "amt": 2107,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "삼표시멘트",
+     "code": "038500",
+     "chg": 25.04,
+     "amt": 1385,
+     "industry": "건축자재"
+    },
+    {
+     "name": "현대건설",
+     "code": "000720",
+     "chg": 8.55,
+     "amt": 844,
+     "industry": "건설"
+    },
+    {
+     "name": "에이피알",
+     "code": "278470",
+     "chg": 5.12,
+     "amt": 806,
+     "industry": "화장품"
+    },
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 5.11,
+     "amt": 770,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "라온시큐어",
+     "code": "042510",
+     "chg": 11.68,
+     "amt": 711,
+     "industry": "소프트웨어"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
