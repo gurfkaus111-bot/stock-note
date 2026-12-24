@@ -462,6 +462,344 @@
      "time": "2026-12-24T08:49+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-24T16:47+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5246.43,
+     "chg": 0.44,
+     "date": "2026-12-24",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 737.23,
+     "chg": -0.45,
+     "date": "2026-12-24",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1336.67,
+     "chg": 0.03,
+     "date": "2026-12-24"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "'낯선 사람들의 불친절'에 휘둘린 증시…외국인 순매수·코스피 동조화 역대 최고",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wUkd4eGZ0am9mSTl4R2pMQzJKZkk4MmhOYnk0TjZ2QmJsTy1xaXBZcHVsUW8xZ3NSSmxJcHZ0elJVanM1M1plTHNhQmNHVVdKSDQxbFJ0eUk4UQ?oc=5",
+     "time": "2026-12-24T16:33+09:00"
+    },
+    {
+     "title": "[코스닥 외국인] 지니언스·보로노이 집중 매수…루닛은 팔았다",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RT1liSGs3bG50eF9QbktpblExNUJTVllPQ3BjLVF4SndZZVg0R3k1VkV1OUdJaU9oT1NLZVB0dEZYUHYtVk8tamZvUmZoT1YtdGlaV0E2OWtIYjRSeXd6ZWgxTDFzLVlwRWNnMDJnN19vX3fSAXdBVV95cUxPcGVobFNqdHVnRVZSalpXMnMyZ2NzdGZqTXRqem1qNHFXQ1Z2a2p4cUNXQk5ScjV2T2NnRlR3bWdnYVVqaDFQakJCU3JlLUVyN1ZpeEV0Y1BLZjRDQWtkZVozdW5EZUZtRzRuS3Jid25ISFJjSjFiaw?oc=5",
+     "time": "2026-12-24T15:55+09:00"
+    },
+    {
+     "title": "외국인 13.7조 던질 때 누가 받았나…'기타법인'에서 '기관'으로 바뀐 방어선",
+     "source": "투데이e코노믹",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZVDlSaEw3QlJQWUoyalMxN3BIVW1OekI3TXlnVm00OW9zTGRELThFTW1Sa1IxWTRaVFVlMjdxMU8xNExkV3dTNDJSbGZUNWsydlpIUHFCSTZ6V2c3UGN0bE93WUlxZWM?oc=5",
+     "time": "2026-12-24T15:14+09:00"
+    },
+    {
+     "title": "[장중수급포착] 코스리거글로벌, 외국인/기관 동시 순매수… 주가 +26.27%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WZGVOTG51T0RYZGdVOVYzcmM2eGdjYzVfelRaRHBZaVVCVWJvUTNVT2JtdWFCdm9ZMklWQUZIWHlLMHN5eFBZS2tTeExaR0t3MmlKY3l2dVRTMW9l?oc=5",
+     "time": "2026-12-24T14:35+09:00"
+    },
+    {
+     "title": "[특징주] 미래에셋벤처투자, 스페이스X 호재·국민성장펀드 기대감에 13%대 급등",
+     "source": "와이드경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tR2M2QWVuSDdLeEQtMzBudy1taXhlNHMzS0pmR0pGUUxWZlA3S2hWeGN6MDVxMUtxV21oeXRucm4yUzl0a254dE5XN3RndXZxM0V6aVc0VFZMdE1OSnJBOFc5ZHhVVXdrV2dOcA?oc=5",
+     "time": "2026-12-24T14:24+09:00"
+    },
+    {
+     "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbjVFRkZQYTFncnlKaHRBcXRfUmUwTjhaOW9sT19haDRrNWg5ekdJWE8yRmZmNmYza0I1bkt4TGhHRlVWdnlrLV9VOGdYLUsySnkyMkdaV3V6aFhsMG9OVjgtMTRRczZz0gFuQVVfeXFMUHZic3dKN0lzU3NsWk9QQnF0YzBzcFhSTUd2NlVKaWVnUEJfcWFrcnJoeHJpdENkWUpzc1ppY0pYR2ZfblNmMkFaQTdMcDlJdXVxLVJRR0NOdUl1OVgzU0pONUFGeHhhWjdMMHpPRUE?oc=5",
+     "time": "2026-12-24T14:22+09:00"
+    },
+    {
+     "title": "[장중수급포착] 세아베스틸지주, 외국인/기관 동시 순매수… 주가 +10.26%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zTFV3Vl95Rk1VZHowdWJETnFfZl9xTXByeG9HaUEwaHN5a24zN1hsVnBRdl84a0hIUHBUbmdyZFI4TGpBU3VrS2h3VGdOTVlXVVR5Z1lmdWVHaWx4?oc=5",
+     "time": "2026-12-24T13:30+09:00"
+    },
+    {
+     "title": "日주식 외국인 순매수 13년 만 최대…비AI주로 이동",
+     "source": "연합인포맥스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BUW4weDVvcjFqZTB3Q3Nka1RNZDd4XzNFQS1XUW9xV19PU1JaSU5Yc1FRamNZdm1sY1dVUEgwa2t1MGdKYVV5RkVNRFA4a2VUSVFPeEt4WGdURlozaDY4bnllMTJKd29HOWVBdGdFOVo?oc=5",
+     "time": "2026-12-24T12:59+09:00"
+    },
+    {
+     "title": "기관 1조원 순매수에 코스피 5250선 강보합⋯코스닥 하락 전환",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91anVUYnlST1MwMDMwaGYtNWVCSTRneVFYOFRWVE4wbFkwM3d1TzBMa1B4RG9QNEVKdjV3N0RFV1JpU3U4cFhmdWk0M1AxdWJ6bDhncQ?oc=5",
+     "time": "2026-12-24T12:34+09:00"
+    },
+    {
+     "title": "[오전 증시] 2026.12.24｜미 반도체 반등, 코스피 오르고 코스닥 하락",
+     "source": "www.standingout.kr",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KNkdySGh1bEoxQWJoMkhoS3FtbU9OZVZqX0cyNDF6ZVp1MEZrS3RWY0lPSUpVRnFxejlCbzRsNFNRM1ZiVktMelhCckpvX2NLbjdfMnljU0hMUjFBYUs0RWhHQ19YZVBVVEY4?oc=5",
+     "time": "2026-12-24T12:24+09:00"
+    },
+    {
+     "title": "[오전시황] 코스피 산타랠리 이어가나...코스닥 뉴온, 파이온엑스 상한가",
+     "source": "중기이코노미",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrc0w5cGs5N0IxTkU1WENJc1ZxNkp5aldRanU5WDNmS0FrTEt1aGk0UDl2UzBWWktXVVNTTFU2VnExbHRJUjJ3T2RSVDZwcXJxQUdLaHd4VDl0U2tqSTIza1NVZ2EycXNGbGc?oc=5",
+     "time": "2026-12-24T12:12+09:00"
+    },
+    {
+     "title": "[장중수급포착] 지니언스, 외국인/기관 동시 순매수… 주가 +10.49%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52WjdQaWJoemtJaGliN0xucnpyNnJLakJJTE1yZnZ1LUdTRDUyQVVFdHdjOVB0d2NfakZoX0ZlaGYwb2lwSFpNNXlHaDU1ZHl0VmhPbUw0VlJPQmNO?oc=5",
+     "time": "2026-12-24T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 오이솔루션, 외국인/기관 동시 순매수… 주가 +7.01%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jNmZHUmN2ZHVJbUlTMUVXOTVhSnFvSF9LRVQzTHlUUV9fYldqUzNCazZlMVU4X2ZOZkhrXzZXZjB4OEtCR3c5Skp5LWVxWF9yczVDbTVZaHNUY3p5?oc=5",
+     "time": "2026-12-24T11:30+09:00"
+    },
+    {
+     "title": "[오전시황] 기관이 떠받친 코스피…크리스마스 앞두고 이틀 연속 반등",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxUXJ3bGNSdzNWMXlxVzZ3NE9tZWZrZUNXQS01Zy0wS3dFUFdNN1lURW85Z01zWHJXNHE1U0lHNGcxV01hMEZMa2xVYkNfdl9kbkMzaU5fU1hVZw?oc=5",
+     "time": "2026-12-24T11:23+09:00"
+    },
+    {
+     "title": "크리스마스 이브 '산타랠리' 오나…5300선 턱밑까지 오른 코스피 [fn오전시황]",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mMGVsS1BzeU5meF9NSUphdlhjalA1bVRtVDMzZm1hQmU4MlNjRlpULUc4VU9ldkQxWFh6S2JBUGV3YV83UWQzRk44dHBFc201TllaNXFhU2Z0QQ?oc=5",
+     "time": "2026-12-24T10:08+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "창업투자",
+     "chg": 20.72,
+     "amt": 5348,
+     "top": [
+      "아주IB투자",
+      "미래에셋벤처투자",
+      "SV인베스트먼트"
+     ]
+    },
+    {
+     "name": "전자장비와기기",
+     "chg": 6.72,
+     "amt": 5004,
+     "top": [
+      "삼성전기",
+      "비에이치",
+      "LG이노텍"
+     ]
+    },
+    {
+     "name": "자동차부품",
+     "chg": 5.15,
+     "amt": 4810,
+     "top": [
+      "현대모비스",
+      "화신정공",
+      "한라캐스트"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": 4.9,
+     "amt": 8365,
+     "top": [
+      "LG씨엔에스",
+      "삼성에스디에스",
+      "현대오토에버"
+     ]
+    },
+    {
+     "name": "우주항공과국방",
+     "chg": 1.33,
+     "amt": 3154,
+     "top": [
+      "한화에어로스페이스",
+      "그린광학",
+      "스피어"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "식품",
+     "chg": -8.7,
+     "amt": 1563,
+     "top": [
+      "엠디에스코리아",
+      "삼양식품",
+      "메지온"
+     ]
+    },
+    {
+     "name": "전기제품",
+     "chg": -2.1,
+     "amt": 2958,
+     "top": [
+      "삼성SDI",
+      "LG에너지솔루션",
+      "에스피지"
+     ]
+    },
+    {
+     "name": "제약",
+     "chg": -2.04,
+     "amt": 2945,
+     "top": [
+      "셀트리온",
+      "보로노이",
+      "삼성바이오로직스"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 0.08,
+     "amt": 20992,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "삼성전자",
+     "code": "005930",
+     "chg": 1.71,
+     "amt": 20704,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 190.63,
+     "amt": 15563,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 3.41,
+     "amt": 7502,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "현대차",
+     "code": "005380",
+     "chg": 3.0,
+     "amt": 4157,
+     "industry": "자동차"
+    },
+    {
+     "name": "아주IB투자",
+     "code": "027360",
+     "chg": 26.94,
+     "amt": 3203,
+     "industry": "창업투자"
+    },
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "chg": 6.74,
+     "amt": 2679,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "삼성전기",
+     "code": "009150",
+     "chg": 0.65,
+     "amt": 2173,
+     "industry": "전자장비와기기"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 4.83,
+     "amt": 2141,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "SK스퀘어",
+     "code": "402340",
+     "chg": 2.45,
+     "amt": 1990,
+     "industry": "반도체와반도체장비"
+    }
+   ],
+   "hot": [
+    {
+     "name": "아주IB투자",
+     "code": "027360",
+     "chg": 26.94,
+     "amt": 3203,
+     "industry": "창업투자"
+    },
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "chg": 6.74,
+     "amt": 2679,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "미래에셋벤처투자",
+     "code": "100790",
+     "chg": 12.47,
+     "amt": 1928,
+     "industry": "창업투자"
+    },
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 13.98,
+     "amt": 1884,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "비에이치",
+     "code": "090460",
+     "chg": 22.39,
+     "amt": 1203,
+     "industry": "전자장비와기기"
+    },
+    {
+     "name": "현대오토에버",
+     "code": "307950",
+     "chg": 8.52,
+     "amt": 1137,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "LG이노텍",
+     "code": "011070",
+     "chg": 6.99,
+     "amt": 830,
+     "industry": "전자장비와기기"
+    },
+    {
+     "name": "한라캐스트",
+     "code": "125490",
+     "chg": 6.3,
+     "amt": 376,
+     "industry": "자동차부품"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
