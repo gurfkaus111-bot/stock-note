@@ -338,6 +338,130 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-24T11:12+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 25028.96,
+     "chg": 1.14,
+     "date": "2026-12-23"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7378.44,
+     "chg": 0.82,
+     "date": "2026-12-23"
+    },
+    {
+     "name": "다우존스",
+     "value": 50106.46,
+     "chg": 0.65,
+     "date": "2026-12-23"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1334.68,
+     "chg": -0.12,
+     "date": "2026-12-24"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[오늘증시] 美·中 '무역휴전' 연장에 코스피 훈풍…5300선 재도전",
+     "source": "오늘경제",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80ekkyZk9hUXVJSkZLYXZqYldwcmVYd193Zk5KVEFuS2tJNGdoLVVFLVVwRUlHS0N4cXg5N1FuTkNHUTJBOThCOXlsMDJRWG9SbDFrczJleW1YOC10Wkg2eDlPRURTTFJnMDJ6SF9mUGd6SzQ?oc=5",
+     "time": "2026-12-24T10:47+09:00"
+    },
+    {
+     "title": "크리스마스를 앞두고 미국 증시가 급등했다.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TUTd6dzFsejZpRU1ocU5FY2RLR19nLW9rLVg5dl9MVnlmNVJKUlJjUVdtZEZKa29KVzVObmstZjJ0UEI1OVB4WmVaMFZWOTktUjRueHlsU2NvOHFpRUFhUmRUMFRadmRoWDl4Y0Y3aEhLblBX?oc=5",
+     "time": "2026-12-24T10:42+09:00"
+    },
+    {
+     "title": "외국인 '팔자' 13거래일 만에 주춤, 보유비중 37% '4월 수준'…환율 안정·미중 무역 휴전에 증시 복귀 기대",
+     "source": "Queen 이코노미퀸",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTaks3cURBZ1pVdDExU3hFYzk4NFVSaTJ4Z2M1c1lUZ1BOTEQzYU5LYmZaNjhidzlibXdYR0gwdXl0SUhkQU16UWlmUFpOOUxLcWdoNm9JS05zMmVHbDV0WS1BODFFNWl4?oc=5",
+     "time": "2026-12-24T10:41+09:00"
+    },
+    {
+     "title": "[서학개미 레이더] 다우 5만선 되찾았다…25일 새벽 3시 조기 마감",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SV0VuNUFYSF9RVXJoU0RhWDJaYjdnSE9ZV09HZXdWMFFPQ201V2RZZUROcE1IWVR5ajBJeWhYLVQ0bGZfbF9mR1hn?oc=5",
+     "time": "2026-12-24T10:27+09:00"
+    },
+    {
+     "title": "미국 증시 동향(12월 24일): 다우지수 5만점 재진입, 나스닥 1.14% 상승, 앤트로픽 약 11% 급등해 시가총액 2조달러 재탈환, 반도체주 일제 반등",
+     "source": "深潮TechFlow",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQnkyMzgtcEkxd3ozWHQ4YWdNd3plN2p1cC1GZXN6dlVFc0xPNGZmOWsyd2RSX0JmMnVUYjlTZzNJSEVFUGlYaTBPX3pFWnYtclFXSFQyanhzTUhuQWVDbkhFeVhkZnRzV29JX2JxMUgzczg4VlNXN0ZyUUtVVmZsOEhEWVhpWUd2UjNYZ0x0eUJGQzlzN1NlaFJ3QnNncWc2UGlXMFlEb05RNThRS1I2Z1M2OUMzZWFNTVhn?oc=5",
+     "time": "2026-12-24T10:27+09:00"
+    },
+    {
+     "title": "AI 몰린 美 전력망 16.3GW 구멍…예비율 8%뿐",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DV1MycDQ1UzNmRzh1VHRRTVZ1dDEzSEZvbnEyZ3N1N3otT1R4dnBPTlF2Tk1TTEhLOVVzeHJhT2RPal83bUY2a3lB?oc=5",
+     "time": "2026-12-24T10:26+09:00"
+    },
+    {
+     "title": "뉴욕증시, 반도체 수출통제법·엔비디아 강등에 하락…나스닥 1.08%↓",
+     "source": "씬짜오베트남",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Ud1JIRGotYVBnMy1PNlYtaFh6WE5FazBQaGRNTjRHU3VJM18xaGFIYnIteEtHck92UHR6RDUwbzFzWUNJOE9KNw?oc=5",
+     "time": "2026-12-24T10:17+09:00"
+    },
+    {
+     "title": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrdDVoSHNnSGUyYTluTVdLRzNwLVJHZ19BS2tBQmtCQmJ4NE5IRmdVT3JMNXo1cGdZVkVDRlYteXhUYXRtZVRTSVdYT0ItaU42YUZYWTdUVGdHTDZKTUxMYXlGck9ZbW1m?oc=5",
+     "time": "2026-12-24T10:15+09:00"
+    },
+    {
+     "title": "엔비디아 하루 만에 4.36% 급반등…삼성전자·SK하이닉스 오늘 다시 날아오를까",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsdnI5VmJLajJzT2pYRHc4bzFyU3hzSFBidjV4dmhMNjBYZWFoNldSSW1Zck8tR1BiRng4RDl2WjlHWjZnSEwwREdYWkFHMlVVcFZYR3hxT0RoNm9GTDRQMHRWZG1ISFdYSDJvMVVR?oc=5",
+     "time": "2026-12-24T10:12+09:00"
+    },
+    {
+     "title": "뉴욕증시, 트럼프 반도체 수출통제법 반대에 기술주 매수세 유입",
+     "source": "세이프머니",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IVVZOMHRyYXk0RlJaNGxraHRydEhNMHRrcnRrcUdvUVlUMTRlS1YtektBV0t6TXhMY1hSQ3N1VTZhbjNDRk00c2ExU1pqdm9UamdMUEhIX2U4a3NDYmoxX0d1bHFLNU5jazFIa3ln?oc=5",
+     "time": "2026-12-24T09:50+09:00"
+    },
+    {
+     "title": "[뉴욕증시] 다우 5만선 회복…미·중 무역휴전 연장",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mMHQ2QVBKOGwyQ2lZVmFRTl9VZG9KcUw4cmpoWnBmWkxQX0puOW1SVmE2UG5XR3ByUHpFWXEzOVFueDRoMGl0b0xkdklRTkstbXhhTy10UUZLNlo4LWgzSjdGd2oyUFk2?oc=5",
+     "time": "2026-12-24T09:39+09:00"
+    },
+    {
+     "title": "美 증시 훈풍에 日 도쿄증시 반등 출발…닛케이 0.81%↑",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93QTczUmNzeHJLMEh5SkptaWl0YlZ1NlJ4S1VzVjJGOWV0MEhOcS1qc3M3UXVBcWhsRWt5Rld3RmlKSmVXcjhSRWZzUHU3UHBjZko2VkpXXzhXZDdwZVlld9IBeEFVX3lxTFBKcHZVSWpneEZiVTBsc1laWnZKemZac1daSmp0VXdidEc5eWJkYlI2eUV2NGNwOTJZa05icmprckFQek51NEl4d0ZBeHJZZ2FSaDQycGlDMFg3YUZfQ3VqcjZzOHBzNGdBU29WQ0J2d3NKRjFzY0dKcA?oc=5",
+     "time": "2026-12-24T09:35+09:00"
+    },
+    {
+     "title": "美 증시 일제상승...반도체·AI 훈풍, 앤트로픽 10.9% 급등·나스닥 1.14%↑",
+     "source": "nbn 시사경제",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJZGJNMXNfcm1Nd3M4OENUMEZvNHNLeVVTZk5TZWlTdmZaODhhVVR6ek9ORl8yR1BmSTNSTDg5STNjdy1CRHNIMm9jQ0VQd20zZlhUM1FfOEI3eDhEcDd6SE9JcEZvenRLWWc?oc=5",
+     "time": "2026-12-24T09:16+09:00"
+    },
+    {
+     "title": "뉴욕증시, 반도체 강세에 하루만에 반등…나스닥 2만 5000선 회복",
+     "source": "우리경제신문",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BQlhPRzM5RXJnVk9mS09nTE51UDNtU1RNNEV6bU1mbEVCXzVYcDBaMTQyZUlVZ0JveGNxSUp6NE9VTmZFMHRuRGNiQXo0SkNxRlNzbnFJc1c?oc=5",
+     "time": "2026-12-24T08:58+09:00"
+    },
+    {
+     "title": "나스닥 2만5000 회복, 엔비디아 4%대 반등 이끌어",
+     "source": "kmjournal",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJeW9pd2c3U2REeDZkRHZJcGpaM0VtZkx2TmtfTEJtUWpaUHRDem0xOExDNzVHaDV1T2dtNzhjUnJPWGVmQTRKbmdJWXJGU0NzaFAyNENOb2xTU1RaTER6dUUtT3BsOVJwTGpj?oc=5",
+     "time": "2026-12-24T08:49+09:00"
+    }
+   ]
   }
  }
 }
