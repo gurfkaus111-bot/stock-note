@@ -338,6 +338,130 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-25T11:07+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 25187.15,
+     "chg": 0.63,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7430.93,
+     "chg": 0.71,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "다우존스",
+     "value": 50539.15,
+     "chg": 0.86,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1333.06,
+     "chg": -0.24,
+     "date": "2026-12-25"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "KB자산운용 미국 초대형주 ETF…AI 승자 바뀌면 교체",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lc09xTnlfZDFzbm5STnczeHNvb1VIcXRBSDFaUmJDSTl2cWxBcUVyNjJkbFZoZFc5ZTZSN2FBOEk1ZnB3c0ZvLXgtenpDZkpSSl9LZHR0MmpzalhhWkY5dDBHS1pWU2lq?oc=5",
+     "time": "2026-12-25T11:00+09:00"
+    },
+    {
+     "title": "뉴욕증시, 산타 랠리 기대에 일제히 상승…다우 0.86%↑",
+     "source": "산경투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNTC1NeWdRTHo1MThSNVh6VE5CNXZ5ck5Zc3RlakdvVVc2WWtVWXNuUURMNTlQRW5UdW9EbWtBaTdmMG9NblhiVEdzNG81bWdIVzZGdS1xZDBBQktiMUtWWFl5ZmFJeHR2Q3lONHJ0SHTSAXRBVV95cUxNRlkxeTRzMS1kREZZUnV3NUVMSGg2b2x4REV2SFFPWFdyczRwSlFwMWR0VG8xVXdTVnplV0FDNktwMzUzc1R5SWJMSVpqT3M3cl9BLW8xQWljaVF3MThnMFJNa05vUzVudDVtRmJrbHR1RTJUbQ?oc=5",
+     "time": "2026-12-25T10:51+09:00"
+    },
+    {
+     "title": "뉴욕증시, 미·중 무역 휴전 연장에 상승…빅테크 강세에도 반도체 ETF 0.96% 하락",
+     "source": "베타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lTGNQdDUxMllUNmUzWWkzVHNIM0FOTU5OaVZNNFA3cG9ESzE5S3NVQWowblItSUpoSjQ4MEllZEtaLXktOE9pRnpmMno1Z0dPMUp2b1QtWkpjV0lYVk9DX3VkSjQ?oc=5",
+     "time": "2026-12-25T10:32+09:00"
+    },
+    {
+     "title": "AI 투자 계속될까 꺾일까…삼성전자·SK하이닉스 운명 가른다",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nTFppUHBnelBVZGlDTVRLYzRxTVZmLVVweXR2b0oteWlnU01YZ2JKVVdiZ19FbEtFYXFtZExQeVdRNHBaNDVNaUVVWTlfTllSLVhIcjNmYUhMUkkyY0MyYVg3OHdxY0hOYTh2UWhvOUhPQzjSAXdBVV95cUxOV3JfOTZNWkhBVGFyS1R4eUpZQ0VOc19iVV9BdWp5bG9mSEM3SGNxQnMxTURUSGk2WDg5YVRPeWcxTHE0ZnA1UW5rRV94VzZ3OTEtYmhXWllnT1otMXRfX2tYdlUzUDV6RldaOEFTRGpHV1ZSNC1rYw?oc=5",
+     "time": "2026-12-25T10:16+09:00"
+    },
+    {
+     "title": "미국 증시 흐름(12월 25일): 크리스마스 이브 미국 증시 전반 상승으로 2주 연속 우세장 마감, Anthropic 종가 기준 사상 최고치 기록, Strategy 7% 이상 상승, 반도체주 하락세",
+     "source": "深潮TechFlow",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZE5lN1I0UUtBMUlaSGpOc3Rad25OSzBVX3Q0VHA5dEQtSDEyNktWdWE1OGJkMkxpQkVEVTJoSklla3k3bXZtX0YtVTNCaG5FeWxlQ2Q0SzdnQUVjQmN6djljYmlsSlNiZFd4QkkxSWRheEJ5LV9TVzFNMmJGLTBKNUphcDIyTXVUODl1QlRQSHRFeW9BbzJ3ZktMUWdhazZWVU5VRlpqUjNNeEQ3Si0zSThtYS1od2M?oc=5",
+     "time": "2026-12-25T10:07+09:00"
+    },
+    {
+     "title": "2027년 미국증시 전망 극과 극…AI 성장에도 반도체주 불안한 이유",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5odDlWbzRlYlNmUTVHYjJXTTE5UU5TVGZVNUI1dERuVF8wa3RpaGVhUnE2T0Fpb2MyN0Q0RUhHTnZyXzFIUWFJc1ZaSkpmNlhUNEV5blNqRlp1cldQMmRSOFl3Z0JheENZLU9NTmZPOHVtZw?oc=5",
+     "time": "2026-12-25T09:48+09:00"
+    },
+    {
+     "title": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감",
+     "source": "한양경제",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ranhTbmV4X25JUVJ3cWJlV3AyV2dQQXM0RDYzbGRDQVdnQWw0UURJVnV1NGhBRDdsb0JBUjdtRGRCZWY4X3Q1SHd0YXRBLXNBTlozSVM0Qm9RZUlmWndfMHBLemRYbEVGQkJoakRjRVdIUQ?oc=5",
+     "time": "2026-12-25T09:37+09:00"
+    },
+    {
+     "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감",
+     "source": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
+     "time": "2026-12-25T09:21+09:00"
+    },
+    {
+     "title": "[서학개미 레이더] 단축장에도 다우 432포인트 올랐다…25일 휴장",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90WV9ZXzVTSGdCWGhJTkVBLWpXazZlT1BHY0JNa1lqZFJwaWt5N3RxY2lwNVZib3VwZnRIeEVYaGRmTVZDdGNqMDV3?oc=5",
+     "time": "2026-12-25T09:18+09:00"
+    },
+    {
+     "title": "[미국 증시] 美 주식 25일 휴장일, 왜?…뉴욕증시 재개일과 다음 휴장은?",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Wc3dlcW5oZEUwVW9HaHhKZTlpVXFLdTRFX0QzTU51ektDN25aM1pGMXN4MklFeDYycUkxN1lTLWhMVE0waEZuRF9HTXNsNG5RVU1uVUc4TmlyYUNZYUE3Rzh4czBIdUFn?oc=5",
+     "time": "2026-12-25T09:00+09:00"
+    },
+    {
+     "title": "미중 무역 휴전에 나스닥 0.6% 상승… 반도체주는 약세",
+     "source": "IT조선",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TTUd1dzBpRi1URXRiU0g1THRzdF9JSXV5cTUta01UYl8ya1JaYWgxaGpsU0hQM0xfVTlhblNqZ1R4RzVFWlFCUF9nVlZub05Pbkd4YzZrbHU4amNRWm9uRTdnQm9HMUhpOGJSWU1qQXjSAXRBVV95cUxPODVhRzBYTlpjZlFpQ2ZydHZMV2NtQk14NWU2ZWRNOFFqMERETTRtcWtsS0lDRW9UZmV4ZVNfWXNmQXEzQXpjdTdERU5jR0prNFpDVXMxczhPUlRkMlBZZVdxX1Nsd2xVXzhwSDBkckVwb192TQ?oc=5",
+     "time": "2026-12-25T08:50+09:00"
+    },
+    {
+     "title": "SK하이닉스 미국 ADR 124.43달러 마감…HBM 호황에도 나스닥서 2.40% 하락",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OM2JReF9sMGk3cXY4WGJDOHRkMUF5bW82Tzk5N0pXM3pLb2tjcUtJQmdjUmF2VWY3MTZtYnhMRE8tMU5YYkRYdWhoUGhfeGl3SUpYZlJVbnBZbE5pcEdvVG1jak91dHc?oc=5",
+     "time": "2026-12-25T08:39+09:00"
+    },
+    {
+     "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째",
+     "source": "KBS 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aOFRWN2Z6dGxlcm5tRWNqZms5UXJtMjZrdkUwMVpOZ2k3cVBPM0c4VXpuczRGcTJMZUZYUDJpbVhqNTczYjJ4QUIxMTRhQzZQVklHNV9BWm92RUU?oc=5",
+     "time": "2026-12-25T08:31+09:00"
+    },
+    {
+     "title": "트럼프, 반도체 수출 통제법 서명하겠다.",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORVljczlpUlVCcGx3TmQtSF9rMm9NNXdwWlc4d1ZwU1poalA5TnVBczZPU2pYWTZpRGc0ZXBYMnJ0dzZhY1RaQW4xR0tTVU9PNElDc1BFM1RqYUtPb0gyeEhPNjE0VlpfVndHQmhrR19vU2t0ZnJrdEwycXBIeFJGdk1BMA?oc=5",
+     "time": "2026-12-25T08:26+09:00"
+    },
+    {
+     "title": "‘산타랠리 기대감’ 뉴욕증시, 일제히 상승…엔트로픽 종가 사상 최대 [투자360]",
+     "source": "헤럴드경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyYlMyQ2FQNW1XMEc0SEJlR2lNbXJGMDNyY3U5NDdaRlZYMm84STItaWxMWk5NOEFLLTRRSVplTEh5M09hOWxNcHF1ay1MY29KZHVaWU93?oc=5",
+     "time": "2026-12-25T08:17+09:00"
+    }
+   ]
   }
  }
 }
