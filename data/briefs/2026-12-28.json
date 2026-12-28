@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-28",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-28T10:56+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 25187.15,
+     "chg": 0.63,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7430.93,
+     "chg": 0.71,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "다우존스",
+     "value": 50539.15,
+     "chg": 0.86,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1337.18,
+     "chg": 0.07,
+     "date": "2026-12-28"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "키움운용, '미국반도체TOP10커버드콜 ETF' 첫 월분배금 221원 지급",
+     "source": "매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PcGxLUkFmNk1lbkIxRmxKdWdGeXpQLXNlSllLRk11S2FIeGRmb1FEWllZVXZUWlBpMnRNWlJjbnhTMTNqbjAxWElwRlZnbUVEelBIcmNsaEltczdjZ0xJZTNTbWw?oc=5",
+     "time": "2026-12-28T10:31+09:00"
+    },
+    {
+     "title": "뉴욕증시 데이마켓, 미국 3대 지수 선물 동반 하락…AI 반도체 규제 부담",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MTjlrdDYyelhNUjRoaHpZdlMxTTg0cFBXaV9GelE3R2FJRS1XMncyd3BJbGZ1eUM1OUxvQ290U21raHBfOFJfNkhKWXRlODRXcDlOVTZVNHhqRV8wYnREbnVJX0JGSmc?oc=5",
+     "time": "2026-12-28T10:20+09:00"
+    },
+    {
+     "title": "나스닥 빅테크 랠리에도 반도체주 '나홀로 약세'",
+     "source": "kmjournal",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTWYwZGNGX2JuekM5cE5QTjJIU1Fkcm5EQ2U3UkJRTmhxSXFxUHJsVF9rM0ZDSGFLdW1qNlZDQmRBSUZMVnZGdnU3TEt3YmlCN0dOOGF6SHdyYkEtZHNSRE1GTlk3and0dzJJ?oc=5",
+     "time": "2026-12-28T10:07+09:00"
+    },
+    {
+     "title": "트럼프 대통령의 '中 대만 공격' 경고, 美증시 파장은",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95RF9IdlJMNjZKSVQzZ0tXZGEyWEhJVi1VNTE1dkdfdFFaV0VOYUZtMHdHLUQ5R3RxQjdxWXhmc1NlS05BcDAxWEhmWVdRMlktX3FVSFN6V2YwdklOV0RvVlhMZDlEcXRDUFRPS1Iwa21CUQ?oc=5",
+     "time": "2026-12-28T09:57+09:00"
+    },
+    {
+     "title": "美증시 산타 랠리 이미 시작됐나…월가 \"내년 상반기 박스권 전망\"",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XUGxWT0x1X3hjMmtqdHlLRGgwODQ4dUVydzBhLWYzTy1SbXkxNG9oQ24yTDR4T29scndDRUhydDR4c1RNRXpIQmUzSlhMY2VLSTBLZENZNjBhUW1WMkRadGtLclF4TWhsWjFTTnB3em1PZw?oc=5",
+     "time": "2026-12-28T09:56+09:00"
+    },
+    {
+     "title": "日 증시 약세 출발…닛케이지수 장 초반 6만선 하회",
+     "source": "서울뉴스통신",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aWTF6dkd0cjhqdXRES3RUdF9jTUtMd1V0aEw3RkZnQnhoVmVSa2NoRUlHbHg5QVlna2ZXT3d3ZGxQTXgyczlRRnM3WU9ER1FvRGh2MndKeVRZUURicmtvVjZzOGE4aHNMNUNj?oc=5",
+     "time": "2026-12-28T09:45+09:00"
+    },
+    {
+     "title": "日 증시, 반도체주 부진에 약세…연말 투자심리 위축",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wR3RmUVBOODRKb1hzXzJkR0h3LTFIMkV3VEJ0VXBDUkI3V0NGNU1ST1pMM3M5T2d1Ukk4TEFjelg3aTFDWW14QkE0SnlWMzRaOXJKS0pPS2ktRmpNakVrV9IBeEFVX3lxTE5femRQNkN4MXA3amozMFhYbWcxQUVlSmxPQVUta3RVWWhxeTZYcnBCc1NFQmNyZjJwMUx6YkhPeFNEb21JaWt0cGpYaGtDSnAtSkQyZm1IM3U0OVlfSllnTFhEUlFTYWNuQkRZeGluWnJNNi1RQmdIZA?oc=5",
+     "time": "2026-12-28T09:28+09:00"
+    },
+    {
+     "title": "연말 증시, 배당락·양도세 변수…폐장 후 미반도체 규제·FOMC 주목",
+     "source": "nbn 시사경제",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wb3o4MnZJRjhueXJxOWNjUUZOVVdPVWR5cElFcURCNnRHZ1ZGT3c0UVczSk93UExyWUJXVHNqdHo2V1JZSEhvVG9KSEt2Vkx1WFNsX3N0Sk1uQlNVSGlkUURmbzdGcmZsc1E?oc=5",
+     "time": "2026-12-28T09:26+09:00"
+    },
+    {
+     "title": "ETF 순자산, 500조 돌파 후 400조대로 후퇴",
+     "source": "내외뉴스통신",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuNEMtVHNfVm9XR2JraUdlb1I3TnBtLU1ySzY5MzVKY2F1ZFlDMTlEa1oyNHVtX0xXU1VUMEJhVHNYX0lnX0Q0ZU1Yc2VhSjhSR3JkX0RZZy0zLWlMSkRRV19KUEpDQWRYcVlnMdIBcEFVX3lxTE5id2lVc3ZCYWp3ZkVZQUQ0UUNGZFJ5cFU3OUtHRVVOY1dBNDV2YVhhRUw3cmJpa1NhV1k1OFo1Qkg3cXZGRjBCYjBGZ29RYWtENUFILUVFd2tucVpWTlRudlhLMVhOT3F5eEhUQnRpMEk?oc=5",
+     "time": "2026-12-28T09:23+09:00"
+    },
+    {
+     "title": "[서학개미 레이더] 다우 5만선 지킨 채 재개 앞두고…VIX 5.5% 하락",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmV0t0QWVoZTNIbjJROUdrdEtCQlEwOHE4WWlUTmVqQzZVOHRWb1k2VlFodURZZVhuYWwzQk1IWm5qSUVSRlBtWmxn?oc=5",
+     "time": "2026-12-28T09:22+09:00"
+    },
+    {
+     "title": "[2027 미국 증시 전망] AI 수익성 의구심에 긴축 부담까지…월가, 내년 증시 전망 줄하향",
+     "source": "투데이신문",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4VFl3RklKWklHY3YxUGtIam1PVkhGWmZLcEttakdSWE0xRUJ4OXIxdkpPbml5eUhxVk41WXlKTmRtWkw0M21tekdfVnctY2V3cDFueTF2cU9hcEdzd1U0QlBydmswZHREbTln0gFvQVVfeXFMTy10R3lDMXdmaWNWczc2WG9xbnlnbDFCMkRiV1NzTHk2OXpqOEJGOGZMaVlrbE9TaVF1cVZtdlRwRzlzZTBjNkdIdkg4MmpudVRVUzZjU1p4Wlp5aGMwTnVINjE1eTI1ZG5MUGhuQ3c0?oc=5",
+     "time": "2026-12-28T09:19+09:00"
+    },
+    {
+     "title": "美 증시 선물, AI 반도체 수출 규제법 제정 전망에 하락…나스닥 0.4%↓",
+     "source": "블루밍비트",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vbGFqTW5lUWlrTF9fSFpqc0REd0piQnFaWWVOOHFZR01sRE9MZ1VnUUhsZmdpekFMVERjR0dILVZ3Q3hUeHZBSk1YVGNRXzIz?oc=5",
+     "time": "2026-12-28T09:18+09:00"
+    },
+    {
+     "title": "[굿모닝! 글로벌 뉴욕증시] 무역 휴전은 연장, 반도체 규제는 강화…엇갈린 미·중 관계",
+     "source": "뉴스퀘스트",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aRkJYdDFnc25IOGVtajRabEZEWFJXcmZUUVVGdjk1NEJTVWljczJaOUx3SzJDY3ZoRTBuRDVfdUxLd1NnMW9ad0MzY21jOXJlamFsWEpxUnJDWlF2ZV9mSTdBV013RTgzR084a2hXZw?oc=5",
+     "time": "2026-12-28T08:15+09:00"
+    },
+    {
+     "title": "뉴욕｜월가엔 산타 왔는데…반도체만 일주일 새 4.4% 하락",
+     "source": "OBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDXzVQVS1HSEhWSGVITXlDaGt2Y0tvWXdqYmJHcGEycHBzakdtYVNKb0oxUEM3SjJPMW5CM3hFTFpEWGVLbl9POUc1QXZLcFlXY3JKV0xIRjdqcGxoamRPeGpYSk9iMVlacWc?oc=5",
+     "time": "2026-12-28T08:03+09:00"
+    },
+    {
+     "title": "[개장] 뉴욕증시, 미·중 휴전 연장에 '산타랠리' 출발..마이크론 1%↓",
+     "source": "알파경제",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNGR3aFpWY3M4S3hMMFBBcHp6ekVXdGxFQVktWWRWOWdKY1pLU00xdmg4NHcxTHJrNTEtenRTakhfY3hvWnR6NWFpa3JraFg4RTBvU184SHZuZXhKcDJPeG1KTnVWYzQ3Mk5KN1Fn?oc=5",
+     "time": "2026-12-28T07:52+09:00"
+    }
+   ]
+  }
+ }
+}
