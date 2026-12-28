@@ -124,6 +124,307 @@
      "time": "2026-12-28T07:52+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-28T17:43+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5139.09,
+     "chg": -2.05,
+     "date": "2026-12-28",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 737.7,
+     "chg": 0.06,
+     "date": "2026-12-28",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1339.71,
+     "chg": 0.26,
+     "date": "2026-12-28"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "코스피 2.05% 내린 5,139…SK하이닉스 4.75% 급락, 개인 2조1610억 매도에 외국인은 5384억 순매수",
+     "source": "https://www.newscenterkorea.com/",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OQXQ3dlhxR3FQWXEtaExwZ2Y4Wm9PQVRJSWd1OEJGU3RvOXpialFSZUoxV3djdTRPZlRMd2tjOVRyeEgxTTdWZjlNc0FIbWJFREYtaUpxdV9CdzdzeDRlM0VlZTduSHQ0YjNGWWRkZXdGZw?oc=5",
+     "time": "2026-12-28T17:11+09:00"
+    },
+    {
+     "title": "[증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜?",
+     "source": "강릉뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SajBNWURoOHlyMzJoZTY3UEE2NzRGTG9VU3R3OUg0Tk40Unc1U1hmV3RwdFVtX2x5MldhTFRUQzZNazFsX2xvU1d6OWVBeXB6Z3NybGV1RlFySTBZa2tSdm5vcW85bzZnU3BMR1ZKMA?oc=5",
+     "time": "2026-12-28T16:46+09:00"
+    },
+    {
+     "title": "코스피, 개인 2.2조 매도에 2.05% 급락…삼전·하닉 동반 약세",
+     "source": "뉴시안",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12RXZ0TjlZcGRrdEtNYnFqNmsyU0xUYlV0SGtNMTd1MDlxM2pNS1FhZmhQSENITExLSURaT3lDemhhUVJoMC1INU01MGNCSHkwMm9XeDZCWTBnT3AxTFNWazFLNmNBdFkyZU1zaA?oc=5",
+     "time": "2026-12-28T16:33+09:00"
+    },
+    {
+     "title": "기관·외국인 2.3조원 순매수에도 무너진 5200선…코스피 연말 급락",
+     "source": "https://www.theconnectmoney.com/",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBETGpOV1dCM0FqZHphM3dJbGlubjlYSVVXQUFrYmZUUURqeU04TFFiZW9WdWRvbnhPeEY4U01XZ2ZYLVpJVEVZdThSY0ZxYjMtWmtjMTlpdGZGclNvUHdrZg?oc=5",
+     "time": "2026-12-28T16:25+09:00"
+    },
+    {
+     "title": "[거래소 외국인] 삼성전자 팔고 SK하이닉스 샀다…LS·효성중공업·HD현대일렉트릭도 '러브콜'",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ta3dySWFZbERYbU5wOFNzZzgwMDlSMWVETFk2WVdpZk1ISjF2S3lNMGhyYkZPU0xGYlNIN1R4YlViNWs3bU1rWFdxZTJFSEhxVHpaaHFMNXNmaUwzMlhoUXZ2N010bHh0OEtRdFllcG9TR00?oc=5",
+     "time": "2026-12-28T16:10+09:00"
+    },
+    {
+     "title": "[코스닥 외국인] 안랩 집중 매수…로보티즈·레인보우로보틱스도 담았다",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ySFhGWUFRMzFhLWxIcmVLZEYya3pVOTlnbi1wSHJOWlpVRGN5RVZ4eVZfUUx2SkJ4N185VW9uT0JSVHB3M25JUzRBdURBWlRvcXNVbmw4cGpIMVlGZTlPVjlLdWhreW9GZ3BWZC1kZW1jNVE?oc=5",
+     "time": "2026-12-28T16:04+09:00"
+    },
+    {
+     "title": "[기획] 외인 232조 '셀코리아' 폭탄…'삼전닉스' 쏠림이 부른 변동성 늪",
+     "source": "매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93Z0ZXLW9vWmMzXzhjSFhhYkNRbmJaZ2FRUTZOdkd0SmFhYVF0NURlNzZpWXBJVGJmNXdNcE5YQ1VaSUItR1ZvazdfRUkyRzk3TGxDVUQ3VGVTcXNoN3BtVWJuT1c?oc=5",
+     "time": "2026-12-28T14:11+09:00"
+    },
+    {
+     "title": "[장중수급포착] 큐리오시스, 외국인/기관 동시 순매수… 주가 +19.25%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WQnUxOG1UdkVnaDBNS2NPZ1Jrc1VGWTFVVlpNUGk3S2pIVlRNUktJTTd5MlFBY1FCdUhTaDF1aWN2Ylh1YTFuUUdzX2hwZWctTWh0c21lSi1HWmE2?oc=5",
+     "time": "2026-12-28T13:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 큐리옥스바이오시스템즈, 외국인/기관 동시 순매수… 주가 +24.14%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42X3VGLW5aU3dlZ3RtU1BpSkctNkFKeHd1VFp4M0hNQWNWRUhONlhDSkFmWjVJZmx0a214bm51WFgyc196WGJxVUpWMUR3MEdkeEJNN3VvY2VRUThz?oc=5",
+     "time": "2026-12-28T13:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 로보티즈, 외국인/기관 동시 순매수… 주가 +6.59%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKaGh0SHhlYTJpTU03bV9ueEdEaENDRlEzenQyRElJR05QNEFNRmx3ZGFrSnY1NmtqMjZjaUI1SEdtaF9XUUdPNkhIb2oyRGU0ZHNZRDM5MXYtUXot?oc=5",
+     "time": "2026-12-28T11:30+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "생명과학도구및서비스",
+     "chg": 14.57,
+     "amt": 2848,
+     "top": [
+      "마크로젠",
+      "지씨지놈",
+      "올릭스"
+     ]
+    },
+    {
+     "name": "핸드셋",
+     "chg": 11.14,
+     "amt": 2243,
+     "top": [
+      "KH바텍",
+      "디케이티",
+      "제이앤티씨"
+     ]
+    },
+    {
+     "name": "건강관리기술",
+     "chg": 8.31,
+     "amt": 1761,
+     "top": [
+      "GC메디아이",
+      "루닛",
+      "쓰리빌리언"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": 7.71,
+     "amt": 8919,
+     "top": [
+      "제논",
+      "LG씨엔에스",
+      "삼성에스디에스"
+     ]
+    },
+    {
+     "name": "소프트웨어",
+     "chg": 7.33,
+     "amt": 16178,
+     "top": [
+      "안랩",
+      "엔키화이트햇",
+      "인터엑스"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "건설",
+     "chg": -4.46,
+     "amt": 1514,
+     "top": [
+      "삼성E&A",
+      "현대건설",
+      "GS건설"
+     ]
+    },
+    {
+     "name": "반도체와반도체장비",
+     "chg": -3.58,
+     "amt": 71840,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "SK스퀘어"
+     ]
+    },
+    {
+     "name": "조선",
+     "chg": -3.52,
+     "amt": 1743,
+     "top": [
+      "삼성중공업",
+      "한화오션",
+      "HD현대중공업"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 14.53,
+     "amt": 5033,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 3.37,
+     "amt": 4869,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 29.98,
+     "amt": 2371,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "KH바텍",
+     "code": "060720",
+     "chg": 13.03,
+     "amt": 1772,
+     "industry": "핸드셋"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 8.61,
+     "amt": 1680,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "셀트리온",
+     "code": "068270",
+     "chg": 3.77,
+     "amt": 1648,
+     "industry": "제약"
+    },
+    {
+     "name": "LS에코에너지",
+     "code": "229640",
+     "chg": 19.56,
+     "amt": 1554,
+     "industry": "전기장비"
+    },
+    {
+     "name": "로보티즈",
+     "code": "108490",
+     "chg": 6.59,
+     "amt": 1253,
+     "industry": "기계"
+    },
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 3.47,
+     "amt": 1124,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 7.5,
+     "amt": 1107,
+     "industry": "소프트웨어"
+    }
+   ],
+   "hot": [
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 29.98,
+     "amt": 2371,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "페스카로",
+     "code": "0015S0",
+     "chg": 20.27,
+     "amt": 904,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "삼성에피스홀딩스",
+     "code": "0126Z0",
+     "chg": 7.78,
+     "amt": 829,
+     "industry": "제약"
+    },
+    {
+     "name": "프로티나",
+     "code": "468530",
+     "chg": 12.47,
+     "amt": 718,
+     "industry": "생물공학"
+    },
+    {
+     "name": "마크로젠",
+     "code": "038290",
+     "chg": 25.64,
+     "amt": 628,
+     "industry": "생명과학도구및서비스"
+    },
+    {
+     "name": "메쥬",
+     "code": "0088M0",
+     "chg": 16.57,
+     "amt": 367,
+     "industry": "건강관리장비와용품"
+    },
+    {
+     "name": "나노신소재",
+     "code": "121600",
+     "chg": 10.87,
+     "amt": 316,
+     "industry": "화학"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
