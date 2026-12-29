@@ -462,6 +462,326 @@
      "time": "2026-12-29T09:23+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-29T17:45+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5238.44,
+     "chg": 1.93,
+     "date": "2026-12-29",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 761.8,
+     "chg": 3.27,
+     "date": "2026-12-29",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1329.41,
+     "chg": -0.29,
+     "date": "2026-12-29"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[마감시황] 배당락에도 코스피 1.93% 반등…개인 순매수",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHb3JpM3RoVzZ5eXZSUzBKamc5eS1GcDIwLTRUM095YWF6azExak5XSXQzbmFGZ01NT2otSE5DOEltVnpQMzM1bXY4V1g3N1ZSdHhDRkQ3NW5YZVhJb3Z4dVJVcFpoT0lR?oc=5",
+     "time": "2026-12-29T17:00+09:00"
+    },
+    {
+     "title": "[증시분석] 코스피 5,238 반등, 코스닥 3.27% 급등…외국인은 왜 현물을 팔고 선물을 샀나",
+     "source": "강릉뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40aEk5bGZuT2EyYnRHM25rZGU0UndzU213VzNTT1ZiS0NZOWE1Vzl5ZHZ5cllycEJMMlMyd1BFNkJlNWV2WEk5THVPM1V4RHI0Vld4T3ZPanZKWnVHeDUwU3FXdG1CVVhNZFlPbW9vWQ?oc=5",
+     "time": "2026-12-29T16:41+09:00"
+    },
+    {
+     "title": "마감｜코스피 5200선 탈환…개인은 대형주, 외국인은 코스닥 샀다",
+     "source": "OBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44c1JhTzJLMG42b19WRkRtQlktVDdZZERZdWtVRnpXU0lqNWp6ZVRWb3h1aUhYbXBWTDIzTV9pUmNGQlFqcnZqdnJuWi0wZFpDaDJhMTRQdjdCNmczTjF6WGNjNkVNd2hL?oc=5",
+     "time": "2026-12-29T16:21+09:00"
+    },
+    {
+     "title": "[장중수급포착] 데스틴파워, 외국인/기관 동시 순매수… 주가 +26.73%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQMkFWY2JpMFgySGc2RnY4VVVoUTNrSEhsWWpkSXFTN0tHdUc5cXB1V1pPMVpIZDNkU09wZk9WeWR4SFM2QWFCTVBGTExpWGx1b3I1cnBzWXByUkR0?oc=5",
+     "time": "2026-12-29T14:35+09:00"
+    },
+    {
+     "title": "[장중수급포착] 삼천당제약, 외국인/기관 동시 순매수… 주가 +15.13%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HZEMyWDFMd25NVkZuUk9RbFdBSVoxR1FlLVhuUy0yc3JmZ01jNjJlMkJjMjNRZ0stTmF6UjBHdjJ0Q1FDV1dpNE12NkowSkx0ZUFTVTZCQWlEQzNB?oc=5",
+     "time": "2026-12-29T13:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 노타, 외국인/기관 동시 순매수… 주가 +21.09%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RVjVxdkJvdGF5b0lsd3o1cml5UDBRY203RXFoYmM0Nmlqa2FOd2k2TlA1bjRybFkyMEZ0ZnZQRmJ0S19idVBsQVZPN01EaERNZGt2T250R0haQkNR?oc=5",
+     "time": "2026-12-29T13:30+09:00"
+    },
+    {
+     "title": "[오전시황] 개미 '줍줍'에 배당락 이긴 코스피…반도체·바이오 쌍끌이에 5200선 회복",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tbnV3b1kwcTBndzR4UFhIRFVVMEJMSnBxY3lpUF92MFphX0FtbDhvU1R1dUxST0czdVVGNk9qZ2ltdEIzQ1NCTDhsaE92SFdPNUpQdWU2Z1FHdw?oc=5",
+     "time": "2026-12-29T12:09+09:00"
+    },
+    {
+     "title": "[특징주] 외국인 '서진시스템·스피어', 기관 '삼성전자·지아이이노베이션' 순매수",
+     "source": "뉴스티앤티",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rTGtFUEhfZTdQa1BzMVFDU1loMFhVV2ZwN20zdlBZZWhXVHlELTlPaGtPSFZpN0ZMNlZocHU2SEVSVTdHUDZMWTNqT1c2RGgwTmVYQXhhRlFXZnUxaGdRajBkM0cwZTgzVnc?oc=5",
+     "time": "2026-12-29T12:04+09:00"
+    },
+    {
+     "title": "[장중수급포착] 비나텍, 외국인/기관 동시 순매수… 주가 +6.05%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UbmRPbnZRamFDSFhHc01LNEIzMTZ1d19VWTVTeklLdjh4UnQxNmJwOXZGYkZoVldkdjgwdFQydXZleHR3R0IxOFdPYzEzOWFXX3ZXcWJLeDdfQVNa?oc=5",
+     "time": "2026-12-29T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 스피어, 외국인/기관 동시 순매수… 주가 +17.97%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWODhWcC1kbGFVSWRvWU83bVFwVHJxdGZ1NWRHUlZEWTRoMkRHMlBOcVBKdjBqN2pLV2JqM3A5OW45UjJVY2VuMG9XV3hBSHFMVXV5WWhkempqN2Vk?oc=5",
+     "time": "2026-12-29T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] STX엔진, 외국인/기관 동시 순매수… 주가 +5.24%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81OEJQS2xoLUZrVUY2d18xUDN6MUdhNjRENFBaejA5N2g4R0J2Y0JfTm1KM3N2X3h4Q05uSEFkZlJiWEl4OS1ZYUNSRmhLbnNXMC0tMEJSdXFCQjVz?oc=5",
+     "time": "2026-12-29T11:30+09:00"
+    },
+    {
+     "title": "반도체주 회복세에…코스피 5200선 터치 [fn오전시황]",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmTEpReXdReThFVjRvZTJHTjY4TG9PeVVsWFJtbnhDV1pkQnJDU3g2NTFjZmoyRmlDRU5tWnk5UUYyNExtYWNzSFVZaVRwaTB6Uk5RRURGN3NmQQ?oc=5",
+     "time": "2026-12-29T11:11+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "에너지장비및서비스",
+     "chg": 21.45,
+     "amt": 5974,
+     "top": [
+      "한화솔루션",
+      "HD현대에너지솔루션",
+      "SK이터닉스"
+     ]
+    },
+    {
+     "name": "전기장비",
+     "chg": 17.24,
+     "amt": 8796,
+     "top": [
+      "서진시스템",
+      "데스틴파워",
+      "효성중공업"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": 13.81,
+     "amt": 13691,
+     "top": [
+      "제논",
+      "LG씨엔에스",
+      "삼성에스디에스"
+     ]
+    },
+    {
+     "name": "우주항공과국방",
+     "chg": 11.18,
+     "amt": 5876,
+     "top": [
+      "스피어",
+      "한화에어로스페이스",
+      "한화시스템"
+     ]
+    },
+    {
+     "name": "핸드셋",
+     "chg": 10.23,
+     "amt": 2851,
+     "top": [
+      "KH바텍",
+      "제이앤티씨",
+      "디케이티"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "통신장비",
+     "chg": 0.21,
+     "amt": 3024,
+     "top": [
+      "아이씨티케이",
+      "AP위성",
+      "RFHIC"
+     ]
+    },
+    {
+     "name": "증권",
+     "chg": 0.96,
+     "amt": 1762,
+     "top": [
+      "키움증권",
+      "미래에셋증권",
+      "메리츠금융지주"
+     ]
+    },
+    {
+     "name": "은행",
+     "chg": 1.01,
+     "amt": 2084,
+     "top": [
+      "KB금융",
+      "신한지주",
+      "하나금융지주"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "삼성전자",
+     "code": "005930",
+     "chg": 1.12,
+     "amt": 25293,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 2.56,
+     "amt": 24790,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 3.71,
+     "amt": 7382,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 29.97,
+     "amt": 5919,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "삼성전기",
+     "code": "009150",
+     "chg": 0.44,
+     "amt": 4195,
+     "industry": "전자장비와기기"
+    },
+    {
+     "name": "삼성SDI",
+     "code": "006400",
+     "chg": 11.06,
+     "amt": 3969,
+     "industry": "전기제품"
+    },
+    {
+     "name": "한화솔루션",
+     "code": "009830",
+     "chg": 22.69,
+     "amt": 3290,
+     "industry": "에너지장비및서비스"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 26.8,
+     "amt": 2838,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "KH바텍",
+     "code": "060720",
+     "chg": 11.32,
+     "amt": 2598,
+     "industry": "핸드셋"
+    },
+    {
+     "name": "서진시스템",
+     "code": "178320",
+     "chg": 29.94,
+     "amt": 2353,
+     "industry": "전기장비"
+    }
+   ],
+   "hot": [
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 29.97,
+     "amt": 5919,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "삼성SDI",
+     "code": "006400",
+     "chg": 11.06,
+     "amt": 3969,
+     "industry": "전기제품"
+    },
+    {
+     "name": "한화솔루션",
+     "code": "009830",
+     "chg": 22.69,
+     "amt": 3290,
+     "industry": "에너지장비및서비스"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 26.8,
+     "amt": 2838,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "KH바텍",
+     "code": "060720",
+     "chg": 11.32,
+     "amt": 2598,
+     "industry": "핸드셋"
+    },
+    {
+     "name": "서진시스템",
+     "code": "178320",
+     "chg": 29.94,
+     "amt": 2353,
+     "industry": "전기장비"
+    },
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 26.05,
+     "amt": 2226,
+     "industry": "전기장비"
+    },
+    {
+     "name": "스피어",
+     "code": "347700",
+     "chg": 23.05,
+     "amt": 1316,
+     "industry": "우주항공과국방"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
