@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30T17:30+09:00",
+ "updated": "2026-12-31T01:51+09:00",
  "summary": {
   "추천": {
-   "n": 13,
-   "hit": 8
+   "n": 2,
+   "hit": 2
   },
   "비추천": {
-   "n": 44,
-   "hit": 19
+   "n": 17,
+   "hit": 11
   }
  },
  "rows": [
@@ -72,9 +72,9 @@
    "name": "삼성전자",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": -4.45,
-   "max3": 1.47,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -83,9 +83,9 @@
    "name": "SK하이닉스",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": -2.84,
-   "max3": 1.34,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -94,9 +94,9 @@
    "name": "삼성전기",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": -3.67,
-   "max3": 2.85,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -105,10 +105,10 @@
    "name": "에이피알",
    "rating": "추천",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": -6.53,
-   "max3": 3.1,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-06",
@@ -116,10 +116,10 @@
    "name": "스피어",
    "rating": "비추천",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": 7.44,
-   "max3": 10.93,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-06",
@@ -127,10 +127,10 @@
    "name": "비나텍",
    "rating": "비추천",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": -7.44,
-   "max3": 0.44,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-06",
@@ -138,9 +138,9 @@
    "name": "대한광통신",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": 8.93,
-   "max3": 9.21,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -149,9 +149,9 @@
    "name": "안랩",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": 16.17,
-   "max3": 25.3,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -160,9 +160,9 @@
    "name": "파수AI",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": -0.88,
-   "max3": 14.54,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -171,9 +171,9 @@
    "name": "고영",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": -8.25,
-   "max3": 6.09,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -182,10 +182,10 @@
    "name": "레인보우로보틱스",
    "rating": "비추천",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": 3.12,
-   "max3": 7.21,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-06",
@@ -193,9 +193,9 @@
    "name": "현대차",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": 0.92,
-   "max3": 4.43,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -204,9 +204,9 @@
    "name": "한화에어로스페이스",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": -1.79,
-   "max3": 1.37,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -215,10 +215,10 @@
    "name": "LG에너지솔루션",
    "rating": "비추천",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": 5.91,
-   "max3": 8.31,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-06",
@@ -226,9 +226,9 @@
    "name": "삼성SDI",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": 1.32,
-   "max3": 5.49,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -237,9 +237,9 @@
    "name": "효성중공업",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": -4.24,
-   "max3": 2.21,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -248,9 +248,9 @@
    "name": "HD현대일렉트릭",
    "rating": "보류",
    "ref_date": "2026-12-04",
-   "status": "끝",
-   "ret3": -7.48,
-   "max3": 3.28,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -314,9 +314,9 @@
    "name": "삼성전자",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 0.32,
-   "max3": 3.01,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -325,9 +325,9 @@
    "name": "SK하이닉스",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 2.12,
-   "max3": 6.93,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -336,9 +336,9 @@
    "name": "삼성전기",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 0.73,
-   "max3": 5.43,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -347,9 +347,9 @@
    "name": "에이피알",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 0.17,
-   "max3": 4.3,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -358,9 +358,9 @@
    "name": "스피어",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 7.3,
-   "max3": 19.03,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -369,9 +369,9 @@
    "name": "비나텍",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": -3.03,
-   "max3": 3.88,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -380,9 +380,9 @@
    "name": "대한광통신",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 10.04,
-   "max3": 14.83,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -391,9 +391,9 @@
    "name": "안랩",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 10.79,
-   "max3": 18.58,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -402,9 +402,9 @@
    "name": "파수AI",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": -8.74,
-   "max3": -2.03,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -413,9 +413,9 @@
    "name": "고영",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 1.43,
-   "max3": 3.88,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -424,9 +424,9 @@
    "name": "레인보우로보틱스",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 6.32,
-   "max3": 11.49,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -435,9 +435,9 @@
    "name": "현대차",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 3.17,
-   "max3": 5.6,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -446,9 +446,9 @@
    "name": "한화에어로스페이스",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 1.68,
-   "max3": 3.22,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -457,10 +457,10 @@
    "name": "LG에너지솔루션",
    "rating": "비추천",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 11.0,
-   "max3": 13.3,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-07",
@@ -468,9 +468,9 @@
    "name": "삼성SDI",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": 6.53,
-   "max3": 9.8,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -479,9 +479,9 @@
    "name": "효성중공업",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": -1.88,
-   "max3": -0.09,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -490,9 +490,9 @@
    "name": "HD현대일렉트릭",
    "rating": "보류",
    "ref_date": "2026-12-07",
-   "status": "끝",
-   "ret3": -5.85,
-   "max3": -1.95,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -556,9 +556,9 @@
    "name": "삼성전자",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": -3.6,
-   "max3": 2.95,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -567,9 +567,9 @@
    "name": "SK하이닉스",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": -5.31,
-   "max3": 4.04,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -578,9 +578,9 @@
    "name": "삼성전기",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": -5.08,
-   "max3": 4.77,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -589,10 +589,10 @@
    "name": "에이피알",
    "rating": "비추천",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": 0.85,
-   "max3": 7.51,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-08",
@@ -600,9 +600,9 @@
    "name": "스피어",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": 9.03,
-   "max3": 20.48,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -611,9 +611,9 @@
    "name": "비나텍",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": -2.46,
-   "max3": 3.59,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -622,10 +622,10 @@
    "name": "대한광통신",
    "rating": "추천",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": 0.65,
-   "max3": 13.64,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-08",
@@ -633,9 +633,9 @@
    "name": "안랩",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": 8.04,
-   "max3": 14.82,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -644,9 +644,9 @@
    "name": "파수AI",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": -4.24,
-   "max3": 6.94,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -655,10 +655,10 @@
    "name": "고영",
    "rating": "비추천",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": -1.42,
-   "max3": 3.04,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-08",
@@ -666,9 +666,9 @@
    "name": "레인보우로보틱스",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": 7.9,
-   "max3": 12.14,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -677,9 +677,9 @@
    "name": "현대차",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": 1.48,
-   "max3": 4.81,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -688,9 +688,9 @@
    "name": "한화에어로스페이스",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": -1.26,
-   "max3": 3.08,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -699,9 +699,9 @@
    "name": "LG에너지솔루션",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": 3.24,
-   "max3": 6.32,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -710,10 +710,10 @@
    "name": "삼성SDI",
    "rating": "추천",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": -2.65,
-   "max3": 3.17,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-08",
@@ -721,9 +721,9 @@
    "name": "효성중공업",
    "rating": "보류",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": -3.15,
-   "max3": 1.78,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -732,10 +732,10 @@
    "name": "HD현대일렉트릭",
    "rating": "비추천",
    "ref_date": "2026-12-08",
-   "status": "끝",
-   "ret3": -3.86,
-   "max3": -0.18,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-09",
@@ -798,10 +798,10 @@
    "name": "삼성전자",
    "rating": "비추천",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": -3.95,
-   "max3": 5.1,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-09",
@@ -809,9 +809,9 @@
    "name": "SK하이닉스",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": -3.65,
-   "max3": 6.49,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -820,9 +820,9 @@
    "name": "삼성전기",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": -4.02,
-   "max3": 6.88,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -831,10 +831,10 @@
    "name": "에이피알",
    "rating": "비추천",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": 6.11,
-   "max3": 9.95,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-09",
@@ -842,9 +842,9 @@
    "name": "스피어",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": 10.39,
-   "max3": 18.4,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -853,9 +853,9 @@
    "name": "비나텍",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": 0.67,
-   "max3": 4.98,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -864,9 +864,9 @@
    "name": "대한광통신",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": 1.37,
-   "max3": 13.86,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -875,9 +875,9 @@
    "name": "안랩",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": 37.87,
-   "max3": 44.34,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -886,9 +886,9 @@
    "name": "파수AI",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": 23.82,
-   "max3": 25.98,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -897,10 +897,10 @@
    "name": "고영",
    "rating": "비추천",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": 6.21,
-   "max3": 8.99,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-09",
@@ -908,9 +908,9 @@
    "name": "레인보우로보틱스",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": 6.62,
-   "max3": 11.15,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -919,9 +919,9 @@
    "name": "현대차",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": -0.91,
-   "max3": 3.29,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -930,9 +930,9 @@
    "name": "한화에어로스페이스",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": -2.24,
-   "max3": 3.08,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -941,9 +941,9 @@
    "name": "LG에너지솔루션",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": 3.47,
-   "max3": 5.13,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -952,9 +952,9 @@
    "name": "삼성SDI",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": 4.77,
-   "max3": 6.94,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -963,9 +963,9 @@
    "name": "효성중공업",
    "rating": "보류",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": -3.39,
-   "max3": 4.95,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -974,10 +974,10 @@
    "name": "HD현대일렉트릭",
    "rating": "비추천",
    "ref_date": "2026-12-09",
-   "status": "끝",
-   "ret3": 0.0,
-   "max3": 7.1,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-10",
@@ -1040,9 +1040,9 @@
    "name": "삼성전자",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": -7.87,
-   "max3": -3.43,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1051,9 +1051,9 @@
    "name": "SK하이닉스",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": -8.22,
-   "max3": -2.39,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1062,9 +1062,9 @@
    "name": "삼성전기",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": -6.01,
-   "max3": -4.15,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1073,9 +1073,9 @@
    "name": "에이피알",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": -0.17,
-   "max3": 2.64,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1084,9 +1084,9 @@
    "name": "스피어",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": 8.45,
-   "max3": 12.78,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1095,9 +1095,9 @@
    "name": "비나텍",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": 0.98,
-   "max3": 5.66,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1106,9 +1106,9 @@
    "name": "대한광통신",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": -6.62,
-   "max3": -2.86,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1117,9 +1117,9 @@
    "name": "안랩",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": 28.81,
-   "max3": 31.15,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1128,9 +1128,9 @@
    "name": "파수AI",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": 13.64,
-   "max3": 23.79,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1139,9 +1139,9 @@
    "name": "고영",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": 1.61,
-   "max3": 3.02,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1150,10 +1150,10 @@
    "name": "레인보우로보틱스",
    "rating": "추천",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": 9.91,
-   "max3": 10.63,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-10",
@@ -1161,9 +1161,9 @@
    "name": "현대차",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": -2.89,
-   "max3": 0.54,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1172,9 +1172,9 @@
    "name": "한화에어로스페이스",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": -7.02,
-   "max3": 0.83,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1183,9 +1183,9 @@
    "name": "LG에너지솔루션",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": 2.51,
-   "max3": 3.25,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1194,9 +1194,9 @@
    "name": "삼성SDI",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": 0.53,
-   "max3": 4.23,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1205,9 +1205,9 @@
    "name": "효성중공업",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": -5.21,
-   "max3": -2.1,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1216,9 +1216,9 @@
    "name": "HD현대일렉트릭",
    "rating": "보류",
    "ref_date": "2026-12-10",
-   "status": "끝",
-   "ret3": -3.95,
-   "max3": 0.75,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1282,10 +1282,10 @@
    "name": "삼성전자",
    "rating": "비추천",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": -2.62,
-   "max3": 0.45,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-11",
@@ -1293,10 +1293,10 @@
    "name": "SK하이닉스",
    "rating": "비추천",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": -1.26,
-   "max3": 2.43,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-11",
@@ -1304,10 +1304,10 @@
    "name": "삼성전기",
    "rating": "비추천",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 4.26,
-   "max3": 4.92,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-11",
@@ -1315,9 +1315,9 @@
    "name": "에이피알",
    "rating": "보류",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 0.68,
-   "max3": 5.08,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1326,9 +1326,9 @@
    "name": "스피어",
    "rating": "보류",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 5.45,
-   "max3": 9.9,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1337,9 +1337,9 @@
    "name": "비나텍",
    "rating": "보류",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 1.84,
-   "max3": 4.74,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1348,10 +1348,10 @@
    "name": "대한광통신",
    "rating": "비추천",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": -2.19,
-   "max3": 3.81,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-11",
@@ -1359,9 +1359,9 @@
    "name": "안랩",
    "rating": "보류",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 13.95,
-   "max3": 38.14,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1370,10 +1370,10 @@
    "name": "파수AI",
    "rating": "비추천",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 1.91,
-   "max3": 28.77,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-11",
@@ -1381,9 +1381,9 @@
    "name": "고영",
    "rating": "보류",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 4.52,
-   "max3": 5.34,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1392,10 +1392,10 @@
    "name": "레인보우로보틱스",
    "rating": "추천",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 0.18,
-   "max3": 10.36,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-11",
@@ -1403,9 +1403,9 @@
    "name": "현대차",
    "rating": "보류",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": -3.1,
-   "max3": 1.09,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1414,9 +1414,9 @@
    "name": "한화에어로스페이스",
    "rating": "보류",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": -6.8,
-   "max3": 0.99,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1425,9 +1425,9 @@
    "name": "LG에너지솔루션",
    "rating": "보류",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 6.72,
-   "max3": 8.21,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1436,9 +1436,9 @@
    "name": "삼성SDI",
    "rating": "보류",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 5.54,
-   "max3": 7.17,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1447,9 +1447,9 @@
    "name": "효성중공업",
    "rating": "보류",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 0.9,
-   "max3": 3.11,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1458,9 +1458,9 @@
    "name": "HD현대일렉트릭",
    "rating": "보류",
    "ref_date": "2026-12-11",
-   "status": "끝",
-   "ret3": 1.91,
-   "max3": 2.49,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1469,10 +1469,10 @@
    "name": "삼성전자",
    "rating": "비추천",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": 3.2,
-   "max3": 3.31,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-14",
@@ -1480,9 +1480,9 @@
    "name": "SK하이닉스",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": 4.89,
-   "max3": 4.89,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1491,9 +1491,9 @@
    "name": "삼성전기",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": 9.59,
-   "max3": 10.03,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1502,9 +1502,9 @@
    "name": "에이피알",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": -1.48,
-   "max3": 1.48,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1513,9 +1513,9 @@
    "name": "스피어",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": 5.29,
-   "max3": 6.67,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1524,9 +1524,9 @@
    "name": "비나텍",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": 4.66,
-   "max3": 6.27,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1535,9 +1535,9 @@
    "name": "대한광통신",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": -2.63,
-   "max3": 1.28,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1546,9 +1546,9 @@
    "name": "안랩",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": 19.51,
-   "max3": 19.51,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1557,9 +1557,9 @@
    "name": "파수AI",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": -15.42,
-   "max3": -1.59,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1568,9 +1568,9 @@
    "name": "고영",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": 4.64,
-   "max3": 5.65,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1579,10 +1579,10 @@
    "name": "레인보우로보틱스",
    "rating": "추천",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": -1.42,
-   "max3": 9.57,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-14",
@@ -1590,9 +1590,9 @@
    "name": "현대차",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": -1.66,
-   "max3": 0.0,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1601,9 +1601,9 @@
    "name": "한화에어로스페이스",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": -8.58,
-   "max3": -0.43,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1612,9 +1612,9 @@
    "name": "LG에너지솔루션",
    "rating": "보류",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": 4.96,
-   "max3": 6.27,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1623,10 +1623,10 @@
    "name": "삼성SDI",
    "rating": "추천",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": -0.31,
-   "max3": 1.45,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-14",
@@ -1634,10 +1634,10 @@
    "name": "효성중공업",
    "rating": "비추천",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": 7.8,
-   "max3": 8.87,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-14",
@@ -1645,10 +1645,10 @@
    "name": "HD현대일렉트릭",
    "rating": "비추천",
    "ref_date": "2026-12-14",
-   "status": "끝",
-   "ret3": 10.45,
-   "max3": 10.65,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-15",
@@ -1711,10 +1711,10 @@
    "name": "삼성전자",
    "rating": "비추천",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": 3.37,
-   "max3": 5.23,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-15",
@@ -1722,10 +1722,10 @@
    "name": "SK하이닉스",
    "rating": "비추천",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": 6.43,
-   "max3": 10.17,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-15",
@@ -1733,9 +1733,9 @@
    "name": "삼성전기",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": 8.05,
-   "max3": 12.35,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1744,9 +1744,9 @@
    "name": "에이피알",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": -5.46,
-   "max3": 1.82,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1755,10 +1755,10 @@
    "name": "스피어",
    "rating": "추천",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": 2.66,
-   "max3": 3.42,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-15",
@@ -1766,9 +1766,9 @@
    "name": "비나텍",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": 2.22,
-   "max3": 8.12,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1777,9 +1777,9 @@
    "name": "대한광통신",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": -6.32,
-   "max3": -0.45,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1788,9 +1788,9 @@
    "name": "안랩",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": 17.27,
-   "max3": 22.73,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1799,9 +1799,9 @@
    "name": "파수AI",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": -6.38,
-   "max3": 5.36,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1810,9 +1810,9 @@
    "name": "고영",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": 3.37,
-   "max3": 6.93,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1821,10 +1821,10 @@
    "name": "레인보우로보틱스",
    "rating": "추천",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": -12.95,
-   "max3": 1.31,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-15",
@@ -1832,9 +1832,9 @@
    "name": "현대차",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": 2.23,
-   "max3": 3.72,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1843,9 +1843,9 @@
    "name": "한화에어로스페이스",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": -6.52,
-   "max3": -0.74,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1854,9 +1854,9 @@
    "name": "LG에너지솔루션",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": 1.44,
-   "max3": 5.19,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1865,9 +1865,9 @@
    "name": "삼성SDI",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": -1.05,
-   "max3": 3.05,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1876,9 +1876,9 @@
    "name": "효성중공업",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": 6.08,
-   "max3": 7.96,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1887,9 +1887,9 @@
    "name": "HD현대일렉트릭",
    "rating": "보류",
    "ref_date": "2026-12-15",
-   "status": "끝",
-   "ret3": 8.63,
-   "max3": 10.98,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1898,10 +1898,10 @@
    "name": "삼성전자",
    "rating": "비추천",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 6.52,
-   "max3": 7.09,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-16",
@@ -1909,9 +1909,9 @@
    "name": "SK하이닉스",
    "rating": "보류",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 5.77,
-   "max3": 7.46,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1920,10 +1920,10 @@
    "name": "삼성전기",
    "rating": "추천",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 5.03,
-   "max3": 6.81,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-16",
@@ -1931,9 +1931,9 @@
    "name": "에이피알",
    "rating": "보류",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": -3.87,
-   "max3": 3.36,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1942,9 +1942,9 @@
    "name": "스피어",
    "rating": "보류",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 2.68,
-   "max3": 5.75,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1953,9 +1953,9 @@
    "name": "비나텍",
    "rating": "보류",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 8.75,
-   "max3": 9.41,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -1964,10 +1964,10 @@
    "name": "대한광통신",
    "rating": "비추천",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": -1.52,
-   "max3": 2.84,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-16",
@@ -1975,10 +1975,10 @@
    "name": "안랩",
    "rating": "비추천",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 35.92,
-   "max3": 61.22,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-16",
@@ -1986,10 +1986,10 @@
    "name": "파수AI",
    "rating": "비추천",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 13.72,
-   "max3": 20.43,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-16",
@@ -1997,9 +1997,9 @@
    "name": "고영",
    "rating": "보류",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 3.73,
-   "max3": 6.88,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -2008,9 +2008,9 @@
    "name": "레인보우로보틱스",
    "rating": "보류",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": -1.96,
-   "max3": 3.92,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -2019,9 +2019,9 @@
    "name": "현대차",
    "rating": "보류",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 20.53,
-   "max3": 20.72,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -2030,10 +2030,10 @@
    "name": "한화에어로스페이스",
    "rating": "비추천",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 6.38,
-   "max3": 6.84,
-   "hit": false
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-16",
@@ -2041,9 +2041,9 @@
    "name": "LG에너지솔루션",
    "rating": "보류",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": -1.12,
-   "max3": 1.96,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -2052,9 +2052,9 @@
    "name": "삼성SDI",
    "rating": "보류",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": -2.99,
-   "max3": 0.93,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   },
   {
@@ -2063,10 +2063,10 @@
    "name": "효성중공업",
    "rating": "추천",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 3.97,
-   "max3": 5.1,
-   "hit": true
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
+   "hit": null
   },
   {
    "date": "2026-12-16",
@@ -2074,9 +2074,9 @@
    "name": "HD현대일렉트릭",
    "rating": "보류",
    "ref_date": "2026-12-16",
-   "status": "끝",
-   "ret3": 7.32,
-   "max3": 7.88,
+   "status": "대기",
+   "ret3": null,
+   "max3": null,
    "hit": null
   }
  ],

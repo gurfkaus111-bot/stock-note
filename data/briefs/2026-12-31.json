@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-31",
+ "slots": {
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-31T01:51+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5177.8,
+     "chg": -1.16,
+     "date": "2026-12-30",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 779.11,
+     "chg": 2.27,
+     "date": "2026-12-30",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1335.98,
+     "chg": -0.09,
+     "date": "2026-12-30"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[아시아 특징주] CXMT 466% 폭등, 퍼머스는 좌초… 희비 엇갈린 2026 아시아 IPO",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2M2t3cVZSazRYUlBQSnJhOFJlWm52T1NRYjcyaVEta3dmZG9saTFVRzFBck5lOHZFaHc0Z0tJeC1yT280dU1IM0F5M2sydmpwdDFxYUxERlNWcjRM?oc=5",
+     "time": "2026-12-31T01:43+09:00"
+    },
+    {
+     "title": "[글로벌 특징주] 전쟁·금리·AI에 울고 웃은 2026 글로벌 시장… 세계 증시 7% 상승 '턱걸이'",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mSjYwNWZsX2NVaUJ0R3N2M2ZicGtFOVI3VDZsR1JrV3VwaG5Cb2R3TkQwU3pVb3lzckN1WDgzaXE5UFpTdVpWbzZYOXFOd0JCSVNScWZ1OEcwQ1V0?oc=5",
+     "time": "2026-12-31T01:23+09:00"
+    },
+    {
+     "title": "[美특징주]데이터독, 씨티 'AI 도입 확대 수혜주' 주목에 급등",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUhwMy0tdERRR3VabEFTeGFpNFU1UVIxdVVCT3FvZ0tQaW9sbS1YN3ByZnhFZHdGWm9xTHNMNVhOcXBIZnMxWnkyWHBQQ2dDcnlUZFhoenhpX0sxRk9ub1BTR3UwdkJwRzBRWDB5R0EwckpzX3p5U0o4S2JzOG9LXw?oc=5",
+     "time": "2026-12-31T01:18+09:00"
+    },
+    {
+     "title": "[美특징주]스카이댄스, 신규 해리포터 시리즈 기록적 성공에도 하락",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdWVPVUxiWG9XTDJFbkI3R0ltWXZmSm9rVVduaHB6QVRuNFd1MVpPVGtfZFJVbDdIX0cwRVpMUnVLWHlxS281V19lNS1nQll6NUZRU21XcDRlNWFqVUtpdVlscmZjZ1hqUFpPdVREVWN0bHgxaFl3Rm5XUkpzdE1TRQ?oc=5",
+     "time": "2026-12-31T01:09+09:00"
+    },
+    {
+     "title": "[미국 특징주] 포드, 中 사장 교체·CMO 신설…전기차 전환기 리더십 강화",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oVDllSjJfUXdvSzdsbU1PWmZ1QXYxTXFWRXJLNlBSUzE1NzBNQXY4SnF5WTNodndRcEpienpnV0VoMWZobmQ5V1JKeDcyekVmMS10aTQ2NXdpUkJK?oc=5",
+     "time": "2026-12-31T01:06+09:00"
+    },
+    {
+     "title": "[美특징주]스페이스X, 그록 학습에 앤스로픽 모델 활용 의혹에 하락",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSl9hb2RLd0lPN0wySnF0bXlydDNCR184eGpSci00NGt4VUlZbVY0ZUJaU1plb1JVdEZSX2RXN1ZHZUNERDktWC1YS05nSXB6Y3ZjdUE3cHoxb0x1a0dVR3lCUF9aU2gtZW1kbU5GRm01S2FyeUtGZEhUUGxqWXJTMA?oc=5",
+     "time": "2026-12-31T01:00+09:00"
+    },
+    {
+     "title": "[美특징주]스냅, 상승… 청소년 보호 조치위해 최대 5억弗 합의",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeFI5eUY4TUJtbmQxOXNsd001dklUczR4bm5HM3pvd1dSNnN5dUN5QkY3MlN3UTVFZEpkRFpqSnE4Q0htclFrYTV3UHVCUkFsX01TU2NCTk9mRWJldFZVQmJTSjFfdWVOdmJ3LVpXZVRaQU1CZ014cFFCUEF4V1ZxeA?oc=5",
+     "time": "2026-12-31T00:51+09:00"
+    },
+    {
+     "title": "[미국 특징주] 스냅 5% 상승...청소년 중독 소송 합의, 스냅챗 전면 개편",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NWFBRUEZVUDNqNjhGQTh3ZXFaanpFeE5naFdPNldOa1cwck5abFJtQWNJTXoyYjJQM2VpallRbnhFX2Z3b0pWVFl4amN5RV9EamhDOEZmVXFoMXQy?oc=5",
+     "time": "2026-12-31T00:47+09:00"
+    },
+    {
+     "title": "[美특징주]아메리칸익스프레스, 씨티 목표가 상향에도 하락",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdV9FYTVZR2hibklZWHRhVE5XTFZIUFdzTXJVZWRrOWpucWRkMjlGNU05Y0d0RFFoV0lVUl9DeFU5OXMzVWhOaEZqX3B4Ql9LMS14Y3lOS3kwWGE0TkJsX1ZxZ3JwOFZQenlld29sQlNFT0xWZEdlWUxPWHZvUFZiRw?oc=5",
+     "time": "2026-12-31T00:38+09:00"
+    },
+    {
+     "title": "[미국 특징주] 존슨앤드존슨, 55억달러 '활석 소송' 합의 이행 착수",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56MVpRTFFzZndaQzhLV1R5a2JOMFk1RS1LRVVnZ204eWdmakdxaXpDczZZellCc0lMUFhzNHQyc2VrNmF2WGVza3BubUIwQUZVVTBKQ1Z4TkcyYXNK?oc=5",
+     "time": "2026-12-31T00:32+09:00"
+    },
+    {
+     "title": "코스닥 2.27% 오르며 폐장…에코프로비엠 9.96% 급등, 삼성SDI는 1조원대 미국 배터리사 인수 결정",
+     "source": "https://www.newscenterkorea.com/",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84blFIVFQxUTlocEwzTjcxaDFEbkQwY2xET0xpaUZiYS1BWVoybm1BbFozVVZLTUxHck8wVmJsUGdXdlJPUzBxdzlkTW4yOTBWT3dfVnlielN6VGtrNU95N2FjSk1hazVERTB4VUdMRDBzQQ?oc=5",
+     "time": "2026-12-30T18:55+09:00"
+    },
+    {
+     "title": "[마감시황] 폐장일 코스피 5177.80…연간 22% 상승",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80TjVRMzZNOFAtVHVGNUV0NnIxSUlpOXRBSE11clp4NTlIRklYaWtURDJwMENYSE5HRHVYY1MtbEoxRGQyWTFpU1pqV2xPN2VfbnEtejVhUFdjT3h2cURZdTE2a296cldf?oc=5",
+     "time": "2026-12-30T17:00+09:00"
+    },
+    {
+     "title": "美 뉴욕증시 여파…코스피 외국인·기관 이탈로 약세 마감",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRak82YmV3bkZiekZLTjlFZmM5WHRTcE5iTWdCdHQ1MWNRaV9COFF1WEhqa1FwazZmWTJsc2h3bTRtbGpyeGY4VTNrZHlZenFTS3hxamNDMW5nX3N3aGUxcFJCMnZtdUZY0gFuQVVfeXFMTUpQdlIzd3FDTWVsWldYY2xOVkllY1BJVlBqRXNicy1tbHdSWlRLWEJYekJMWkdOYmZvNEJjSjFqTGVpbFNMZTJxN1NSMTNrNGpfY0U4ODViZHdmRE1xX2dxeVBDWEgwWGprTXBkd1E?oc=5",
+     "time": "2026-12-30T16:10+09:00"
+    },
+    {
+     "title": "[마감 시황] 코스피, 1.16% 내린 5177.80 마감…기관 9194억 순매도, 코스닥은 사흘째 상승",
+     "source": "데이터투자",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aWHZxcDljX2xVT3JWQno3aFdPUE8zR1F5dG03NGxCeEJlN3Y0VmhZSWlYOXgxNjlyaVpkcnhWTDB5VmZVamRtUmtGOWRzdUMyQlZ0NXA1TElXb1dwTGNTaVU5cTBzSjYwRXh5SGl6Q2YyUm8?oc=5",
+     "time": "2026-12-30T15:49+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "비철금속",
+     "chg": 19.46,
+     "amt": 2582,
+     "top": [
+      "한컴위드",
+      "에이치브이엠",
+      "고려아연"
+     ]
+    },
+    {
+     "name": "소프트웨어",
+     "chg": 11.29,
+     "amt": 25673,
+     "top": [
+      "지니언스",
+      "엔키화이트햇",
+      "안랩"
+     ]
+    },
+    {
+     "name": "생명과학도구및서비스",
+     "chg": 9.77,
+     "amt": 2002,
+     "top": [
+      "올릭스",
+      "지씨지놈",
+      "큐리옥스바이오시스템즈"
+     ]
+    },
+    {
+     "name": "자동차부품",
+     "chg": 8.17,
+     "amt": 4218,
+     "top": [
+      "페스카로",
+      "현대모비스",
+      "삼현"
+     ]
+    },
+    {
+     "name": "창업투자",
+     "chg": 7.35,
+     "amt": 2522,
+     "top": [
+      "미래에셋벤처투자",
+      "아주IB투자",
+      "DSC인베스트먼트"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "건설",
+     "chg": -2.75,
+     "amt": 2255,
+     "top": [
+      "삼성E&A",
+      "현대건설",
+      "금호건설"
+     ]
+    },
+    {
+     "name": "반도체와반도체장비",
+     "chg": -2.24,
+     "amt": 45577,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "SK스퀘어"
+     ]
+    },
+    {
+     "name": "복합기업",
+     "chg": -1.66,
+     "amt": 2000,
+     "top": [
+      "삼성물산",
+      "두산",
+      "LG"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 21.68,
+     "amt": 6025,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 5.3,
+     "amt": 4784,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 0.92,
+     "amt": 4720,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 23.75,
+     "amt": 3075,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 9.09,
+     "amt": 2907,
+     "industry": "전기장비"
+    },
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "chg": 4.28,
+     "amt": 2229,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "서진시스템",
+     "code": "178320",
+     "chg": 8.11,
+     "amt": 2198,
+     "industry": "전기장비"
+    },
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 24.16,
+     "amt": 2020,
+     "industry": "비철금속"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 8.86,
+     "amt": 1975,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 1.18,
+     "amt": 1933,
+     "industry": "IT서비스"
+    }
+   ],
+   "hot": [
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 23.75,
+     "amt": 3075,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "서진시스템",
+     "code": "178320",
+     "chg": 8.11,
+     "amt": 2198,
+     "industry": "전기장비"
+    },
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 24.16,
+     "amt": 2020,
+     "industry": "비철금속"
+    },
+    {
+     "name": "삼성바이오로직스",
+     "code": "207940",
+     "chg": 8.25,
+     "amt": 1818,
+     "industry": "제약"
+    },
+    {
+     "name": "페스카로",
+     "code": "0015S0",
+     "chg": 19.36,
+     "amt": 1637,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "에코프로머티",
+     "code": "450080",
+     "chg": 17.98,
+     "amt": 1136,
+     "industry": "전기제품"
+    },
+    {
+     "name": "에코프로",
+     "code": "086520",
+     "chg": 6.93,
+     "amt": 1110,
+     "industry": "화학"
+    },
+    {
+     "name": "삼성에피스홀딩스",
+     "code": "0126Z0",
+     "chg": 7.93,
+     "amt": 1105,
+     "industry": "제약"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  }
+ }
+}
