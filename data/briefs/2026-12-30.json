@@ -338,6 +338,130 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-30T11:24+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24936.33,
+     "chg": -0.61,
+     "date": "2026-12-29"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7393.4,
+     "chg": -0.34,
+     "date": "2026-12-29"
+    },
+    {
+     "name": "다우존스",
+     "value": 50455.94,
+     "chg": -0.05,
+     "date": "2026-12-29"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1336.45,
+     "chg": -0.05,
+     "date": "2026-12-30"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "개미들은 반토막 났는데…월가는 4조원 넘게 챙겼다",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Fa3dEYmVTRktnRGE3ZTZCWHFtbWU2eTc3bm0xSU9zVlQ1bDJScWRVaUNzdk5jdExEYWNUcG9CeWZYSzFjNXRpdlpGeXhGZURVVGF6VUhIWVhWUQ?oc=5",
+     "time": "2026-12-30T10:04+09:00"
+    },
+    {
+     "title": "[내년 자산전략] 박양서 신한銀 \"변수는 금리·전쟁…6월 강세장 온다\"",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sdjBmbUdYbXdhcy1TQnBJSmFlMnJRdG1ZeV9SQUpBbG5acW9EUnc1VjV3SWV2dWhxbDIyUHJBa1lyNHM2cUhnU0RJSjRwbFhYQ3RUdXU1Ym81RkN4WGFGS2hWdC13d1dQaVEtR0p5c3dwUQ?oc=5",
+     "time": "2026-12-30T09:59+09:00"
+    },
+    {
+     "title": "[증시 헤드라인] 삼성전자·SK하이닉스 반등 하루 만에 또 긴장…美 마이크론 4.54% 급락",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14SnVFUm5GQ3czT2dtRkFNYnVMVnh1eUlIT2hiaU9oUVgzcmhiRlR0Tkt1c2N2RFdReGkyZmw5NURUQXpFTThpMlhCMHRZeTNpMFFSdzNFanVPMVo0ODlkaFJuNnhYR0htVm8tUnh3?oc=5",
+     "time": "2026-12-30T09:51+09:00"
+    },
+    {
+     "title": "'마지막 거래일' 코스피, 1%대 하락 출발…美 증시 약보합 부담",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TdERXRWRVQXpZRjduZy1PWFhKQWUwM1B5OFRXd3dsOElXYmFxLXVjX1VvUjk3b0JPa1ZtRGVhRTNkWDR5cGNkUGFra3JXUjRjWjhpcWIxZDFrU2dWay02WXJNbEpUZ2N3akpMQ2JUOFZldw?oc=5",
+     "time": "2026-12-30T09:26+09:00"
+    },
+    {
+     "title": "美 증시 약세에…코스피, 1% 하락 출발",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsNGJHMUxBWTl1eDJ6WG80Q25KOGd6NjExLTVsLTdFRFNMWUtOY3l0NUU1N3ZsUTc3Y3c5T3BRZGcweTNvR3VENnI2UDc1UQ?oc=5",
+     "time": "2026-12-30T09:25+09:00"
+    },
+    {
+     "title": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취",
+     "source": "네이버페이 머니스토리",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZdFUzbG9CWFJ5RjFYWkJKelFha0lvVFhmb1FqSnVvaWZEWlBwekZWWkQwZWRQVHZ0dDRUcHJ4UnFrcFdHM3QxYlFzUUl2aUZSb3J1QWRsU1g?oc=5",
+     "time": "2026-12-30T09:24+09:00"
+    },
+    {
+     "title": "美 뉴욕증시 약세 여파…코스피·코스닥 장초반 약세",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDdkw0ZS1LaDJYVFlCdXUyOHcxTVN0dEkxSEhIcmlsOERFTE9obDVQUG54ZmlNR3FqUGFUQ3hQTE5vTXVHdFlfMVJWZlEtOEtaMHJvUUo0b3lUdmdXV1lpY1lKNGw3NkJE0gFuQVVfeXFMTS1tYzN4TTN3WENpLUkwb0s1Skt2SmNNeHlVVkk0aXRqRTR2aVV0QngwdjJiU0U5aTFhMWtBckZyRjhYUU1JeUd4N0VxZmJ5X0N4bThTY29Tb1JjT3dTMi1mVWlKd3ltWG5iU090anc?oc=5",
+     "time": "2026-12-30T09:22+09:00"
+    },
+    {
+     "title": "[서학개미 레이더] 나스닥 0.61% 밀렸다…AI 불확실성에 국채금리 부담",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aWmtfd3g5dUFuTXRtUzZXWDRzeTJlNFZ4Y2FmRXM1eS12WVpDcERLUGNhZTBRU0FVczYtUXNHSVhYU0ozTm40QzlB?oc=5",
+     "time": "2026-12-30T09:18+09:00"
+    },
+    {
+     "title": "2026년 증시 마지막 거래일, 삼전닉스 동반 하락…불확실성 여전",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Da21sbzIyek4ta0RLUF9pVmRacV9LcURITXZ2UFZwa1BOUE5IWnZWRGVERm81alM5VnpqVlZCYUkwdWVKbDRUby1FUFNLUS1ad2p0QVcteHJKc2JmSE5yaVFNZmRubmdo0gFuQVVfeXFMTmZiZTZHdTBTUHcwQUs5WTdEeXNMakgxTERXT1JyeXk5bWk1OVJ2VE4zcmFGRFBkQURfSEIwTUEzRWNBaXVzUDZNcUhULWw5NHhmQU9nNHJDdVFlWmVQdGcyYjVTUXBIdEF1bFBuWEE?oc=5",
+     "time": "2026-12-30T09:15+09:00"
+    },
+    {
+     "title": "日 증시, 올해 마지막 거래일에 혼조 출발…美반도체 약세 부담",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16TUppbzM2NGJtZUNzSEN2RzUydEVHNnJtVVd0dm16VHc5d1Y1Y2NIaDhMS2xVbExrVFpveFRhSWxTWlUyZmFxcW5wbzltbThLNlRsRXFNUlBQcmpkSlBKMFJNeGJZM2tJS1VFcFBQQjhhQQ?oc=5",
+     "time": "2026-12-30T09:14+09:00"
+    },
+    {
+     "title": "나스닥 0.6% 하락…기술주·반도체주 일제히 약세",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpQjhBU21pNzM4dUw1aF9zYnN3UHJ4dS13aVB5Q1hqeC1WamVNTnp4di00dzI0bERTaEFMWkotTjZ3M0pxRWstWV9Ecw?oc=5",
+     "time": "2026-12-30T09:04+09:00"
+    },
+    {
+     "title": "국채금리 부담에 뉴욕증시 하락…나스닥 0.6%↓",
+     "source": "중소기업신문",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Lak1RYmVub0hPUlJva0RDQTlfcTJWdjlyNmN2Ujc0MThhWmlKVDRXLVlhdXlfcVRTQ1JoWmMyTXpJN2NjamIyanJfSVpwc2hmOUdGVEdDbkxVd2lKc1pQRGR6V3NKdkVUVFMtSw?oc=5",
+     "time": "2026-12-30T08:09+09:00"
+    },
+    {
+     "title": "뉴욕증시, 미국채 금리 상승·기술주 매도세에 하락 [글로벌마켓 모닝 브리핑]",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ubm1qaTVjdl9HQVBMY1RVXzloWVIteFRIRHE4M1dSUElscmticFFoWDBtLWxEaG9UQ1RVOUZVVXJ4SHVYSm1ySy11V3Y2UlQzZEY5Tg?oc=5",
+     "time": "2026-12-30T08:07+09:00"
+    },
+    {
+     "title": "[뉴욕증시] 나스닥 2만5000 내줘…구글 코드 탈취 여파",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15enMxVllRTmN5b0IyX1dzSlBLRDh4eHg1QU1CUEhib2JZT2lpMk1KVmowVFZUbHJUUFFJRWxvZWdheUdWRWZ5eGNXNTlvSGM5Yk5pZ042WU4weE1PZjZ3S0NRVzA3WHFn?oc=5",
+     "time": "2026-12-30T08:00+09:00"
+    },
+    {
+     "title": "뉴욕 증시, 미 국채 금리 상승에 일제히 하락 마감",
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jX1ZmckdPZlgtUTgzREk3SUFCbnAyZmw0YkdHdGhpZl91dm9oNDhFdVUzV0dYQks5TXZZSU5zalRNRkJrRlRqUWpIY3hMVjJCY1k5R1BoMmxPZm1QX0E?oc=5",
+     "time": "2026-12-30T07:59+09:00"
+    }
+   ]
   }
  }
 }
