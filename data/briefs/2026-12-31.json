@@ -332,6 +332,130 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-31T11:07+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24729.82,
+     "chg": -0.83,
+     "date": "2026-12-30"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7331.44,
+     "chg": -0.84,
+     "date": "2026-12-30"
+    },
+    {
+     "name": "다우존스",
+     "value": 49962.51,
+     "chg": -0.98,
+     "date": "2026-12-30"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1331.6,
+     "chg": 0.08,
+     "date": "2026-12-31"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "미국 증시 동향(12월 31일): Fed 의사록 매파적, 다우지수 493포인트 하락하며 5만 선 붕괴, 엔비디아 2.46% 하락, 사이버보안주는 약세장 속 상승",
+     "source": "深潮TechFlow",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkxuMVl0b2hOMlc5VEFnZVVxaVpzTl9ScE1ld0dkbkhrb2lRVFZUN3ozOWRXeEtEVFZ5ak4tZ1FfaUhPZzY5Mlc4RFdRcG9CSGtxTEhPWVRFNkIyVWdsMVQyUkpNZEdsZk5xSDRLeU5JRnJlbWhrVTJJNUFUaGxZcVc5dG9SakNhazA2R2RtaHl1c2g2OGJ0bDdKUVVBTWkyd2NDZE5DandxVUdpUExwUHpVRk91YlFoRG0yTHd6VQ?oc=5",
+     "time": "2026-12-31T10:25+09:00"
+    },
+    {
+     "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요?",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUxvU2ZzbWMzWFEwV242azBLNGstT2g4R2tCbTVCeF9nZ20tOXdNQlJmUzdxdDEzOG9hSmdYRnQtalRxTk5yNkdjTDdxRUZpVENEVVhrNXhQeVlNcTY2Q04xRXVjTlRfQ0pVSHlDUHpKQzFnNktWS2FTYXdSN1M1dklXTGR5b0MtVTJLTm5JTFc?oc=5",
+     "time": "2026-12-31T10:04+09:00"
+    },
+    {
+     "title": "2027년 한미 증시 전망 '극과 극'…새해 방향 가를 'AI·금리'",
+     "source": "프라임경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lMmpuU2pZODdjU1plNVRvNkFENEdGMmF6SmVWOUhlM0U5eGM0U1dhQlJZTTFwUmYybW5DXzNWU09kTEpINXBxVGJQS3FhUE03aFctdnlzSF9mYV9yaEFrVg?oc=5",
+     "time": "2026-12-31T09:47+09:00"
+    },
+    {
+     "title": "[자산관리와 절세] 서학개미의 연말 셈법, 새해엔 연금도 챙길 때",
+     "source": "뷰어스",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qeTk1YnBGUFhtYThsTURtejAzOHFXX2dEbFR5M21tcE9LZkVFdFRzYlpmUGJkdnJuYW5CRl8zYlk5bXVKUTlXeG9CMGNZVWs0dDl5ck9XZ3k?oc=5",
+     "time": "2026-12-31T09:35+09:00"
+    },
+    {
+     "title": "연준의 추가 금리인상 시사 속 미국 증시 하락···산타 랠리 기대도 사라져",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPU2JLTVEwWllxMm5LWnJTMXlxSzBiTFMyRExzaUFwUkRyZ3lIUUdoUjRqa2pZY05mZHVaa0pvYjZwbG5jV202Tmp2bXpWV1RzYVlXLTg0OHVoeXN6d1BXYlVtRXRUT0tubVI1SzQ2OUtDWE80X3YzaF9YY01yRVpZSEIzV3RwWHVGUEg5QjhFeHlqc2ZhZnAtYUVwcm5pRWxCQUMzOGwyREZSVU5Ma1dVSVA2cF95cmR5OFlmMWc0SjZtZExOWl9RLU4tQmxraXNVR2h5VVFqSFg4RXVlQmd6Z3JDcGtTVDBrYUEyaUlMN3hFYTBvckRZVVhHaEQ4T1lrd1M5YVkzNUF5S2VWTjVRVUQ3VzRGSGpOdW5vYmxhd3EtWnJtV2RvVC1BT0RsdWQ4UWhPZlQxeDVzVGY2RklkWjdR?oc=5",
+     "time": "2026-12-31T09:33+09:00"
+    },
+    {
+     "title": "뉴욕증시 3대 지수 사흘 연속 약세…다우 5만선 붕괴",
+     "source": "nbn 시사경제",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vbVEyU1c3MW1zVUxYRG5tUHJJa2ZMUzlSODQ3cjJwTmFxNzMyYmMxek9ZMkZuSjlEaDJNczRreldpRW1CNkdZNFItZmhzdEdQb0JRaTBXNkxJRGJfak1vN1BoczJsNHJjTlE?oc=5",
+     "time": "2026-12-31T09:21+09:00"
+    },
+    {
+     "title": "미국 증시 선물, 마지막 거래일 앞두고 혼조",
+     "source": "토큰포스트",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95aUhNU2VUdFQ5NHl6ZjA2ZUtUNU9idlAtakJGUkpNVnRfMWkxRjZxQWJIM0pHZHpERjZSVm9hblpUR3drM1ZBNUJmY2tsb1I2bHUzZ29R0gFbQVVfeXFMT1llS19LeGd2RkFJR2pkMVNQYjFqQ1dBa3VZSDdSLVFWcG1pV1N0bWFkMVBTbHpNU3RlSDBMWS1rLWNXSTk0SmJtQ2tNaGZHc3JwV3ZOblpxTDV4UQ?oc=5",
+     "time": "2026-12-31T08:46+09:00"
+    },
+    {
+     "title": "[미국증시] 오픈AI 자체 공장 거론…코인 채굴장은 AI로",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ab05vMTFZSWFTa1gtTE16M0owczJvNzFZUVJpbVdRLUdxQjNZTHJ1UTJ1SzZIZ2ZDSk5rZjJER0ZXMEFQbWhLSjROcDNqdnR3UXNwV0Z3REpjUHpRaXJ1MFpUTDRmYWR2?oc=5",
+     "time": "2026-12-31T08:40+09:00"
+    },
+    {
+     "title": "美 증시도 AI 산업 우려에 기술주 약세…3거래일 연속 하락",
+     "source": "더구루",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WMEdfbG1fUXJYdXBsZi02UGpMWHhFYmM1aTJkaUUyZE15QUhLN1VjVUV1QTA2ZG9fUmtHM2R3ZllMbGlaRmNKYmV1MUx5UTk4THNXWkI5em5HUkRacWw2QldjSQ?oc=5",
+     "time": "2026-12-31T08:32+09:00"
+    },
+    {
+     "title": "[US STOCK BRIEF] 미 증시 3거래일 연속 하락…나스닥 0.83%↓·다우 500포인트 급락",
+     "source": "초이스스탁US",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45aHBKeTR1bzR1NWNtMlVGWUJkdFcxUGpMU1ZiMU1jWVJ3bVJNSjZZRHllMXdueEItMHBCSUNLaDBDY3FCSDJoUWZMZTZPOU93Sm9qRnNzZGoydTdxek5YVDNoUU1VSHhaSFE?oc=5",
+     "time": "2026-12-31T08:10+09:00"
+    },
+    {
+     "title": "[뉴욕증시] 다우 5만선 붕괴…연준 빅스텝 거론에 하락",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1US29MZ05CY0Fwc1M3UnlCZnBkdW5SLW1Jai1aTDVXZEdkQXdlS0xXRUw0V0ZWVWdhS1FRY2NFTjRfSWFab1FkZXNJbzJYN0QySWtLUEhBVE9GU0dNbjhDQk9qUFc0LWtR?oc=5",
+     "time": "2026-12-31T08:05+09:00"
+    },
+    {
+     "title": "뉴욕증시, AI 칩 경쟁·옵션 수급에 일제 하락",
+     "source": "글로벌E",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RTUhVdkJTVWJQc1JUQnFrbkgtaGh1N1E5SE5PNk5aWmFxQ0VZTVhrNERmZXl4c0I3Q0xxOHZnRTFmVWJMUUQtcW5MZjdKWTVGUWZfMUJhV1VzNHYwbDBTVjJ2YzRtUEhDclNZ0gFvQVVfeXFMTUhsa2c3a1A2bEtBTzN3ZDR3V0tvMFpxMGRGWE5zR2FJM0g3alVHT3JNcndVamQ2SElhd2xxZ1VVN2ZueXRDcmVzYjBWVVg3OFlvelZsOF8tdmJRbHY2bkZvajFzWkFPNzd1bXdockMw?oc=5",
+     "time": "2026-12-31T07:51+09:00"
+    },
+    {
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, 반도체주 약세 속 3대지수 일제히 하락",
+     "source": "오피니언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96VGNmRmIzMjVaQnBmQjNqSkFnNHRFdFYzcXFHaXlZUjNESkFReXVwRnFCVUZJNmNXc0dOd2Y1cVQ3MjZFaG10UkJFTkdOVk8zX3o2a084SEhCZUFxMjI3S3BNTlQwdXBtUEE1MFh5SHFmdw?oc=5",
+     "time": "2026-12-31T07:46+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] 연준 추가 긴축 우려에 하락…다우 0.98%↓",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmJMaTRid2pZSVBva3k2MHBvMmR2YUg5YVRLLWdGdGtUQU1fczdIRnkzNmdqY2kwVk1EcFJzQ3hXb19NeWt6QXFSdjNyemZ5VTRGR3BsSjFodw?oc=5",
+     "time": "2026-12-31T07:30+09:00"
+    },
+    {
+     "title": "뉴욕증시, 연준 추가 인상 예고 속 사흘째 하락 마감",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXRTQk8xS2dzWHp4eFdDNk9SQnlXTU85N1FqU2dHcDFGMzIzQVNIc2F2SG42bm1CNW5ua09LNUVLNHY5QVU3eElmVmZuQU1oUjVlaXpHNjFOdzA3VmN1Q3dVZTJWc3F2TkZ4Q3Y1SXVRSzdOWDRxWWdpSXp1cWtLWWJETWhFeFNBeTdxVFZyUmJQS0lWblNxQnkzTzVXZ9IBsgFBVV95cUxPeDM0UW9zUndqMDE3VF9xbkdIdFFWaFhCamFkV3VUS0pRa1NpMkdnTm1DSnh4YVk4M2M5U0lkSHdKUGlpMUhGS2g3enlXdzJERVBDTC1DbEp6dXdRQzh6R3RGMnk3UEN2bG93ZUlkWE9tOWd6VXJoSWxYUUJWQUZBYU1zU0tYM0pMLXJzNjdFR2tmcEV4dWl0WkpPN3pfUjRYa1dIVFgwUEY0b3JQSXBWdWln?oc=5",
+     "time": "2026-12-31T06:59+09:00"
+    }
+   ]
   }
  }
 }
