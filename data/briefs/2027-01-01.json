@@ -332,6 +332,130 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2027-01-01T11:23+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24493.17,
+     "chg": -0.96,
+     "date": "2026-12-31"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7265.61,
+     "chg": -0.9,
+     "date": "2026-12-31"
+    },
+    {
+     "name": "다우존스",
+     "value": 49520.78,
+     "chg": -0.88,
+     "date": "2026-12-31"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1333.61,
+     "chg": 0.23,
+     "date": "2026-12-31"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HVWRPU3ZuVlRHbmVKNFNrMUxoQmNPMEdHMjRxcjFncVlrX3J5UUhPdlBrMVllUnJ6QmprWFJpTzJhYkxJVTJSRWliN1dyZm9oQXc?oc=5",
+     "time": "2027-01-01T10:46+09:00"
+    },
+    {
+     "title": "버핏 떠난 버크셔, 16% 질주…S&P 500 압도",
+     "source": "OBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qa1F4dG9iZ0hBVVRtLV85ZE1aODE3bHRHT09ON05xd043Z0NZb20yUkZGRkR0M0lBS0taZWhRT1VDbHhZUi1KNEN0TWc1dC15bjhob19NQWJBY3QtT3NVd09UbllQUFYxSlE?oc=5",
+     "time": "2027-01-01T10:37+09:00"
+    },
+    {
+     "title": "美 빅테크 M7 독주 약화…지난해 평균 상승률 0.1% 그쳐",
+     "source": "산경투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRazBkS2daaG5NSVBVbG55ZHdFWXAxcXBISTBBQTQ0cGc2M1E1QVZJREVqSi11VmNIdWdSOFg2dkpWZWc1MWY2djFxNndaWXNRUHVVY210eUd5TDl6QTVOWVg2UDBsU25IZ3NxS2lwZ3bSAXRBVV95cUxNS2l5c2ExV2VlcUxpSGdvQlMyYjRHRWF1YnlqNVdRdWJaY1Z1anVkeXRCZXBzUmlxdU16SGVpZUhFSDg1YmJtS0tiZ2hWanNXdkd1RHduWmlfM1U4eXVjaWExVGlSa3NuckJUTEFidW9oWl9OSA?oc=5",
+     "time": "2027-01-01T10:31+09:00"
+    },
+    {
+     "title": "美 뉴욕증시, 폐장날까지 나흘연속 하락 마감",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rSEU4YjlhZkNmQkNCQUZldUs5UDVEYWhnUlFiMlpXX202T1VMQjhYTXZuYVBkVGRvWUpROWxkbnNCbVJtaklEVV96Nms2QQ?oc=5",
+     "time": "2027-01-01T10:29+09:00"
+    },
+    {
+     "title": "[미국증시] 연준에 달린 새해 증시…월가 8325 제시",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qa2pvODZGSGxEeFQ0VUtlbTRIWDhXR0M3d3R2YUxXLWZjZmlXNkpzUGttUmxRWjJ6ZDNuVGNsZGlLTnRyamJmVnFXMzAzdkp1VEZsSTdyRFVRdnRkeGxWWXNsVFdOeUZm?oc=5",
+     "time": "2027-01-01T10:10+09:00"
+    },
+    {
+     "title": "미국 증시 동향(1월 1일): 이란 정세에 유가 상승, 미국 증시 4거래일 연속 하락하며 2026년 마감…S&P 500 연간 6.1% 상승, 구리 광산주 프리포트 12% 이상 급등",
+     "source": "深潮TechFlow",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLTV6TUFYdXZaTkRGRTQ0VFVXdUhGb3VTc3hsV2VDR3FHM1ZZc3QwS3dtNFJfdTlsQUUyTEp0T1pEeVI1aUJGSFpFekJjQ25CSi16UGMyYVEtcXJLZTRzcUhCR0tJNEFvNzFtNGJnMVlIS1c3R2txZGFWVHdyZVZ1QmpCX2FNdWZPZ25XX3pfZDcwVmpWaEswNVBSZDdodXpCTV9GVVUyNjR0S1F0NUNnVGRIMHdFLUJ2czhEN3dVMl8wczRweUJRb1JJMUxVaXctMjV3YnUxM3A?oc=5",
+     "time": "2027-01-01T10:07+09:00"
+    },
+    {
+     "title": "[해외시황] 뉴욕증시, 이란·관세·고금리 '겹악재'에 2026년 하락 마감…나스닥 0.96%↓",
+     "source": "프라임경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Db0g3NmJzRWg2alBwVUEybmtnZFF1OVlPcFctZXUwRkdMelJac1p5RzV6UWJNR2V4ekc3NWYyVjh5dkpRUFdkNHdVd3Rway1TTEtTbUx0WjhZLS1LV09BaQ?oc=5",
+     "time": "2027-01-01T10:05+09:00"
+    },
+    {
+     "title": "뉴욕｜뉴욕증시 4일째 하락 마감…S&P 연간 6.1% 그쳐",
+     "source": "OBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RZmRHMzZIdnJyNU1zbmkzb3o3OVBLMUdIQjNMTGlEWUw1X3ltb2gtNUlnQ0VwZ0lDUzNvYWNSSWt3NGp3NDhnZUkzNl9LWWJBVlVwNXNxeE5NMS1yVFlLem1la2tVNVVKa2c?oc=5",
+     "time": "2027-01-01T09:53+09:00"
+    },
+    {
+     "title": "1월 1일 모닝브리프｜뉴욕증시 하락·유가 급등과 새해 전망",
+     "source": "미디어원",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QRWhFbThoWEl5VnNjbnFzNE9oaXR1MGpNSmozYmF5YVVTVXl4T0tNLV9SLXFPRm5MUWZjbmhCdWlQTERqRTVKUnoxVGdNNXVZaEhKbmZHLV9ENEZRODZBNDBIbkNxdFN1Q19KdGxrci0?oc=5",
+     "time": "2027-01-01T09:51+09:00"
+    },
+    {
+     "title": "[서학개미 레이더] 나스닥 0.96% 밀린 채 해넘이…새해 첫 장은 4일",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXS2FnR1VFMXROZjc3VWUyWFJZS3p3MEwzYzJWYm1uclJiQjFkNkVMU2YwTXpMcGtSM043cGY4VHB0dWt1U3NxQWhR?oc=5",
+     "time": "2027-01-01T09:48+09:00"
+    },
+    {
+     "title": "미국 구리 관세 15%, 가격도 그만큼 오를까요?",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQmYxaTlWbURyZkljenN5MlhJamNJZ3hXSHIyNkpOVHRpYjctVk4yalVtWFJNSl9DTFZkR0hKMl9ZOUJYakNkYnZiUnlWbERlbFdJcklZZ0JJQklPcmdfRk1RUUkweWxaalhSbGthZFkwdlh5SWMwa2ZVZHpzQ3pJYXBJQjYtYkdlM0t0TU55dXY?oc=5",
+     "time": "2027-01-01T09:45+09:00"
+    },
+    {
+     "title": "[뉴욕증시 주간결산] 연말 나흘 연속 하락…S&P500 주간 2.2%↓, 올해 6.1% 상승으로 마감",
+     "source": "더페어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9La04wVWRkZHl6TUNfNWE0TGp3NjVncE1idUEtcWw4bnlvRUZucXBiS2ZmaGZjTUJqSDExaDg0Zmo3V2VnS20tczB3eXhXS1lGa2hDb0FhUkZmT2wwZzZlSVhOdEVfRE0zQTNCazdNWVfSAXRBVV95cUxPb0FDX2xHZzBCZG1lRDBIMlEwc0thcHAwMlpWUC1jZEd2RjdLalhoa3hfN1JubUtZZ2R5ZGx3dVdHdlF0RzNndHJUUlFPZ1czNFpBN2NOcVNrZWpTb3RlczRuNTdOa1RkUk5LblVIMnQzOVRfbA?oc=5",
+     "time": "2027-01-01T09:34+09:00"
+    },
+    {
+     "title": "美 증시 내릴 때 비트코인 버텼다…연간으론 42% 하락권",
+     "source": "디지털투데이",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqYXN5R1NEVG02QVhzRGpwS0UzQXF4SHJfN1lCQlcxaUlzUlA3T2dHTEt5Uk9XWDlFRDZYQWpYSWFSLUFhMkRKdUxjeWQyZnV3aDhDaVBEQWs5R0dRVzRtYnNOemFXOEFjRFJoanMzaEp0MXc?oc=5",
+     "time": "2027-01-01T09:28+09:00"
+    },
+    {
+     "title": "[뉴욕증시] 다우지수 4거래일째 약세…유가·금리 급등 탓",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDV3RES0hRakc1YW9hWkxwY2FUNlpXMm41UGNreHNlVUpBODBSSHVLeHVneUFrZS1abzVSU3JQUTZPUUZ1MlFmdzA2aXhJWTZLZkFlSHJVMDdlUlEwLUhIS1Y0MmFNNno1?oc=5",
+     "time": "2027-01-01T09:22+09:00"
+    },
+    {
+     "title": "뉴욕증시, 중동·관세·고금리 악재에 30년 만에 최악 연말 마감",
+     "source": "산경투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wcUFBNFJDZERyVEQzNjFXai1jZUQwWmtraDAxanpfc0p2OU9nZzJMbkloWE5YNk1JVmRma3NCaDUwZldRSnlHeU5TbG4yQUFlSnpHbjRTY2pSTjlCM0NIbGVFSkQzUUY0WENRUnVRdlrSAXRBVV95cUxQMVM3TDdfdEZEZXZFZ3U5SVIyYm1HMmtucExnbnA2TU03bnRrM3F2N0N3WWFuNDc5UWUxMENXbjBVN1hKaDEweGp3RWpiN2hXdEpPUDk3ZktoUFVoVExiVGhpTmZiVDI0RzlERlpyUHpOb3AyVA?oc=5",
+     "time": "2027-01-01T09:08+09:00"
+    }
+   ]
   }
  }
 }
