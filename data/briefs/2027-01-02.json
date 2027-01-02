@@ -254,6 +254,82 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2027-01-02T11:24+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24493.17,
+     "chg": -0.96,
+     "date": "2026-12-31"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7265.61,
+     "chg": -0.9,
+     "date": "2026-12-31"
+    },
+    {
+     "name": "다우존스",
+     "value": 49520.78,
+     "chg": -0.88,
+     "date": "2026-12-31"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1333.61,
+     "chg": 0.23,
+     "date": "2026-12-31"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "美 에너지 주식, AI주 압도…이란 공습 재개에 올해도 ‘기름주’ 담아야 하나",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGR1VrUVNxY2h1dnRHX09IdDhHZlJMNjRJQTJYTVJlTWZXRnRkLTNWcDFtT0lVTHNHM3FaeVNVQ3Mwa0F1R0xRUWgxay05R0RITFE?oc=5",
+     "time": "2027-01-02T10:36+09:00"
+    },
+    {
+     "title": "[서학개미 레이더] 나스닥 2.76% 털린 채 새해로…첫 장은 4일",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fMkhmVHlNMUlOTlRRN0x1eEdKcXhjYUNUbkhDY2dWS0VzQkV4QkdLQlBjOW5VZC01TExzU1VwWXZ1ZW83bUdsemxB?oc=5",
+     "time": "2027-01-02T09:48+09:00"
+    },
+    {
+     "title": "머니마켓 ETF에 4조6000억원…개미들, 증시 대신 현금 쌓는다",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RWGVucTE5cjd1cEtMZE5ULXBjUVRjdWVRS0N3aTNyMDl4ZUtwaG1jUkxocEVxMXVzNVJqbXA0SjNkcFBEZG82aXp0OHRDUHlrMUZLdXNobjZFcDhZdWFDLTZDdS0ySUVpdVc4UHNUb01kV1U?oc=5",
+     "time": "2027-01-02T08:04+09:00"
+    },
+    {
+     "title": "미국 투자자, 2026 유럽 증시 랠리 놓치다",
+     "source": "BeInCrypto",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxM1h0eVN5SGFzM1dRbEpCck9WRjBha1hWaWZOb2duNEdpeFBVYTN5Y3NkUUJWaVU2SkEtTmxMV2kwRjB2a2llRG1ZanNwaExtcV8xcS12bzNUN1RxLXFtc3RCLVVYdng3ekJCMjN1VXNhRmp3OGx4dw?oc=5",
+     "time": "2027-01-02T04:08+09:00"
+    },
+    {
+     "title": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까",
+     "source": "강릉뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBieUpZNVlWZW5CT0dhVmFqUkpSS25tUnVrNUF5Q1MwNV8wcmNGbTBnTV9USDh6N2FhOFE5eFVvWnF4WERpUG1QckFmcW9DNG5MZVpiNm05TjQ1ZGw3c1ZJVmFGcnBMel9SZDRUSDZCYw?oc=5",
+     "time": "2027-01-01T21:58+09:00"
+    },
+    {
+     "title": "미국 증시, 2027년 세 위험 속 낙관론 유지",
+     "source": "토큰포스트",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9odUxVUUdsX09PeEF4bXNBMkMzak9NandjMnNKb2ZVLUY0UkpidXN3aFVobkR5dUhpX0o5OHMwNTVTZVZwbmFBVUdUclk2U09ISUFtQjN30gFbQVVfeXFMTzJvLWxSLXcxV0dpdUZ3akt4dDBvRC1hSTBJZFhVTXczNFp2V0hjSk14VGFLQk1DZ0w1MGI0T2M5eFRDZ2VYdU1IZlJubzBzeGZZdHZWNDFRUVRrdw?oc=5",
+     "time": "2027-01-01T21:23+09:00"
+    },
+    {
+     "title": "월가 2027｜산타 실종·데드크로스…새해 뉴욕증시 가시밭길",
+     "source": "OBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BdHhCTkpyQWhvazhtdkFvdkNMbDdMb0NYTU9BaDRLT0tqSEJ2RnFGWmMzdkF3S2pNMEdETGFxYkgzRTAtNV80TUhVcjdyUHpMUFRFb1BrVm5nd2JEMDZtZHJBMEdKc3c3RHc?oc=5",
+     "time": "2027-01-01T18:54+09:00"
+    }
+   ]
   }
  }
 }
